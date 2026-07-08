@@ -93,8 +93,8 @@ Build-time QC (any failure fails the build, per page):
 - No leftover `<tag>` fragments in output Markdown.
 - Markdown table row count == source `<tr>` count within the content div.
 - Fenced code block count == source `<pre>` count.
-- Output length above a minimum threshold (guards against silent extraction
-  misses).
+- Output length ≥ 1,000 characters of body text (guards against silent
+  extraction misses; every saved page is a substantive article).
 
 Post-build spot checks:
 
