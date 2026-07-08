@@ -23,8 +23,9 @@ layer (may be added later as separate cards).
 
 ```
 eu4-kb/
-  raw/               # the 71 saved .html files copied from Downloads (~10MB;
-                     #   the browser "_files" asset dirs are NOT copied)
+  raw/               # the 71 saved .html files + Province_ID_map.png copied
+                     #   from Downloads (~11MB; the browser "_files" asset
+                     #   dirs are NOT copied)
   kb/
     INDEX.md         # every page: title — one-line description, grouped by category
     scripting/       # triggers, effects, scopes, modifier-list, variables,
@@ -33,6 +34,10 @@ eu4-kb/
     assets/          # model-modding, music-modding, graphical-asset-modding, …
     meta/            # mod-structure, mod-troubleshooting, checksum,
                      #   save-game-editing, console-commands, …
+    images/
+      province-id-map.png   # full-res 5632×2048 province ID map (saved
+                            #   standalone in the dump); readable by Claude
+                            #   to locate provinces visually
   tools/
     manifest.json    # title → {filename, category, description}; checked in,
                      #   hand-tunable; the build reads it as the page registry
@@ -65,8 +70,11 @@ reproducible without the Downloads folder.
 - Special cases:
   - The Paradox forum thread ("List of Effects, Modifiers, Scopes, Triggers,
     and Localization Strings") is XenForo HTML, not MediaWiki — it gets a
-    dedicated extractor that keeps the post content (payload is in the
-    thread's posts).
+    dedicated extractor that keeps **only the first post** (it holds the
+    lists that matter; replies are discarded).
+  - `Province_ID_map.png` (full-res 5632×2048, saved standalone in the dump)
+    is copied as-is to `kb/images/province-id-map.png` and linked from the
+    map-modding page and `INDEX.md`. It is the one image the KB keeps.
   - "Run files2" is a duplicate save of "Run files" (12-byte size delta);
     verified-then-dropped at build time.
 - `kb/INDEX.md` is generated from `manifest.json`: one line per page
