@@ -6,8 +6,14 @@ from html.parser import HTMLParser
 
 DROP_CLASSES = {"toc", "mw-editsection", "ambox", "metadata", "navbox",
                 "thumb", "noprint", "printfooter", "catlinks", "hatnote",
-                "mw-indicators", "reference", "mw-cite-backlink"}
+                "mw-indicators", "reference", "mw-cite-backlink",
+                # XenForo forum chrome: "Code:" titles and "Spoiler" buttons.
+                "bbCodeBlock-title", "bbCodeSpoiler-button"}
 VOID = {"br", "img", "hr", "input", "meta", "link", "wbr", "source", "col"}
+# tags that carry inline content; coalesced into paragraph runs at block level.
+INLINE_TAGS = {"b", "strong", "i", "em", "code", "tt", "kbd", "a", "br",
+               "img", "span", "sub", "sup", "s", "u", "small", "abbr",
+               "cite", "var", "samp", "mark", "q", "big", "font"}
 
 
 class Node:
@@ -167,15 +173,27 @@ def _list(node, ctx, depth=0, ordered=False):
 
 def render_blocks(node, ctx):
     out = []
+    run = []  # consecutive inline-ish children, coalesced into one paragraph
+
+    def flush():
+        if not run:
+            return
+        text = re.sub(r"\s+", " ", "".join(render_inline(x, ctx) for x in run)).strip()
+        if text:
+            out.append(text)
+        run.clear()
+
     for c in node.children:
         if c.tag is None:
-            t = c.text.strip()
-            if t:
-                out.append(t)
+            run.append(c)
             continue
         if _dropped(c):
             continue
         tag = c.tag
+        if tag in INLINE_TAGS:
+            run.append(c)
+            continue
+        flush()
         if tag in ("h1", "h2", "h3", "h4", "h5", "h6"):
             level = int(tag[1])
             text = re.sub(r"\s+", " ", render_inline_children(c, ctx)).strip()
@@ -203,10 +221,11 @@ def render_blocks(node, ctx):
             md = render_table(c, ctx)
             if md:
                 out.append(md)
-        else:  # div/section/span wrappers: recurse
+        else:  # div/section wrappers: recurse
             inner = render_blocks(c, ctx)
             if inner:
                 out.append(inner)
+    flush()
     return "\n\n".join(p for p in out if p)
 
 
@@ -326,7 +345,7 @@ def convert_forum_page(html_text, title, manifest):
     if wrapper is None:
         raise ValueError("first post has no bbWrapper in %r" % title)
     ctx = Ctx(manifest, current_file=manifest[title]["file"])
-    body = render_inline_children(wrapper, ctx)
+    body = render_blocks(wrapper, ctx)
     # the wiki_url default would be wrong for a forum page; use its canonical URL
     m = re.search(r'<link rel="canonical" href="([^"]+)"', html_text)
     src = m.group(1) if m else None

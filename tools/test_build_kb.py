@@ -179,5 +179,43 @@ class ForumTest(unittest.TestCase):
         self.assertIn("add_adm_power", md)
         self.assertNotIn("great list", md)
 
+class ForumFixTest(unittest.TestCase):
+    def test_bare_inline_at_block_level_keeps_formatting(self):
+        # Defect 1 root cause: render_blocks must coalesce bare inline children
+        # into a paragraph run instead of recursing block-wise and losing markup.
+        out = render("<div>x <b>bold</b> y</div>")
+        self.assertEqual(out, "x **bold** y")
+
+    def test_forum_pre_becomes_real_fence(self):
+        # Defect 1: a <pre> in the first post must fence and increment pre_in,
+        # not flatten to a single-backtick span via the inline path.
+        html = ('<html><body>'
+                '<article class="message message-threadStarterPost message--thfeature_firstPost">'
+                '<div class="bbWrapper">intro'
+                '<div class="bbCodeBlock-content">'
+                '<pre class="bbCodeCode"><code>add_adm_power = 1</code></pre>'
+                '</div></div></article></body></html>')
+        md, ctx = B.convert_forum_page(html, "Forum list", FORUM_MANIFEST)
+        self.assertIn("```\nadd_adm_power = 1\n```", md)
+        self.assertEqual(ctx.pre_in, 1)
+
+    def test_xenforo_chrome_dropped_spoiler_content_kept(self):
+        # Defect 2: "Spoiler" button + "Code:" title chrome drop; content stays.
+        out = render(
+            '<div class="bbWrapper">'
+            '<div class="bbCodeSpoiler">'
+            '<button class="bbCodeSpoiler-button button rippleButton">'
+            '<span class="button-text"><span>Spoiler</span></span></button>'
+            '<div class="bbCodeSpoiler-content">'
+            '<div class="bbCodeBlock bbCodeBlock--spoiler">'
+            '<div class="bbCodeBlock bbCodeBlock--screenLimited bbCodeBlock--code">'
+            '<div class="bbCodeBlock-title">Code:</div>'
+            '<div class="bbCodeBlock-content">'
+            '<pre class="bbCodeCode"><code>secret_effect = 1</code></pre>'
+            '</div></div></div></div></div></div>')
+        self.assertNotIn("Spoiler", out)
+        self.assertNotIn("Code:", out)
+        self.assertIn("```\nsecret_effect = 1\n```", out)
+
 if __name__ == "__main__":
     unittest.main()
