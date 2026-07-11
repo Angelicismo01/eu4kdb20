@@ -116,7 +116,6 @@ Idea icons are 46x42 with a transparent border around it for a total image size 
 
 ## Localisation
 
-: 
 : *Main article: [Localisation](../scripting/localisation.md)*
 
 This is an example of the text that should be localised:

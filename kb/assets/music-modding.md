@@ -258,7 +258,6 @@ In this example, the music is eligible to play if you are at war and either:
 
 As shown on the example above, you can add some modifiers for the music chance. Most standard triggers and scopes *should* work.
 
-: 
 : *It isn't known which triggers will or will not work with music, this is just a list of triggers known to work.*
 
 Here's a brief list of triggers that are known to work:

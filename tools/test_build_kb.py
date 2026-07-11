@@ -34,6 +34,19 @@ class BlockTest(unittest.TestCase):
         out = render("<dl><dt>term</dt><dd>meaning</dd></dl>")
         self.assertEqual(out, "**term**\n: meaning")
 
+    def test_definition_list_empty_entries_skipped(self):
+        # Defect: an empty <dd> (common MediaWiki pattern: <dd></dd> as a
+        # spacer before the real <dd>) must not emit a stray ": " line.
+        out = render("<dl><dd></dd><dd>meaning</dd></dl>")
+        self.assertEqual(out, ": meaning")
+
+    def test_definition_list_dropped_entries_skipped(self):
+        # A dt/dd carrying a DROP_CLASSES class must be skipped entirely,
+        # same as elsewhere in the renderer (latent gap in the dl branch).
+        out = render('<dl><dt class="mw-editsection">junk</dt><dt>term</dt>'
+                     '<dd class="toc">hidden</dd><dd>meaning</dd></dl>')
+        self.assertEqual(out, "**term**\n: meaning")
+
     def test_dropped_chrome(self):
         out = render('<div class="toc">junk</div><table class="ambox x"><tr><td>notice</td></tr></table><p>kept</p>')
         self.assertEqual(out, "kept")

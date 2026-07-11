@@ -90,7 +90,6 @@ This would prevent AI-controlled France from hiring this advisor. Any country-sc
 
 ## Localisation
 
-: 
 : *Main article: [Localisation](../scripting/localisation.md)*
 
 New advisors should have localised names and descriptions. Localisation for advisors should be formatted as follows:

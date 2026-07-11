@@ -262,7 +262,6 @@ The flag needs to be a 128x128 pixel TGA-file with the name of the country tag. 
 
 ## Setting up Country Traditions and Ideas
 
-: 
 : *Main article: [Idea group modding](idea-group-modding.md)*
 
 ## Adding the country to the game
@@ -276,9 +275,7 @@ There are four ways to implement the new country into the game.
 
 ### Adding countries by event, mission or decision
 
-: 
 : *Main article: [Event modding](event-modding.md)*
-: 
 : *Main article: [Decision modding](decision-modding.md)*
 
 There are a variety of ways to add a country's presence by event, mission or decision. Here are two:

@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 """build_kb.py — convert saved EU4 wiki HTML pages to Markdown (stdlib only)."""
-import html as htmlmod
 import json, os, re, sys
 from html.parser import HTMLParser
 
@@ -68,15 +67,6 @@ def find(node, pred):
         if got:
             return got
     return None
-
-
-def find_all(node, pred, out=None):
-    out = [] if out is None else out
-    if node.tag and pred(node):
-        out.append(node)
-    for c in node.children:
-        find_all(c, pred, out)
-    return out
 
 
 class Ctx:
@@ -221,10 +211,12 @@ def render_blocks(node, ctx):
         elif tag == "dl":
             parts = []
             for d in c.children:
-                if d.tag == "dt":
-                    parts.append("**%s**" % render_inline_children(d, ctx).strip())
-                elif d.tag == "dd":
-                    parts.append(": %s" % render_inline_children(d, ctx).strip())
+                if d.tag not in ("dt", "dd") or _dropped(d):
+                    continue
+                text = render_inline_children(d, ctx).strip()
+                if not text:
+                    continue
+                parts.append("**%s**" % text if d.tag == "dt" else ": %s" % text)
             if parts:
                 out.append("\n".join(parts))
         elif tag == "table":

@@ -19,28 +19,24 @@ The Game State is an abstract concept that isn't actually part of EU4 scripting,
 
 ### Scopes
 
-: 
 : *Main article: [Scopes](scopes.md)*
 
 Scopes are the context within which you can interact with the Game State. They are how you select what you are interacting with in that portion of code, whether that is a single country, a province, a region, or more. Scopes also determine which effects and triggers (covered in the next section) you can use, as some are only valid when used in a province scope, others are only valid when used in a country scope, and others still can be used in either province or country scopes.
 
 ### Effects
 
-: 
 : *Main article: [Effects](effects.md)*
 
 Effects are used to immediately make instant changes to the Game State. They are the primary way that you do things to the game in EU4 scripting. With effects, you can add to a country's treasury, change its religion or primary culture, or have one country completely take control of another country's provinces.
 
 ### Triggers
 
-: 
 : *Main article: [Triggers](triggers.md)*
 
 Triggers are ways of getting info from the Game State about the conditions of the current scope. They let you check if a country is a certain religion, if they have an ally, or if a province has a certain amount of base manpower. Triggers can be used to further refine a set of scopes down to exactly what you want, or they can be used within a single scope to determine whether certain effects should be applied or not, or whether a decision is visible or not.
 
 ### Modifiers
 
-: 
 : *Main article: [Modifier list](modifier-list.md)*
 
 Modifiers are similar to Effects in that they alter the Game State, but they differ because Modifiers apply continuous effects to the Game State, while an Effect makes a one-off change instead. Modifiers are how you increase a country's tax income by a percentage (or fixed) amount, how you increase the number of available merchants, or how you increase the siege defensiveness of a province. Modifiers are applied to a scope directly by an effect, or by being coded into some other mechanic (like the modifiers a country gets from its religion). They can last for a fixed duration, for the life of a ruler, or for the rest of the game (unless programmatically removed).
