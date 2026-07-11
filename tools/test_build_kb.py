@@ -42,5 +42,33 @@ class BlockTest(unittest.TestCase):
         out = render('<p><img alt="Diplomatic power" src="x.png"> costs <img src="deco.png">5</p>')
         self.assertEqual(out, "Diplomatic power costs 5")
 
+class TableTest(unittest.TestCase):
+    def test_basic_wikitable(self):
+        out = render('<table class="wikitable"><tr><th>Name</th><th>Effect</th></tr>'
+                     '<tr><td>add_adm_power</td><td>Gives ADM</td></tr></table>')
+        self.assertEqual(out, "| Name | Effect |\n| --- | --- |\n| add_adm_power | Gives ADM |")
+
+    def test_cell_linebreaks_and_pipes(self):
+        out = render('<table class="wikitable"><tr><th>A</th></tr>'
+                     '<tr><td>x = 1<br>y = a|b</td></tr></table>')
+        self.assertEqual(out, "| A |\n| --- |\n| x = 1<br>y = a\\|b |")
+
+    def test_colspan_padding(self):
+        out = render('<table class="wikitable"><tr><th>A</th><th>B</th></tr>'
+                     '<tr><td colspan="2">wide</td></tr></table>')
+        self.assertEqual(out, "| A | B |\n| --- | --- |\n| wide |  |")
+
+    def test_row_counters(self):
+        ctx = B.Ctx()
+        root = B.parse_html('<table class="wikitable"><tbody><tr><th>H</th></tr>'
+                            '<tr><td>1</td></tr><tr><td>2</td></tr></tbody></table>')
+        B.render_blocks(root, ctx)
+        self.assertEqual((ctx.rows_in, ctx.rows_out), (3, 3))
+
+    def test_headerless_table_gets_first_row_as_header(self):
+        out = render('<table class="wikitable"><tr><td>a</td><td>b</td></tr>'
+                     '<tr><td>c</td><td>d</td></tr></table>')
+        self.assertEqual(out, "| a | b |\n| --- | --- |\n| c | d |")
+
 if __name__ == "__main__":
     unittest.main()

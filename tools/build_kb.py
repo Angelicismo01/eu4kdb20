@@ -190,5 +190,35 @@ def render_inline_children(node, ctx, in_table=False):
     return "".join(render_inline(c, ctx, in_table) for c in node.children)
 
 
-def render_table(node, ctx):  # implemented in Task 4
-    return ""
+def _cell_text(cell, ctx):
+    text = render_inline_children(cell, ctx, in_table=True)
+    # nested block content inside cells (lists, sub-tables) flattens to inline
+    text = re.sub(r"\s*\n\s*", "<br>", text.strip())
+    text = re.sub(r"\s+", " ", text)
+    return text.replace("|", "\\|").strip()
+
+
+def render_table(node, ctx):
+    rows = find_all(node, lambda n: n.tag == "tr" and not _dropped(n))
+    if not rows:
+        return ""
+    md_rows = []
+    width = 0
+    for tr in rows:
+        ctx.rows_in += 1
+        cells = []
+        for c in tr.children:
+            if c.tag in ("th", "td") and not _dropped(c):
+                cells.append(_cell_text(c, ctx))
+                span = int(c.attrs.get("colspan") or 1)
+                cells.extend([""] * (span - 1))
+        md_rows.append(cells)
+        width = max(width, len(cells))
+    lines = []
+    for i, cells in enumerate(md_rows):
+        cells = cells + [""] * (width - len(cells))
+        lines.append("| %s |" % " | ".join(cells))
+        if i == 0:
+            lines.append("| %s |" % " | ".join(["---"] * width))
+        ctx.rows_out += 1
+    return "\n".join(lines)
