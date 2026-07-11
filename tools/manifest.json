@@ -1,0 +1,347 @@
+{
+  "Advisor modding": {
+    "file": "mechanics/advisor-modding.md",
+    "category": "mechanics",
+    "description": "Explains how to add new advisor types or edit existing ones via common/advisortypes script files."
+  },
+  "Age modding": {
+    "file": "mechanics/age-modding.md",
+    "category": "mechanics",
+    "description": "Documents how in-game Ages, which activate rules like Absolutism and Splendor, are defined in common/ages/*.txt."
+  },
+  "Building modding": {
+    "file": "mechanics/building-modding.md",
+    "category": "mechanics",
+    "description": "Describes the script format for defining buildings in common/buildings/."
+  },
+  "Casus belli modding": {
+    "file": "mechanics/casus-belli-modding.md",
+    "category": "mechanics",
+    "description": "Explains how casus belli are structured and scripted, including prerequisites and triggered-only CBs."
+  },
+  "Checksum": {
+    "file": "meta/checksum.md",
+    "category": "meta",
+    "description": "Explains what the EU4 checksum is and how it verifies file integrity and version compatibility between players."
+  },
+  "Colonial regions modding": {
+    "file": "mechanics/colonial-regions-modding.md",
+    "category": "mechanics",
+    "description": "Explains how to mod colonial regions defined in common/colonial_regions."
+  },
+  "Console commands": {
+    "file": "meta/console-commands.md",
+    "category": "meta",
+    "description": "Lists debug console commands that can be entered in the in-game Console Window on non-ironman games."
+  },
+  "Countries": {
+    "file": "mechanics/countries.md",
+    "category": "mechanics",
+    "description": "Lists all countries in Europa Universalis IV sorted by ID, with starting modifiers and a map overview."
+  },
+  "Country creation": {
+    "file": "mechanics/country-creation.md",
+    "category": "mechanics",
+    "description": "Explains how to create new countries via 3-character country tags in common/country_tags."
+  },
+  "Culture modding": {
+    "file": "mechanics/culture-modding.md",
+    "category": "mechanics",
+    "description": "Explains how to define cultures and culture groups, including name lists and grouping requirements."
+  },
+  "Customizable localization": {
+    "file": "scripting/customizable-localization.md",
+    "category": "scripting",
+    "description": "Documents the customizable localization system (added in 1.20) for dynamic bracket commands in localisation text."
+  },
+  "Decision modding": {
+    "file": "mechanics/decision-modding.md",
+    "category": "mechanics",
+    "description": "Explains the required and optional fields for scripting decisions."
+  },
+  "Defines": {
+    "file": "scripting/defines.md",
+    "category": "scripting",
+    "description": "Explains defines.lua constants and toggles that control game balance, AI behavior, and graphical elements."
+  },
+  "Diplomatic action modding": {
+    "file": "mechanics/diplomatic-action-modding.md",
+    "category": "mechanics",
+    "description": "Explains how to modify existing diplomatic actions or add new ones via common/diplomatic_actions."
+  },
+  "Disaster modding": {
+    "file": "mechanics/disaster-modding.md",
+    "category": "mechanics",
+    "description": "Explains the disaster system, introduced in patch 1.9, which replaced the old MTTH-event-based national disasters."
+  },
+  "Effects": {
+    "file": "scripting/effects.md",
+    "category": "scripting",
+    "description": "Documents effects, the commands used to dynamically change game state within a specific scope."
+  },
+  "Empire of China modding": {
+    "file": "mechanics/empire-of-china-modding.md",
+    "category": "mechanics",
+    "description": "Explains how to script Empire of China Reforms and Decrees in common/imperial_reforms and common/decrees."
+  },
+  "Estate modding": {
+    "file": "mechanics/estate-modding.md",
+    "category": "mechanics",
+    "description": "Explains how to define estates, the domestic political factions, in common/estates/*.txt."
+  },
+  "Event modding": {
+    "file": "mechanics/event-modding.md",
+    "category": "mechanics",
+    "description": "Explains the required and optional fields for scripting events."
+  },
+  "Faction modding": {
+    "file": "mechanics/faction-modding.md",
+    "category": "mechanics",
+    "description": "Explains how to create and edit factions in common/factions."
+  },
+  "Font modding": {
+    "file": "assets/font-modding.md",
+    "category": "assets",
+    "description": "Explains how to create custom fonts with BMFont for use in the game interface."
+  },
+  "Government mechanic modding": {
+    "file": "mechanics/government-mechanic-modding.md",
+    "category": "mechanics",
+    "description": "Documents scriptable government mechanics in common/government_mechanics, fully enabled as of version 1.35."
+  },
+  "Government modding": {
+    "file": "mechanics/government-modding.md",
+    "category": "mechanics",
+    "description": "Explains how governments and government types are defined in common/governments."
+  },
+  "Graphical asset modding": {
+    "file": "assets/graphical-asset-modding.md",
+    "category": "assets",
+    "description": "Explains how graphical assets are defined in .gfx files and bound to interface .gui elements."
+  },
+  "Great project modding": {
+    "file": "mechanics/great-project-modding.md",
+    "category": "mechanics",
+    "description": "Explains how to create Great Projects, special monument buildings that can alter the map."
+  },
+  "History modding": {
+    "file": "mechanics/history-modding.md",
+    "category": "mechanics",
+    "description": "Explains how history files define the state of countries and provinces at specific dates."
+  },
+  "Holy Roman Empire modding": {
+    "file": "mechanics/holy-roman-empire-modding.md",
+    "category": "mechanics",
+    "description": "Explains the Holy Roman Empire mechanic and the files used to implement it, including how provinces join."
+  },
+  "Idea group modding": {
+    "file": "mechanics/idea-group-modding.md",
+    "category": "mechanics",
+    "description": "Explains how to add new idea groups in common/ideas, each requiring 7 ideas plus a bonus."
+  },
+  "Institutions modding": {
+    "file": "mechanics/institutions-modding.md",
+    "category": "mechanics",
+    "description": "Explains how institutions are scripted and how to add their interface icon files under gfx/interface/institutions."
+  },
+  "Interface modding": {
+    "file": "assets/interface-modding.md",
+    "category": "assets",
+    "description": "Explains the .gui interface file format, covering containers, elements, and custom GUI files."
+  },
+  "List of Effects, Modifiers, Scopes, Triggers, and Localization Strings (Oh My!) _ Paradox Interactive Forums": {
+    "file": "scripting/forum-effects-modifiers-scopes-triggers-localization.md",
+    "category": "scripting",
+    "description": "Community mega-list of effects, modifiers, scopes, triggers and localization strings (forum thread, first post)."
+  },
+  "List of event pictures": {
+    "file": "assets/list-of-event-pictures.md",
+    "category": "assets",
+    "description": "Lists event picture files present in the game or a DLC but not yet referenced in a .gfx file."
+  },
+  "Localisation": {
+    "file": "scripting/localisation.md",
+    "category": "scripting",
+    "description": "Explains the YAML-like localisation file format that maps in-code names to displayed text."
+  },
+  "Map Modding Quick Reference": {
+    "file": "mechanics/map-modding-quick-reference.md",
+    "category": "mechanics",
+    "description": "This page will serve as a map modding quick reference guide to help modders quickly find the proper image export settings for their image editor of choice."
+  },
+  "Map modding": {
+    "file": "mechanics/map-modding.md",
+    "category": "mechanics",
+    "description": "Explains the image and text files, such as provinces.bmp, used to define the game map."
+  },
+  "Mercenaries modding": {
+    "file": "mechanics/mercenaries-modding.md",
+    "category": "mechanics",
+    "description": "Explains how mercenary companies are defined in common/mercenary_companies."
+  },
+  "Mission modding": {
+    "file": "mechanics/mission-modding.md",
+    "category": "mechanics",
+    "description": "Explains how mission series and individual missions are structured in the missions files."
+  },
+  "Mod structure": {
+    "file": "meta/mod-structure.md",
+    "category": "meta",
+    "description": "Explains how to set up a mod's directory structure and .mod file."
+  },
+  "Mod troubleshooting": {
+    "file": "meta/mod-troubleshooting.md",
+    "category": "meta",
+    "description": "Explains how to diagnose fatal and non-fatal errors using the exceptions.log and error.log files."
+  },
+  "Modding": {
+    "file": "meta/modding.md",
+    "category": "meta",
+    "description": "Portal page linking to all modding-related pages on the wiki."
+  },
+  "Model modding": {
+    "file": "assets/model-modding.md",
+    "category": "assets",
+    "description": "Explains the 3D model and animation files used for units, buildings, and other graphical objects."
+  },
+  "Modifier list": {
+    "file": "scripting/modifier-list.md",
+    "category": "scripting",
+    "description": "Explains how modifiers work, including additive stacking and additive vs. multiplicative effects."
+  },
+  "Modifier modding": {
+    "file": "mechanics/modifier-modding.md",
+    "category": "mechanics",
+    "description": "Explains the different types of modifiers and how static modifiers are scripted."
+  },
+  "Music modding": {
+    "file": "assets/music-modding.md",
+    "category": "assets",
+    "description": "Explains how to add music files (.ogg) to the game and configure them with songs.txt."
+  },
+  "On Actions": {
+    "file": "scripting/on-actions.md",
+    "category": "scripting",
+    "description": "Documents On Actions, effects triggered by hardcoded game events such as button presses."
+  },
+  "Parliament modding": {
+    "file": "mechanics/parliament-modding.md",
+    "category": "mechanics",
+    "description": "Explains how Parliament Bribes and Issues are scripted in common/parliament_bribes and common/parliament_issues."
+  },
+  "Peace treaty modding": {
+    "file": "mechanics/peace-treaty-modding.md",
+    "category": "mechanics",
+    "description": "Explains how peace treaties are scripted in common/peace_treaties."
+  },
+  "Policy modding": {
+    "file": "mechanics/policy-modding.md",
+    "category": "mechanics",
+    "description": "Explains the required and optional fields for scripting policies."
+  },
+  "Province modding": {
+    "file": "mechanics/province-modding.md",
+    "category": "mechanics",
+    "description": "Guides creating new provinces on the map using image-editing tools."
+  },
+  "Random New World modding": {
+    "file": "mechanics/random-new-world-modding.md",
+    "category": "mechanics",
+    "description": "Explains the Random New World (RNW) generator files in map/random/."
+  },
+  "Rebel modding": {
+    "file": "mechanics/rebel-modding.md",
+    "category": "mechanics",
+    "description": "Explains how rebel types are scripted in common/rebel_types/*.txt."
+  },
+  "Religion modding": {
+    "file": "mechanics/religion-modding.md",
+    "category": "mechanics",
+    "description": "Explains how to add new religions and religion groups or edit existing ones."
+  },
+  "Ruler Personality modding": {
+    "file": "mechanics/ruler-personality-modding.md",
+    "category": "mechanics",
+    "description": "Explains how to add or edit ruler personalities in common/ruler_personalities."
+  },
+  "Run files": {
+    "file": "scripting/run-files.md",
+    "category": "scripting",
+    "description": "Explains run files (effect files), a way to test triggers and effects without restarting the game."
+  },
+  "Save-game editing": {
+    "file": "meta/save-game-editing.md",
+    "category": "meta",
+    "description": "Explains how to locate and safely edit EU4 save game files."
+  },
+  "Scenario modding": {
+    "file": "mechanics/scenario-modding.md",
+    "category": "mechanics",
+    "description": "Explains how to add new bookmarks (scenarios) in common/bookmarks."
+  },
+  "Scopes": {
+    "file": "scripting/scopes.md",
+    "category": "scripting",
+    "description": "Explains scopes, the context in which triggers and effects operate."
+  },
+  "Scripted function modding": {
+    "file": "scripting/scripted-function-modding.md",
+    "category": "scripting",
+    "description": "Explains scripted functions, which let modders disable hardcoded actions under given conditions."
+  },
+  "Scripting Tutorial": {
+    "file": "scripting/scripting-tutorial.md",
+    "category": "scripting",
+    "description": "EU4 scripting can be intimidating for newcomers, regardless of previous programming experience."
+  },
+  "Sound modding": {
+    "file": "assets/sound-modding.md",
+    "category": "assets",
+    "description": "Explains sound file requirements and how sound entries are defined."
+  },
+  "Subject type modding": {
+    "file": "mechanics/subject-type-modding.md",
+    "category": "mechanics",
+    "description": "Explains how to create new subject types in common/subject_types by copying from a template."
+  },
+  "Technology modding": {
+    "file": "mechanics/technology-modding.md",
+    "category": "mechanics",
+    "description": "Explains how technology tables are defined in common/technology.txt and how to add custom ones."
+  },
+  "Trade company modding": {
+    "file": "mechanics/trade-company-modding.md",
+    "category": "mechanics",
+    "description": "Explains how to define a trade company in common/trade_companies."
+  },
+  "Trade goods modding": {
+    "file": "mechanics/trade-goods-modding.md",
+    "category": "mechanics",
+    "description": "Explains how trade goods are defined in common/tradegoods."
+  },
+  "Trade node modding": {
+    "file": "mechanics/trade-node-modding.md",
+    "category": "mechanics",
+    "description": "Explains how trade nodes are defined in common/tradenodes, including the importance of node ordering."
+  },
+  "Triggers": {
+    "file": "scripting/triggers.md",
+    "category": "scripting",
+    "description": "Documents triggers, conditions checked to control when effects execute, and operators like AND/OR/NOT."
+  },
+  "Unit modding": {
+    "file": "mechanics/unit-modding.md",
+    "category": "mechanics",
+    "description": "Explains how land, naval, and other unit types are defined in common/units."
+  },
+  "Unit models": {
+    "file": "assets/unit-models.md",
+    "category": "assets",
+    "description": "Explains how unit 3D models (sprites) are set up for armies and fleets."
+  },
+  "Variables": {
+    "file": "scripting/variables.md",
+    "category": "scripting",
+    "description": "Explains variables, persistent values associated with a country or province."
+  }
+}
