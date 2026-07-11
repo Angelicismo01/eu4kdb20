@@ -311,3 +311,24 @@ def convert_mediawiki_page(html_text, title, manifest):
     body = render_blocks(parser_out, ctx)
     md = frontmatter(title, manifest[title]) + "\n# %s\n\n%s\n" % (title, body)
     return md, ctx
+
+
+def convert_forum_page(html_text, title, manifest):
+    root = parse_html(html_text)
+    first = find(root, lambda n: n.tag == "article"
+                 and "message--thfeature_firstPost" in n.classes)
+    if first is None:
+        first = find(root, lambda n: n.tag == "article"
+                     and "message-threadStarterPost" in n.classes)
+    if first is None:
+        raise ValueError("no first post found in %r" % title)
+    wrapper = find(first, lambda n: "bbWrapper" in n.classes)
+    if wrapper is None:
+        raise ValueError("first post has no bbWrapper in %r" % title)
+    ctx = Ctx(manifest, current_file=manifest[title]["file"])
+    body = render_inline_children(wrapper, ctx)
+    # the wiki_url default would be wrong for a forum page; use its canonical URL
+    m = re.search(r'<link rel="canonical" href="([^"]+)"', html_text)
+    src = m.group(1) if m else None
+    md = frontmatter(title, manifest[title], source=src) + "\n# %s\n\n%s\n" % (title, body)
+    return md, ctx

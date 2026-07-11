@@ -162,5 +162,22 @@ class PageTest(unittest.TestCase):
         self.assertNotIn("junk", md)
         self.assertEqual(ctx.pre_in, 1)
 
+FORUM_MANIFEST = {"Forum list": {"file": "scripting/forum-list.md", "category": "scripting", "description": "d"}}
+
+class ForumTest(unittest.TestCase):
+    def test_first_post_only(self):
+        html = ('<html><body>'
+                '<article class="message message-threadStarterPost message--post message--thfeature_firstPost js-post">'
+                '<article class="message-body js-selectToQuote"><div class="bbWrapper">'
+                '<b>Effects list</b><br>add_adm_power</div></article></article>'
+                '<article class="message message--post js-post">'
+                '<article class="message-body js-selectToQuote"><div class="bbWrapper">'
+                'thanks, great list!</div></article></article>'
+                '</body></html>')
+        md, ctx = B.convert_forum_page(html, "Forum list", FORUM_MANIFEST)
+        self.assertIn("**Effects list**", md)
+        self.assertIn("add_adm_power", md)
+        self.assertNotIn("great list", md)
+
 if __name__ == "__main__":
     unittest.main()
