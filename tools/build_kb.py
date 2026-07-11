@@ -111,8 +111,32 @@ def render_inline(node, ctx, in_table=False):
     return kids
 
 
-def _link(node, text, ctx):  # replaced with manifest-aware version in Task 5
-    return text
+WIKI_BASE = "https://eu4.paradoxwikis.com/"
+
+def wiki_url(title):
+    return WIKI_BASE + title.replace(" ", "_")
+
+def _title_from_href(href):
+    if not href.startswith(WIKI_BASE):
+        return None
+    rest = href[len(WIKI_BASE):].split("#")[0]
+    if not rest or "?" in rest or "/" in rest:
+        return None
+    import urllib.parse
+    return urllib.parse.unquote(rest).replace("_", " ")
+
+def _link(node, text, ctx):
+    text = text.strip()
+    if not text:
+        return ""
+    title = _title_from_href(node.attrs.get("href") or "")
+    entry = ctx.manifest.get(title) if title else None
+    if not entry:
+        return text
+    target, cur = entry["file"], ctx.current_file
+    cur_dir = os.path.dirname(cur)
+    rel = os.path.relpath(target, cur_dir) if cur_dir else target
+    return "[%s](%s)" % (text, rel)
 
 
 def _fence(node, ctx):
@@ -269,3 +293,21 @@ def render_table(node, ctx):
         if text:
             md = "**%s**\n\n%s" % (text, md)
     return md
+
+
+def frontmatter(title, entry, source=None):
+    desc = entry["description"].replace('"', "'")
+    return ("---\ntitle: %s\nsource: %s\ncategory: %s\ndescription: \"%s\"\n---\n"
+            % (title, source or wiki_url(title), entry["category"], desc))
+
+
+def convert_mediawiki_page(html_text, title, manifest):
+    root = parse_html(html_text)
+    content = find(root, lambda n: n.attrs.get("id") == "mw-content-text")
+    if content is None:
+        raise ValueError("no mw-content-text in %r" % title)
+    parser_out = find(content, lambda n: "mw-parser-output" in n.classes) or content
+    ctx = Ctx(manifest, current_file=manifest[title]["file"])
+    body = render_blocks(parser_out, ctx)
+    md = frontmatter(title, manifest[title]) + "\n# %s\n\n%s\n" % (title, body)
+    return md, ctx

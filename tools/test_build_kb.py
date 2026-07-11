@@ -121,5 +121,46 @@ class TableFixTest(unittest.TestCase):
                      '<tr><th>H</th></tr><tr><td>x</td></tr></table>')
         self.assertEqual(out, "| H |\n| --- |\n| x |")
 
+MANIFEST = {
+    "Estate modding": {"file": "mechanics/estate-modding.md", "category": "mechanics", "description": "d"},
+    "Triggers": {"file": "scripting/triggers.md", "category": "scripting", "description": "d"},
+}
+
+class LinkTest(unittest.TestCase):
+    def _render(self, html):
+        root = B.parse_html(html)
+        ctx = B.Ctx(MANIFEST, current_file="scripting/triggers.md")
+        return B.render_blocks(root, ctx).strip()
+
+    def test_known_page_link_relative(self):
+        out = self._render('<p>See <a href="https://eu4.paradoxwikis.com/Estate_modding">estates</a>.</p>')
+        self.assertEqual(out, "See [estates](../mechanics/estate-modding.md).")
+
+    def test_same_dir_link(self):
+        ctx_html = '<p><a href="https://eu4.paradoxwikis.com/Triggers">Triggers</a></p>'
+        self.assertEqual(self._render(ctx_html), "[Triggers](triggers.md)")
+
+    def test_unknown_link_becomes_text(self):
+        out = self._render('<p><a href="https://eu4.paradoxwikis.com/Missions">missions</a></p>')
+        self.assertEqual(out, "missions")
+
+    def test_fragment_stripped(self):
+        out = self._render('<p><a href="https://eu4.paradoxwikis.com/Estate_modding#Agendas">agendas</a></p>')
+        self.assertEqual(out, "[agendas](../mechanics/estate-modding.md)")
+
+class PageTest(unittest.TestCase):
+    def test_full_page_assembly(self):
+        html = ('<html><body><div id="mw-content-text" class="x"><div class="mw-parser-output">'
+                '<p>Intro text.</p><h2><span class="mw-headline">Usage</span></h2><pre>a = b</pre>'
+                '</div></div><div class="printfooter">junk</div></body></html>')
+        md, ctx = B.convert_mediawiki_page(html, "Estate modding", MANIFEST)
+        self.assertIn("---\ntitle: Estate modding\n", md)
+        self.assertIn("source: https://eu4.paradoxwikis.com/Estate_modding", md)
+        self.assertIn("category: mechanics", md)
+        self.assertIn("Intro text.", md)
+        self.assertIn("## Usage", md)
+        self.assertNotIn("junk", md)
+        self.assertEqual(ctx.pre_in, 1)
+
 if __name__ == "__main__":
     unittest.main()
