@@ -198,20 +198,61 @@ def _cell_text(cell, ctx):
     return text.replace("|", "\\|").strip()
 
 
+def _own_rows(node):
+    # direct <tr> children, plus <tr> children of node's own thead/tbody/tfoot.
+    # never descends into a nested <table> or a dropped section/row.
+    rows = []
+    for c in node.children:
+        if c.tag == "tr":
+            if not _dropped(c):
+                rows.append(c)
+        elif c.tag in ("thead", "tbody", "tfoot") and not _dropped(c):
+            for cc in c.children:
+                if cc.tag == "tr" and not _dropped(cc):
+                    rows.append(cc)
+    return rows
+
+
+def _own_caption(node):
+    for c in node.children:
+        if c.tag == "caption" and not _dropped(c):
+            return c
+    return None
+
+
 def render_table(node, ctx):
-    rows = find_all(node, lambda n: n.tag == "tr" and not _dropped(n))
+    rows = _own_rows(node)
     if not rows:
         return ""
     md_rows = []
     width = 0
+    pending = {}  # col -> [remaining_rows, text], for rowspan expansion
     for tr in rows:
         ctx.rows_in += 1
+        cell_nodes = [c for c in tr.children if c.tag in ("th", "td") and not _dropped(c)]
         cells = []
-        for c in tr.children:
-            if c.tag in ("th", "td") and not _dropped(c):
-                cells.append(_cell_text(c, ctx))
-                span = int(c.attrs.get("colspan") or 1)
-                cells.extend([""] * (span - 1))
+        col = ci = 0
+        while ci < len(cell_nodes) or col in pending:
+            if col in pending:
+                remaining, text = pending[col]
+                cells.append(text)
+                if remaining > 1:
+                    pending[col] = [remaining - 1, text]
+                else:
+                    del pending[col]
+                col += 1
+                continue
+            c = cell_nodes[ci]
+            ci += 1
+            text = _cell_text(c, ctx)
+            span = int(c.attrs.get("colspan") or 1)
+            rowspan = int(c.attrs.get("rowspan") or 1)
+            for j in range(span):
+                val = text if j == 0 else ""
+                cells.append(val)
+                if rowspan > 1:
+                    pending[col + j] = [rowspan - 1, val]
+            col += span
         md_rows.append(cells)
         width = max(width, len(cells))
     lines = []
@@ -221,4 +262,10 @@ def render_table(node, ctx):
         if i == 0:
             lines.append("| %s |" % " | ".join(["---"] * width))
         ctx.rows_out += 1
-    return "\n".join(lines)
+    md = "\n".join(lines)
+    caption = _own_caption(node)
+    if caption is not None:
+        text = render_inline_children(caption, ctx, in_table=True).strip()
+        if text:
+            md = "**%s**\n\n%s" % (text, md)
+    return md

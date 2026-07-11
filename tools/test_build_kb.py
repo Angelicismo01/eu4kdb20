@@ -70,5 +70,56 @@ class TableTest(unittest.TestCase):
                      '<tr><td>c</td><td>d</td></tr></table>')
         self.assertEqual(out, "| a | b |\n| --- | --- |\n| c | d |")
 
+class TableFixTest(unittest.TestCase):
+    def test_nested_table_own_rows_only(self):
+        # Defect 1: rows belonging to a nested <table> must not leak into the outer table.
+        ctx = B.Ctx()
+        root = B.parse_html('<table class="wikitable"><tr><th>H1</th><th>H2</th></tr>'
+                            '<tr><td>outer1</td><td><table><tr><td>inner1</td></tr></table></td></tr></table>')
+        out = B.render_blocks(root, ctx).strip()
+        self.assertEqual(out, "| H1 | H2 |\n| --- | --- |\n| outer1 | inner1 |")
+        self.assertEqual((ctx.rows_in, ctx.rows_out), (2, 2))
+
+    def test_dropped_table_in_cell_no_leak(self):
+        # Defect 2: a dropped (e.g. ambox) table nested in a cell must not contribute rows.
+        ctx = B.Ctx()
+        root = B.parse_html('<table class="wikitable"><tr><th>H</th></tr>'
+                            '<tr><td><table class="ambox x"><tr><td>hidden notice</td></tr></table></td></tr></table>')
+        out = B.render_blocks(root, ctx).strip()
+        self.assertEqual(out, "| H |\n| --- |\n|  |")
+        self.assertNotIn("hidden notice", out)
+        self.assertEqual((ctx.rows_in, ctx.rows_out), (2, 2))
+
+    def test_dropped_section_excluded(self):
+        # Defect 2 (own-rows collection also applies to a dropped thead/tbody/tfoot section).
+        ctx = B.Ctx()
+        root = B.parse_html('<table class="wikitable"><tr><th>H</th></tr>'
+                            '<tbody class="ambox"><tr><td>hidden</td></tr></tbody></table>')
+        out = B.render_blocks(root, ctx).strip()
+        self.assertEqual(out, "| H |\n| --- |")
+        self.assertNotIn("hidden", out)
+        self.assertEqual((ctx.rows_in, ctx.rows_out), (1, 1))
+
+    def test_rowspan_expansion(self):
+        # Defect 3a: rowspan cells replicate into spanned rows at the correct column.
+        ctx = B.Ctx()
+        root = B.parse_html('<table class="wikitable"><tr><th>A</th><th>B</th></tr>'
+                            '<tr><td rowspan="2">span</td><td>one</td></tr><tr><td>two</td></tr></table>')
+        out = B.render_blocks(root, ctx).strip()
+        self.assertEqual(out, "| A | B |\n| --- | --- |\n| span | one |\n| span | two |")
+        self.assertEqual((ctx.rows_in, ctx.rows_out), (3, 3))
+
+    def test_caption_rendered_as_bold_line(self):
+        # Defect 3b: non-empty caption emits as a bold line above the table.
+        out = render('<table class="wikitable"><caption>Gimp Export Settings</caption>'
+                     '<tr><th>H</th></tr><tr><td>x</td></tr></table>')
+        self.assertEqual(out, "**Gimp Export Settings**\n\n| H |\n| --- |\n| x |")
+
+    def test_empty_caption_emits_nothing(self):
+        # Defect 3b: whitespace-only caption must not add stray output.
+        out = render('<table class="wikitable"><caption>   </caption>'
+                     '<tr><th>H</th></tr><tr><td>x</td></tr></table>')
+        self.assertEqual(out, "| H |\n| --- |\n| x |")
+
 if __name__ == "__main__":
     unittest.main()
