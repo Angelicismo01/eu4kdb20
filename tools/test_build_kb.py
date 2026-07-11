@@ -42,6 +42,26 @@ class BlockTest(unittest.TestCase):
         out = render('<p><img alt="Diplomatic power" src="x.png"> costs <img src="deco.png">5</p>')
         self.assertEqual(out, "Diplomatic power costs 5")
 
+    def test_prose_angle_brackets_escaped(self):
+        # <int>-style placeholders arrive as &lt;int&gt; text nodes; re-escape so
+        # they aren't swallowed as HTML tags and don't trip the leftover-tag gate.
+        out = render("<p>Set the value to &lt;int&gt; and the tag to &lt;Country tag&gt;.</p>")
+        self.assertEqual(out, "Set the value to &lt;int&gt; and the tag to &lt;Country tag&gt;.")
+
+    def test_inline_code_keeps_literal_angle_brackets(self):
+        # Inside <code> the content is verbatim (backticks), so escaping must NOT
+        # apply there — the placeholder stays a literal `<int>`.
+        out = render("<p>Use <code>value = &lt;int&gt;</code> here.</p>")
+        self.assertEqual(out, "Use `value = <int>` here.")
+
+    def test_embedvideo_consent_dropped(self):
+        # EmbedVideo YouTube consent junk is dropped via the embedvideo wrapper class.
+        out = render('<p>Intro.</p><div class="embedvideo mw-halign-right">'
+                     '<div class="embedvideo-consent">Load video YouTube might collect '
+                     'personal data. ContinueDismiss</div></div><p>Outro.</p>')
+        self.assertEqual(out, "Intro.\n\nOutro.")
+        self.assertNotIn("YouTube", out)
+
 class TableTest(unittest.TestCase):
     def test_basic_wikitable(self):
         out = render('<table class="wikitable"><tr><th>Name</th><th>Effect</th></tr>'
@@ -216,6 +236,27 @@ class ForumFixTest(unittest.TestCase):
         self.assertNotIn("Spoiler", out)
         self.assertNotIn("Code:", out)
         self.assertIn("```\nsecret_effect = 1\n```", out)
+
+class QCTest(unittest.TestCase):
+    def _qc(self, body, pre_in=0):
+        # minimal frontmatter so qc's md.split("---", 2)[2] yields the body
+        ctx = B.Ctx()
+        ctx.pre_in = pre_in
+        return B.qc("t", "---\ntitle: t\n---\n" + body, ctx)
+
+    def test_qc_ignores_placeholder_in_inline_code(self):
+        # `<int>` inside an inline code span is verbatim content, not leftover HTML.
+        errs = self._qc("Set `value = <int>` to grant power.\n")
+        self.assertFalse(any("leftover" in e for e in errs), errs)
+
+    def test_qc_ignores_placeholder_in_fence(self):
+        errs = self._qc("```\nvalue = <int>\n```\n", pre_in=1)
+        self.assertFalse(any("leftover" in e for e in errs), errs)
+
+    def test_qc_catches_real_leftover_tag_in_prose(self):
+        # A genuinely unconverted tag in prose must still trip the gate.
+        errs = self._qc('Intro <div class="foo">leaked</div> text.\n')
+        self.assertTrue(any("leftover" in e for e in errs), errs)
 
 if __name__ == "__main__":
     unittest.main()

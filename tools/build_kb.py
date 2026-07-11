@@ -8,7 +8,10 @@ DROP_CLASSES = {"toc", "mw-editsection", "ambox", "metadata", "navbox",
                 "thumb", "noprint", "printfooter", "catlinks", "hatnote",
                 "mw-indicators", "reference", "mw-cite-backlink",
                 # XenForo forum chrome: "Code:" titles and "Spoiler" buttons.
-                "bbCodeBlock-title", "bbCodeSpoiler-button"}
+                "bbCodeBlock-title", "bbCodeSpoiler-button",
+                # EmbedVideo extension: YouTube consent/privacy-notice junk
+                # ("Load video / YouTube might collect personal data...").
+                "embedvideo"}
 VOID = {"br", "img", "hr", "input", "meta", "link", "wbr", "source", "col"}
 # tags that carry inline content; coalesced into paragraph runs at block level.
 INLINE_TAGS = {"b", "strong", "i", "em", "code", "tt", "kbd", "a", "br",
@@ -95,7 +98,14 @@ def _text_of(node):
 
 def render_inline(node, ctx, in_table=False):
     if node.tag is None:
-        return re.sub(r"\s+", " ", node.text)
+        text = re.sub(r"\s+", " ", node.text)
+        # Literal angle brackets in prose come from &lt;/&gt; in the source
+        # (placeholders like <int>, <Country tag>, or comparison operators).
+        # Re-escape them so Markdown/HTML doesn't swallow them as tags and so
+        # the leftover-tag QC gate isn't tripped by legitimate content. Content
+        # inside <code>/<pre> bypasses this path (it uses _text_of), so code
+        # spans keep their literal brackets.
+        return text.replace("<", "&lt;").replace(">", "&gt;")
     if _dropped(node):
         return ""
     kids = "".join(render_inline(c, ctx, in_table) for c in node.children)
@@ -351,3 +361,85 @@ def convert_forum_page(html_text, title, manifest):
     src = m.group(1) if m else None
     md = frontmatter(title, manifest[title], source=src) + "\n# %s\n\n%s\n" % (title, body)
     return md, ctx
+
+
+FORUM_TITLE = ("List of Effects, Modifiers, Scopes, Triggers, and Localization "
+               "Strings (Oh My!) _ Paradox Interactive Forums")
+LEFTOVER_TAG = re.compile(r"</?(?!br\b)[a-zA-Z][a-zA-Z0-9]*(\s[^>]*)?>")
+
+def qc(title, md, ctx):
+    errors = []
+    if ctx.rows_in != ctx.rows_out:
+        errors.append("table rows in=%d out=%d" % (ctx.rows_in, ctx.rows_out))
+    body = md.split("---", 2)[2]
+    fences = body.count("\n```")
+    if fences != ctx.pre_in * 2 and not (fences == ctx.pre_in == 0):
+        # each pre emits an opening and closing fence on their own lines
+        errors.append("fences=%d expected=%d" % (fences, ctx.pre_in * 2))
+    outside = re.sub(r"```.*?```", "", body, flags=re.S)
+    # Inline code spans are verbatim <code>/<tt>/<kbd> content emitted via
+    # _text_of (never containing tags our converter failed to handle), so their
+    # literal angle-bracket placeholders (e.g. `<int>`) aren't leftover HTML;
+    # exclude them from the scan just as fenced blocks are excluded above.
+    outside = re.sub(r"`[^`\n]+`", "", outside)
+    stray = LEFTOVER_TAG.findall(outside)
+    if stray:
+        errors.append("leftover HTML tags: %d (e.g. %s)" % (len(stray), stray[0]))
+    if len(body.strip()) < 1000:
+        errors.append("body only %d chars" % len(body.strip()))
+    return errors
+
+def raw_filename(title):
+    if title == FORUM_TITLE:
+        return title + ".html"
+    return "%s - Europa Universalis 4 Wiki.html" % title
+
+def build_index(manifest):
+    lines = ["# EU4 Modding Wiki — Knowledge Base Index", "",
+             "One file per wiki page, converted from the official wiki. "
+             "Full tables preserved. See also images/province-id-map.png "
+             "(full-res province ID map).", ""]
+    for cat in ("scripting", "mechanics", "assets", "meta"):
+        lines.append("## %s" % cat)
+        for title, e in sorted(manifest.items()):
+            if e["category"] == cat:
+                lines.append("- [%s](%s) — %s" % (title, e["file"], e["description"]))
+        lines.append("")
+    return "\n".join(lines)
+
+def main():
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    raw, kb = os.path.join(root, "raw"), os.path.join(root, "kb")
+    manifest = json.load(open(os.path.join(root, "tools", "manifest.json"),
+                              encoding="utf-8"))
+    import shutil
+    if os.path.isdir(kb):
+        shutil.rmtree(kb)
+    failures = {}
+    for title, entry in manifest.items():
+        html_text = open(os.path.join(raw, raw_filename(title)),
+                         encoding="utf-8", errors="replace").read()
+        convert = convert_forum_page if title == FORUM_TITLE else convert_mediawiki_page
+        md, ctx = convert(html_text, title, manifest)
+        errs = qc(title, md, ctx)
+        if errs:
+            failures[title] = errs
+            continue
+        out = os.path.join(kb, entry["file"])
+        os.makedirs(os.path.dirname(out), exist_ok=True)
+        with open(out, "w", encoding="utf-8") as fh:
+            fh.write(md)
+    os.makedirs(os.path.join(kb, "images"), exist_ok=True)
+    shutil.copy2(os.path.join(raw, "Province_ID_map.png"),
+                 os.path.join(kb, "images", "province-id-map.png"))
+    with open(os.path.join(kb, "INDEX.md"), "w", encoding="utf-8") as fh:
+        fh.write(build_index(manifest))
+    if failures:
+        for t, errs in failures.items():
+            print("QC FAIL %s: %s" % (t, "; ".join(errs)), file=sys.stderr)
+        return 1
+    print("built %d pages -> kb/" % len(manifest))
+    return 0
+
+if __name__ == "__main__":
+    sys.exit(main())
