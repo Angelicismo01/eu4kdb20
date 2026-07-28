@@ -1,10 +1,46 @@
 # eu4-kb
 
-Offline Markdown knowledge base for Europa Universalis IV modding: 69 saved
-pages from the EU4 modding wiki (plus the province ID map image), converted
-from raw HTML to clean Markdown. Built to be published into the
-`eu4-modding` Claude skill so it can read modding reference material without
-a network fetch.
+An offline, machine-readable knowledge base for Europa Universalis IV modding —
+built so an AI coding agent can read modding reference material without a
+network fetch.
+
+**Stack:** Python · Markdown · pytest
+
+## What it does
+
+A build pipeline (`tools/build_kb.py`) converts saved wiki HTML into clean,
+consistently-structured Markdown, and `tools/gen_manifest.py` produces an index
+so a consumer can find the right page without loading all 89 of them.
+
+The reason it exists: an agent doing EU4 modding work needs reference material,
+and fetching it live is slow, unreliable, and rate-limited. Converting once
+into a local corpus makes lookups instant and reproducible. The conversion is
+tested (`tools/test_build_kb.py`) because a silent formatting regression across
+89 pages is hard to notice and annoying to undo.
+
+Consumed by the `eu4-modding` Claude skill.
+
+## Running it
+
+```bash
+python tools/build_kb.py
+python tools/gen_manifest.py
+pytest tools/
+```
+
+## Attribution
+
+The reference content under `kb/` is derived from the
+[Europa Universalis IV Wiki](https://eu4.paradoxwikis.com/), which is licensed
+**CC BY-SA 3.0**. That content remains under its original licence and its
+authors' copyright. The MIT licence in this repository covers only the tooling
+in `tools/`. Raw scraped HTML is not redistributed here.
+
+## Status
+
+Working. 89 pages converted and indexed.
+
+---
 
 ## Layout
 
