@@ -1,10 +1,10 @@
-# EU4-KB 2.0
+# EU4-KB 2.1
 
 EU4-KB is an offline-first knowledge and diagnostic engine for Europa Universalis IV modding. It gives coding agents and mod tools deterministic access to documented effects, triggers, scopes, modifiers, mechanics, examples, symbols, localisation, and cross-file findings without repeatedly searching the web.
 
-The original strength remains intact: 69 curated EU4 Wiki pages are committed as readable Markdown. Version 2 adds a typed Python API, structured catalogs, field-weighted retrieval, local vanilla/mod indexes, a Clausewitz-script parser, diagnostics, a CLI, and an optional MCP server. Basic use requires only Python 3.10+ and the standard library.
+The original Wiki corpus and mission-tree intelligence remain intact. Version 2.1 adds a pinned live-Wiki delta audit, semantic CWTools ingestion, evidence/confidence classes, cross-file guidance, real-project pattern summaries, and source/coverage audit commands. Basic use requires only Python 3.10+ and the standard library.
 
-Status: **2.0 alpha, functional P0–P2 foundation.** The tools deliberately report unknown or dependency-sensitive facts as `UNCERTAIN`; they do not pretend to implement every engine rule. The documentation snapshot includes records with version notes through EU4 1.37, but the corpus does not establish one single target patch.
+Status: **2.1 alpha, external-knowledge foundation.** The tools deliberately report unknown or dependency-sensitive facts as `UNCERTAIN`; they do not pretend to implement every engine rule. The documentation snapshot includes records with version notes through EU4 1.37, but the corpus does not establish one single target patch.
 
 ## Quickstart
 
@@ -15,6 +15,10 @@ eu4kb verify
 eu4kb search "government reform gui"
 eu4kb get effect add_stability --json
 eu4kb scope every_owned_province
+eu4kb get custom_button
+eu4kb sources
+eu4kb wiki-diff
+eu4kb external-coverage
 ```
 
 No install is required from the repository: replace `eu4kb` with `python -m eu4kb`.
@@ -55,7 +59,7 @@ eu4kb diagnose-mod C:\mods\my_mod --json --severity warning
 eu4kb analyze-missions C:\mods\my_mod --mission my_capstone --json
 ```
 
-Implemented checks include malformed tokens, quotes and braces; duplicate symbols/event IDs; undeclared event namespaces; unresolved local scripted calls; localisation encoding, headers, entries and duplicates; documented mission/decision/reform/religion localisation; mission dependency cycles, missing indexed dependencies and explicit position collisions; event text keys; and documented effect/trigger/scope incompatibilities.
+Implemented checks include malformed tokens, quotes and braces; duplicate symbols/event IDs; undeclared event namespaces; unresolved local scripted calls; localisation encoding, headers, entries and duplicates; documented mission/decision/reform/religion localisation; mission topology; event text keys; documented effect/trigger/scope incompatibilities; and conservative CWTools-backed direct-field cardinality/primitive checks in matching content roots.
 
 Mission-tree analysis additionally emits a machine-readable designed graph with slots, positions, prerequisites, children, depth, root-derived branches, convergence/divergence, components, and visual neighbors. It reviews direct-model connector crossings, dimensions, whitespace, isolated components, redundant edges, excessive linearity, branch imbalance, weak convergence, and repeated requirements/rewards. See [Mission tree design intelligence](kb/mechanics/mission-tree-design.md) and [AI usage](docs/AI_USAGE.md).
 
@@ -91,7 +95,8 @@ This starts a stdio MCP server exposing search, exact retrieval, related mechani
 ## Repository layout
 
 - `kb/` — committed human-readable Wiki-derived articles and province map.
-- `data/` — structured effect, trigger, scope, modifier, and troubleshooting records.
+- `data/` — structured Wiki and external schemas, roots, enums, scopes, localisation, patterns, sources, and troubleshooting records.
+- `external/` — normalized source snapshots, revision metadata, and pattern summaries; never source trees.
 - `index/` — deterministic entity, alias, relationship, search, and article manifests.
 - `eu4kb/` — importable standard-library core.
 - `tools/` — backward-compatible HTML converter, manifest generator, publisher, and original tests.

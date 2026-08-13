@@ -13,7 +13,7 @@ from .markdown import MarkdownDocument, code_examples, plain_text, read_document
 from .models import Entity, SourceRef
 
 SCHEMA_VERSION = 1
-PARSER_VERSION = "2.0.0a1"
+PARSER_VERSION = "2.1.0a1"
 
 
 def _checksum(path: Path) -> str:

@@ -9,6 +9,7 @@ from pathlib import Path
 from typing import Any
 
 from .catalog import PARSER_VERSION, SCHEMA_VERSION, build_catalog, catalog_payload
+from .external import external_entities, load_json, load_source_registry
 from .models import Entity
 from .search import normalize
 
@@ -19,7 +20,7 @@ def _json_bytes(value: object) -> bytes:
 
 def generated_payloads(root: Path) -> dict[Path, object]:
     root = root.resolve()
-    entities = build_catalog(root / "kb")
+    entities = build_catalog(root / "kb") + external_entities(root)
     entity_payload = catalog_payload(entities)
     aliases: dict[str, list[str]] = defaultdict(list)
     crossrefs: dict[str, dict[str, list[str]]] = {}
@@ -76,6 +77,18 @@ def generated_payloads(root: Path) -> dict[Path, object]:
         Path("index/search_index.json"): {"schema_version": SCHEMA_VERSION, "documents": sorted(search_documents, key=lambda item: str(item["id"]))},
         Path("index/manifest.json"): manifest,
     }
+    external = load_json(root / "external" / "cwtools-eu4-config.json", {})
+    payloads.update({
+        Path("data/sources.json"): {"schema_version": SCHEMA_VERSION, "sources": load_source_registry(root)},
+        Path("data/content_roots.json"): {"schema_version": SCHEMA_VERSION, "source_id": external.get("source_id"), "revision": external.get("revision"), "records": external.get("content_roots", [])},
+        Path("data/content_types.json"): {"schema_version": SCHEMA_VERSION, "source_id": external.get("source_id"), "revision": external.get("revision"), "records": external.get("content_types", [])},
+        Path("data/entity_schemas.json"): {"schema_version": SCHEMA_VERSION, "source_id": external.get("source_id"), "revision": external.get("revision"), "records": external.get("entity_schemas", [])},
+        Path("data/enums.json"): {"schema_version": SCHEMA_VERSION, "source_id": external.get("source_id"), "revision": external.get("revision"), "records": external.get("enums", [])},
+        Path("data/scope_links.json"): {"schema_version": SCHEMA_VERSION, "source_id": external.get("source_id"), "revision": external.get("revision"), "records": external.get("scopes", [])},
+        Path("data/localisation_schema.json"): {"schema_version": SCHEMA_VERSION, "source_id": external.get("source_id"), "revision": external.get("revision"), "records": external.get("localisation_commands", [])},
+        Path("data/modifier_schema.json"): {"schema_version": SCHEMA_VERSION, "source_id": external.get("source_id"), "revision": external.get("revision"), "records": external.get("modifiers", [])},
+        Path("data/pattern_library.json"): load_json(root / "external" / "patterns.json", {"schema_version": SCHEMA_VERSION, "patterns": []}),
+    })
     for kind in ("effect", "trigger", "scope", "modifier"):
         values = [entity.to_dict() for entity in entities if entity.kind == kind]
         payloads[Path(f"data/{kind}s.json")] = {"schema_version": SCHEMA_VERSION, "kind": kind, "records": values}

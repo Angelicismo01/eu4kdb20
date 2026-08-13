@@ -2,6 +2,22 @@
   "articles": [
     {
       "category": "assets",
+      "checksum": "3e0861bf88a4e3222587fb0d58f416b34bca72c5d1872bb4ca8120ddf684f141",
+      "description": "Workflow for inspecting EU4 pdxmesh assets, DAE conversion, materials, textures, shaders, animation links, and asset declarations.",
+      "file": "assets/3d-asset-pipeline.md",
+      "source_url": "https://github.com/DaanBroekhof/JoroDox",
+      "title": "3D asset pipeline and model troubleshooting"
+    },
+    {
+      "category": "assets",
+      "checksum": "7986b2b0f4409448534891d6838a9c348a3d07789cfef3df0736570c4537a494",
+      "description": "Connects and debugs custom GUI definitions across script, GUI layout, sprites, textures, localisation, variables, and event targets.",
+      "file": "assets/custom-gui-and-scripted-interface.md",
+      "source_url": "https://github.com/cwtools/cwtools-eu4-config/blob/a85622d368bbb7afca938ed70fdd5eda44aec769/common/custom_gui.cwt",
+      "title": "Custom GUI and scripted interface systems"
+    },
+    {
+      "category": "assets",
       "checksum": "7f59b6d92ce64ca2a71c897db7210fde01f06f2aeceeed9fdf9d2664459f9b7f",
       "description": "Explains how to create custom fonts with BMFont for use in the game interface.",
       "file": "assets/font-modding.md",
@@ -79,6 +95,14 @@
       "file": "mechanics/age-modding.md",
       "source_url": "https://eu4.paradoxwikis.com/Age_modding",
       "title": "Age modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "fe6f6869b912427894bd26e517cc456e59f834207af0dbc62135915b880da6ee",
+      "description": "Distinguishes global AI configuration, personalities, content weights, scripted eligibility, defines, and hardcoded behavior.",
+      "file": "mechanics/ai-and-content-weighting.md",
+      "source_url": "https://github.com/cwtools/cwtools-eu4-config/blob/a85622d368bbb7afca938ed70fdd5eda44aec769/common/ai_army.cwt",
+      "title": "AI and content weighting"
     },
     {
       "category": "mechanics",
@@ -426,6 +450,22 @@
     },
     {
       "category": "meta",
+      "checksum": "2d149025c4369c359a11dd084cbc35ef4758c095e46ff89307512441ad7549ef",
+      "description": "Explains evidence classes, pinned sources, CWTools semantics, disagreement, staleness, and conservative validation.",
+      "file": "meta/external-evidence-and-validation.md",
+      "source_url": "https://github.com/cwtools/cwtools-eu4-config",
+      "title": "External evidence and CWTools validation"
+    },
+    {
+      "category": "meta",
+      "checksum": "3c5630f70d4a9962583d872ac862c0c2e5fe5aec6765859af2823197dd4cde47",
+      "description": "Architecture guidance for namespaces, reusable script, overrides, compatibility, encoding, collision checks, and safe refactoring.",
+      "file": "meta/large-mod-architecture.md",
+      "source_url": "https://gitlab.com/anbennar/anbennar-eu4-dev",
+      "title": "Large EU4 mod architecture and QA"
+    },
+    {
+      "category": "meta",
       "checksum": "4b8c4ad942fe8f3ea4ca877e34e5f5dc93576d12b3a6a8fe3fa4be94bec3a3c1",
       "description": "Explains how to set up a mod's directory structure and .mod file.",
       "file": "meta/mod-structure.md",
@@ -455,6 +495,14 @@
       "file": "meta/save-game-editing.md",
       "source_url": "https://eu4.paradoxwikis.com/Save-game_editing",
       "title": "Save-game editing"
+    },
+    {
+      "category": "meta",
+      "checksum": "aa1c40eebb411151416acf64c14e46d66ca6f835f19df367be9f4866fd3fbbbc",
+      "description": "Separates mod source, history initialization, runtime state, text/compressed saves, and serialized mod identifiers.",
+      "file": "meta/save-game-technical-model.md",
+      "source_url": "https://github.com/nickbabcock/EU4.Savegame",
+      "title": "Save-game technical model"
     },
     {
       "category": "scripting",
@@ -562,12 +610,17 @@
     }
   ],
   "counts": {
-    "article": 70,
+    "article": 76,
+    "content_type": 153,
     "effect": 468,
+    "effect_schema": 256,
+    "entity_schema": 135,
     "modifier": 668,
     "scope": 154,
-    "trigger": 784
+    "scope_type": 14,
+    "trigger": 784,
+    "trigger_schema": 195
   },
-  "parser_version": "2.0.0a1",
+  "parser_version": "2.1.0a1",
   "schema_version": 1
 }

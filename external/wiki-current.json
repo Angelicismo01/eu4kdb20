@@ -1,0 +1,1474 @@
+{
+  "schema_version": "1.0",
+  "category": {
+    "title": "Category:Modding",
+    "url": "https://eu4.paradoxwikis.com/Category:Modding",
+    "oldid": "111344",
+    "license": "CC BY-SA 3.0",
+    "retrieved": "2026-08-13"
+  },
+  "pages": [
+    {
+      "title": "Modding",
+      "url": "https://eu4.paradoxwikis.com/Modding",
+      "oldid": "175490",
+      "last_modified": "Esta página se editó por última vez el 3 dic 2025 a las 16:52.",
+      "content_checksum": "0a4c89cf3f9e898f5a5ac5c7fa515c43cac62dd9baf024a4e070e12f669fc92a",
+      "content_chars": 7805,
+      "headings": [
+        "Sumario",
+        "Game data",
+        "Scripting",
+        "Extra Info",
+        "Tools & utilities",
+        "Extensions",
+        "General Map/Game Editors",
+        "Image Editors",
+        "3D Modelling Tools",
+        "Other Modding Tools",
+        "Miscellaneous",
+        "Tips"
+      ]
+    },
+    {
+      "title": "Scripted function modding",
+      "url": "https://eu4.paradoxwikis.com/Scripted_function_modding",
+      "oldid": "116611",
+      "last_modified": "Esta página se editó por última vez el 12 abr 2020 a las 10:53.",
+      "content_checksum": "bafa2f31d171dc0f222e7b86f15c566fbb440099420e4c5699c93479a042a504",
+      "content_chars": 2480,
+      "headings": []
+    },
+    {
+      "title": "Scripting Tutorial",
+      "url": "https://eu4.paradoxwikis.com/Scripting_Tutorial",
+      "oldid": "175260",
+      "last_modified": "Esta página se editó por última vez el 4 oct 2025 a las 14:59.",
+      "content_checksum": "d8040c46826a663f9693451067e66f0b61175fafb793208e862209c620a665e5",
+      "content_chars": 4521,
+      "headings": [
+        "Sumario",
+        "The Scripting Model",
+        "The Game State",
+        "Scopes",
+        "Effects",
+        "Triggers",
+        "Modifiers"
+      ]
+    },
+    {
+      "title": "User:Theolaa/sandbox/3D Model Modding",
+      "url": "https://eu4.paradoxwikis.com/User:Theolaa/sandbox/3D_Model_Modding",
+      "oldid": "172774",
+      "last_modified": "Esta página se editó por última vez el 27 mar 2025 a las 04:05.",
+      "content_checksum": "e318bf87a44334066051ef4b4c527c66bba9e98473551ea2358d7313d1d05914",
+      "content_chars": 3289,
+      "headings": [
+        "Sumario",
+        "Tools",
+        "Plugin installation",
+        "GFX file",
+        "Asset file"
+      ]
+    },
+    {
+      "title": "Advisor modding",
+      "url": "https://eu4.paradoxwikis.com/Advisor_modding",
+      "oldid": "141131",
+      "last_modified": "Esta página se editó por última vez el 14 ene 2022 a las 16:17.",
+      "content_checksum": "95619a48104aa0812c1e3b9ce000ae7b83eb2fbefb00e062276c80f42e5a196e",
+      "content_chars": 5351,
+      "headings": [
+        "Sumario",
+        "Quick checklist",
+        "Adding an advisor",
+        "Chance",
+        "AI",
+        "Localisation",
+        "Portraits",
+        "Portrait icons"
+      ]
+    },
+    {
+      "title": "Age modding",
+      "url": "https://eu4.paradoxwikis.com/Age_modding",
+      "oldid": "167744",
+      "last_modified": "Esta página se editó por última vez el 20 jun 2024 a las 09:43.",
+      "content_checksum": "3f355f9b7de26a668c8e21d56ec42884296639bab39aa8ca1dc05164fe6cd4c1",
+      "content_chars": 5493,
+      "headings": [
+        "Sumario",
+        "Ages",
+        "Absolutism entries",
+        "Abilities",
+        "Interface",
+        "Abilites and Objectives",
+        "Topbar",
+        "Localisation"
+      ]
+    },
+    {
+      "title": "Ages modding",
+      "url": "https://eu4.paradoxwikis.com/Ages_modding",
+      "oldid": "123096",
+      "last_modified": "Esta página se editó por última vez el 18 jun 2020 a las 01:22.",
+      "content_checksum": "019264afd6abf68cb5c1f6833eea803e8dd4cf110d1b89fce53e5432973ee850",
+      "content_chars": 3435,
+      "headings": [
+        "Adding an Age",
+        "Localization"
+      ]
+    },
+    {
+      "title": "Building modding",
+      "url": "https://eu4.paradoxwikis.com/Building_modding",
+      "oldid": "168678",
+      "last_modified": "Esta página se editó por última vez el 19 ago 2024 a las 16:53.",
+      "content_checksum": "37d3a9eb461147a8b113e0b80b56d4162832bf7dcfa5eb34ba3d2489eac09ce4",
+      "content_chars": 8529,
+      "headings": [
+        "Sumario",
+        "Adding a building",
+        "Technology",
+        "Interface",
+        "Localisation"
+      ]
+    },
+    {
+      "title": "Casus belli modding",
+      "url": "https://eu4.paradoxwikis.com/Casus_belli_modding",
+      "oldid": "175426",
+      "last_modified": "Esta página se editó por última vez el 6 nov 2025 a las 22:25.",
+      "content_checksum": "11f324fba1212020a15f93308e0a1609ea60fd0b0d11c56ba3448bdff3a762cc",
+      "content_chars": 5816,
+      "headings": [
+        "Sumario",
+        "Description",
+        "Prerequisites",
+        "War goal",
+        "The structure of war goal",
+        "Localisation",
+        "List of peace options"
+      ]
+    },
+    {
+      "title": "Checksum",
+      "url": "https://eu4.paradoxwikis.com/Checksum",
+      "oldid": "164145",
+      "last_modified": "Esta página se editó por última vez el 5 mar 2024 a las 19:00.",
+      "content_checksum": "eb6e53dbd5dda4322783dfe45be72774e6919eec0dd74c8d08ec160e2dca7e43",
+      "content_chars": 4733,
+      "headings": [
+        "Sumario",
+        "Finding the checksum",
+        "Usage in installation",
+        "Use in multiplayer",
+        "Use in 'Ironman' mode",
+        "What affects the checksum?"
+      ]
+    },
+    {
+      "title": "Clausewitz Scenario Editor",
+      "url": "https://eu4.paradoxwikis.com/Clausewitz_Scenario_Editor",
+      "oldid": "156041",
+      "last_modified": "Esta página se editó por última vez el 18 jul 2023 a las 19:41.",
+      "content_checksum": "96ca1e561af6054c498b0c12e48b7db55f70e73e680cd12c8e302d7cd6c99f1b",
+      "content_chars": 5735,
+      "headings": [
+        "Sumario",
+        "Installation",
+        "Running",
+        "Using the editor",
+        "Editing",
+        "Mapmodes",
+        "Getting help"
+      ]
+    },
+    {
+      "title": "Colonial regions modding",
+      "url": "https://eu4.paradoxwikis.com/Colonial_regions_modding",
+      "oldid": "123633",
+      "last_modified": "Esta página se editó por última vez el 20 jun 2020 a las 14:43.",
+      "content_checksum": "8587e6094e46ed010fa5682b7ccca7054d1854c4d7f094e5d8c52661d60b179e",
+      "content_chars": 7097,
+      "headings": [
+        "Sumario",
+        "Colonial region name",
+        "Localising colonial region names",
+        "Color",
+        "Random new world",
+        "Province attributes",
+        "Trade goods",
+        "Culture",
+        "Religion",
+        "Member provinces",
+        "Colonial nation names",
+        "Generic names",
+        "Specific names",
+        "Localising colonial nation names"
+      ]
+    },
+    {
+      "title": "Console commands",
+      "url": "https://eu4.paradoxwikis.com/Console_commands",
+      "oldid": "175799",
+      "last_modified": "Esta página se editó por última vez el 1 abr 2026 a las 09:50.",
+      "content_checksum": "5c1d3a418ad68eec784626e40ed985a1d367c8a51968c16b310bcb171b48aad3",
+      "content_chars": 38421,
+      "headings": [
+        "Sumario",
+        "Commonly used",
+        "List of commands",
+        "Casus belli IDs",
+        "List of events",
+        "See also"
+      ]
+    },
+    {
+      "title": "Country creation",
+      "url": "https://eu4.paradoxwikis.com/Country_creation",
+      "oldid": "175323",
+      "last_modified": "Esta página se editó por última vez el 20 oct 2025 a las 10:59.",
+      "content_checksum": "613e5ff378f38137a293c6edb57810b085c74634e48979daa056617e3e0b23a1",
+      "content_chars": 10219,
+      "headings": [
+        "Sumario",
+        "Quick check-list[editar | editar código]",
+        "Country tag[editar | editar código]",
+        "Country file[editar | editar código]",
+        "Graphical culture[editar | editar código]",
+        "Color[editar | editar código]",
+        "Revolutionary colors[editar | editar código]",
+        "Historical idea groups[editar | editar código]",
+        "Historical units[editar | editar código]",
+        "Monarch names[editar | editar código]",
+        "Leader names[editar | editar código]",
+        "Ship names[editar | editar código]",
+        "Army names[editar | editar código]",
+        "Fleet names[editar | editar código]",
+        "Country history[editar | editar código]",
+        "Government[editar | editar código]",
+        "Mercantilism[editar | editar código]",
+        "Technology group[editar | editar código]",
+        "Religion[editar | editar código]",
+        "Culture[editar | editar código]",
+        "Capital[editar | editar código]",
+        "History[editar | editar código]",
+        "Localisation[editar | editar código]",
+        "Flag[editar | editar código]",
+        "Setting up Country Traditions and Ideas[editar | editar código]",
+        "Adding the country to the game[editar | editar código]",
+        "Adding countries by event, mission or decision[editar | editar código]",
+        "Adding countries with province history[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Culture modding",
+      "url": "https://eu4.paradoxwikis.com/Culture_modding",
+      "oldid": "131574",
+      "last_modified": "Esta página se editó por última vez el 27 ene 2021 a las 23:50.",
+      "content_checksum": "4f160b539d513fd76ef9ab5285a25098ad35d6c4922e17f564e870acf19cb7a6",
+      "content_chars": 6779,
+      "headings": [
+        "Sumario",
+        "Adding a culture group containing one culture[editar | editar código]",
+        "Adding a culture group containing several cultures[editar | editar código]",
+        "Naming cultures[editar | editar código]",
+        "Modifying existing cultures[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Customizable localization",
+      "url": "https://eu4.paradoxwikis.com/Customizable_localization",
+      "oldid": "140734",
+      "last_modified": "Esta página se editó por última vez el 19 dic 2021 a las 00:58.",
+      "content_checksum": "0ff555a1b6cb4746355d1bb55d6a62996d26ad8a6f013e2676045e175a870ccb",
+      "content_chars": 5451,
+      "headings": [
+        "Sumario",
+        "Defining a custom bracket command[editar | editar código]",
+        "Attribute \"random\"[editar | editar código]",
+        "Localizing strings[editar | editar código]",
+        "Use in localisation[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Decision modding",
+      "url": "https://eu4.paradoxwikis.com/Decision_modding",
+      "oldid": "174454",
+      "last_modified": "Esta página se editó por última vez el 10 jul 2025 a las 21:07.",
+      "content_checksum": "3c15ed8f3dcefdd91577592585208806077771260d2f25632c047f817bcfb60b",
+      "content_chars": 6550,
+      "headings": [
+        "Sumario",
+        "Creating the decision[editar | editar código]",
+        "Decision title[editar | editar código]",
+        "Potential[editar | editar código]",
+        "Allow[editar | editar código]",
+        "Provinces to highlight[editar | editar código]",
+        "Effect[editar | editar código]",
+        "Ai will do[editar | editar código]",
+        "AI importance[editar | editar código]",
+        "AI Restrictions[editar | editar código]",
+        "Localisation[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Defines",
+      "url": "https://eu4.paradoxwikis.com/Defines",
+      "oldid": null,
+      "last_modified": "",
+      "content_checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "content_chars": 0,
+      "headings": []
+    },
+    {
+      "title": "Diplomatic action modding",
+      "url": "https://eu4.paradoxwikis.com/Diplomatic_action_modding",
+      "oldid": "164043",
+      "last_modified": "Esta página se editó por última vez el 1 mar 2024 a las 16:39.",
+      "content_checksum": "916dc0bbaf27dcdb2e08abe41e2697bdb79e59b577cfd2861062873034d8eb86",
+      "content_chars": 7315,
+      "headings": [
+        "Sumario",
+        "Diplomatic actions[editar | editar código]",
+        "Hardcoded limitations[editar | editar código]",
+        "New diplomatic actions[editar | editar código]",
+        "Categories[editar | editar código]",
+        "Localisation[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Disaster modding",
+      "url": "https://eu4.paradoxwikis.com/Disaster_modding",
+      "oldid": "157036",
+      "last_modified": "Esta página se editó por última vez el 21 ago 2023 a las 16:38.",
+      "content_checksum": "3d076fa76902fd967476ed6e5a776fb505b1da153e26adaa2bbe65652ab139b3",
+      "content_chars": 7585,
+      "headings": [
+        "The disaster file[editar | editar código]",
+        "Localisation[editar | editar código]",
+        "Disaster icon[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Economic list of provinces",
+      "url": "https://eu4.paradoxwikis.com/Economic_list_of_provinces",
+      "oldid": "166217",
+      "last_modified": "",
+      "content_checksum": "f4dd3d874dd87685f0be227167001fed2a3197d49c0d1dd3e9b03d544ae5a245",
+      "content_chars": 60132,
+      "headings": []
+    },
+    {
+      "title": "Effects",
+      "url": "https://eu4.paradoxwikis.com/Effects",
+      "oldid": null,
+      "last_modified": "",
+      "content_checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "content_chars": 0,
+      "headings": []
+    },
+    {
+      "title": "Empire of China modding",
+      "url": "https://eu4.paradoxwikis.com/Empire_of_China_modding",
+      "oldid": "123663",
+      "last_modified": "Esta página se editó por última vez el 20 jun 2020 a las 17:51.",
+      "content_checksum": "e3026ad013a920028c70e85b407cac36753b942cc54b5dc7307c5aa3cd02adb8",
+      "content_chars": 2753,
+      "headings": [
+        "Adding a Chinese reform[editar | editar código]",
+        "Adding a Chinese decree[editar | editar código]",
+        "Localisation[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Estate modding",
+      "url": "https://eu4.paradoxwikis.com/Estate_modding",
+      "oldid": "168658",
+      "last_modified": "Esta página se editó por última vez el 17 ago 2024 a las 04:18.",
+      "content_checksum": "801ffb787f4cfb27960efb6fc75deef27e57bbc44bbe8607b74e0d9524e7cde9",
+      "content_chars": 11807,
+      "headings": [
+        "Sumario",
+        "Estates[editar | editar código]",
+        "Estate Privileges[editar | editar código]",
+        "Estate Agendas[editar | editar código]",
+        "Firing Agendas[editar | editar código]",
+        "Estate Preload[editar | editar código]",
+        "Estate Crown Land[editar | editar código]",
+        "Interface[editar | editar código]",
+        "GFX[editar | editar código]",
+        "Localisation[editar | editar código]"
+      ]
+    },
+    {
+      "title": "EU4 Mod Editing Tool",
+      "url": "https://eu4.paradoxwikis.com/EU4_Mod_Editing_Tool",
+      "oldid": "169670",
+      "last_modified": "Esta página se editó por última vez el 18 oct 2024 a las 20:06.",
+      "content_checksum": "198d7055856217f748a56f8ad286ad77825f4367ca054d8f72ac7f613710b6ab",
+      "content_chars": 5976,
+      "headings": [
+        "Sumario",
+        "Installation[editar | editar código]",
+        "Functions[editar | editar código]",
+        "Loading[editar | editar código]",
+        "Usage[editar | editar código]",
+        "Footnotes[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Event modding",
+      "url": "https://eu4.paradoxwikis.com/Event_modding",
+      "oldid": "175818",
+      "last_modified": "Esta página se editó por última vez el 14 abr 2026 a las 17:45.",
+      "content_checksum": "9f8a24110ff8b8a1fc06507c7e894d36d1c07b3945f532d39886fc640928851d",
+      "content_chars": 26179,
+      "headings": [
+        "Sumario",
+        "Country or province event?[editar | editar código]",
+        "The event id[editar | editar código]",
+        "On the importance of namespaces[editar | editar código]",
+        "The title and description[editar | editar código]",
+        "The picture[editar | editar código]",
+        "Fire only once?[editar | editar código]",
+        "Hidden?[editar | editar código]",
+        "The trigger[editar | editar código]",
+        "Mean time to happen[editar | editar código]",
+        "Is triggered only[editar | editar código]",
+        "Using is_triggered_only together with triggers[editar | editar código]",
+        "Immediate effects[editar | editar código]",
+        "After effects[editar | editar código]",
+        "Options[editar | editar código]",
+        "Trigger[editar | editar código]",
+        "Highlight[editar | editar código]",
+        "Goto[editar | editar código]",
+        "If[editar | editar código]",
+        "AI chance[editar | editar código]",
+        "Event targets[editar | editar código]",
+        "Debugging events[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Faction modding",
+      "url": "https://eu4.paradoxwikis.com/Faction_modding",
+      "oldid": "169327",
+      "last_modified": "Esta página se editó por última vez el 3 oct 2024 a las 15:47.",
+      "content_checksum": "5bd3b1398c7a1f6ff9018b9bdd5609a34f5bf6a9e338fdbe3b3aa1bae2070007",
+      "content_chars": 4327,
+      "headings": [
+        "Sumario",
+        "Modding Factions[editar | editar código]",
+        "Adding a Faction[editar | editar código]",
+        "Using a Faction[editar | editar código]",
+        "Faction Influence[editar | editar código]",
+        "Localisation[editar | editar código]",
+        "Interface[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Font modding",
+      "url": "https://eu4.paradoxwikis.com/Font_modding",
+      "oldid": "162642",
+      "last_modified": "Esta página se editó por última vez el 8 ene 2024 a las 20:19.",
+      "content_checksum": "097a0c05a49cd911ad2a58ce0446c9db646d7c5dc10cb47979572249fad0ea67",
+      "content_chars": 7330,
+      "headings": [
+        "Sumario",
+        "Creating a New Font[editar | editar código]",
+        "Font Settings[editar | editar código]",
+        "Export Options[editar | editar código]",
+        "Saving the Font[editar | editar código]",
+        "Using a New Font[editar | editar código]",
+        "Kerning[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Geographical list of provinces",
+      "url": "https://eu4.paradoxwikis.com/Geographical_list_of_provinces",
+      "oldid": "166219",
+      "last_modified": "Esta página se editó por última vez el 16 may 2024 a las 17:44.",
+      "content_checksum": "f1cf8a2ca871304e07fe9d6f72c51a98d5e83606084a0fe13c8c1650c949fa5f",
+      "content_chars": 200011,
+      "headings": []
+    },
+    {
+      "title": "Government mechanic modding",
+      "url": "https://eu4.paradoxwikis.com/Government_mechanic_modding",
+      "oldid": "175469",
+      "last_modified": "Esta página se editó por última vez el 29 nov 2025 a las 20:50.",
+      "content_checksum": "022a0a514e155392460379671c6a79e64c9292780f335eabe47399289a2e3acf",
+      "content_chars": 21781,
+      "headings": [
+        "Sumario",
+        "General Format[editar | editar código]",
+        "Definition[editar | editar código]",
+        "Base Game Example Code[editar | editar código]",
+        "Localisation[editar | editar código]",
+        "Alert icon[editar | editar código]",
+        "Definition[editar | editar código]",
+        "Interface Definition[editar | editar código]",
+        "Available trigger[editar | editar código]",
+        "Powers[editar | editar código]",
+        "Definition[editar | editar código]",
+        "Modifiers[editar | editar código]",
+        "Localisation[editar | editar código]",
+        "Usage in Triggers[editar | editar código]",
+        "Usage in Effects[editar | editar código]",
+        "Interactions[editar | editar código]",
+        "Definition[editar | editar código]",
+        "Localisation[editar | editar código]",
+        "GUI Set Up[editar | editar código]",
+        "General Information[editar | editar código]",
+        "Combined GUI for Power and Interaction[editar | editar código]",
+        "Individual GUI for Power[editar | editar código]",
+        "Individual GUI for Interaction[editar | editar código]",
+        "Sprite Types for Progressbars[editar | editar código]",
+        "References[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Government modding",
+      "url": "https://eu4.paradoxwikis.com/Government_modding",
+      "oldid": "163606",
+      "last_modified": "Esta página se editó por última vez el 19 feb 2024 a las 06:28.",
+      "content_checksum": "0922f6878ea00a8d4e31f2c081a280ee76a5560888283f68dad1a2bb394112fb",
+      "content_chars": 20198,
+      "headings": [
+        "Sumario",
+        "Governments[editar | editar código]",
+        "Government reforms[editar | editar código]",
+        "Basic Reform[editar | editar código]",
+        "General Reforms[editar | editar código]",
+        "Attributes[editar | editar código]",
+        "Government Reform Icons[editar | editar código]",
+        "Government setup[editar | editar código]",
+        "Native Federation and Advancement Mechanics[editar | editar código]",
+        "Government ranks[editar | editar código]",
+        "Localization[editar | editar código]",
+        "Legacy Content[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Graphical asset modding",
+      "url": "https://eu4.paradoxwikis.com/Graphical_asset_modding",
+      "oldid": "168241",
+      "last_modified": "Esta página se editó por última vez el 5 jul 2024 a las 16:53.",
+      "content_checksum": "7cf3de3a05841b9b64b861b560471cc38dcbe44d025a5fb9f11ea69175851b02",
+      "content_chars": 14681,
+      "headings": [
+        "Sumario",
+        "spriteType[editar | editar código]",
+        "frameAnimatedSpriteType[editar | editar código]",
+        "progressbartype[editar | editar código]",
+        "corneredTileSpriteType[editar | editar código]",
+        "maskedShieldType[editar | editar código]",
+        "animatedmaptext[editar | editar código]",
+        "textcolors[editar | editar código]",
+        "bitmapfont[editar | editar código]",
+        "Compression settings for .dds in paint.net[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Great project modding",
+      "url": "https://eu4.paradoxwikis.com/Great_project_modding",
+      "oldid": "175159",
+      "last_modified": "Esta página se editó por última vez el 23 sep 2025 a las 12:05.",
+      "content_checksum": "78180d0aed0381899115ca1b1d889d2dca05bc742ae21c637ff28178d9f1fb11",
+      "content_chars": 10535,
+      "headings": [
+        "Sumario",
+        "Great Projects[editar | editar código]",
+        "Great Project Image[editar | editar código]",
+        "Adjacencies[editar | editar código]",
+        "Map[editar | editar código]",
+        "Decisions[editar | editar código]",
+        "Localisation[editar | editar código]"
+      ]
+    },
+    {
+      "title": "History modding",
+      "url": "https://eu4.paradoxwikis.com/History_modding",
+      "oldid": "175172",
+      "last_modified": "Esta página se editó por última vez el 25 sep 2025 a las 05:09.",
+      "content_checksum": "aa34592fe92d92f7481d8e911d4dc2a0d5115051c994d034fe84c4a71e80904b",
+      "content_chars": 16650,
+      "headings": [
+        "Sumario",
+        "Country[editar | editar código]",
+        "Compatibility - Partial Edits[editar | editar código]",
+        "Province[editar | editar código]",
+        "Compatibility - Partial Overwrites[editar | editar código]",
+        "Diplomacy[editar | editar código]",
+        "Holy Roman Emperor[editar | editar código]",
+        "Celestial Emperor[editar | editar código]",
+        "Relations[editar | editar código]",
+        "Dependency[editar | editar código]",
+        "Wars[editar | editar código]",
+        "Advisors[editar | editar código]",
+        "Troubleshooting[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Holy Roman Empire modding",
+      "url": "https://eu4.paradoxwikis.com/Holy_Roman_Empire_modding",
+      "oldid": "150866",
+      "last_modified": "Esta página se editó por última vez el 10 abr 2023 a las 22:37.",
+      "content_checksum": "e21447b9e412e7e8638662815c113a0a6c8596839cd6be369175e5629275f9a6",
+      "content_chars": 6954,
+      "headings": [
+        "Sumario",
+        "Adding/Removing provinces in the empire[editar | editar código]",
+        "Setting electors[editar | editar código]",
+        "Setting the emperor[editar | editar código]",
+        "Religion[editar | editar código]",
+        "Imperial reforms[editar | editar código]",
+        "Scopes[editar | editar código]",
+        "Localisation[editar | editar código]",
+        "Reform Images[editar | editar código]",
+        "Imperial incidents[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Idea group modding",
+      "url": "https://eu4.paradoxwikis.com/Idea_group_modding",
+      "oldid": "175691",
+      "last_modified": "Esta página se editó por última vez el 10 feb 2026 a las 04:59.",
+      "content_checksum": "55544233a84f02fc90bf399d96e8977a1e49d4308c8d78590d5b65d6198f1fa2",
+      "content_chars": 6948,
+      "headings": [
+        "Sumario",
+        "Idea group structure[editar | editar código]",
+        "Individual ideas[editar | editar código]",
+        "Bonuses[editar | editar código]",
+        "Triggers[editar | editar código]",
+        "Basic ideas[editar | editar código]",
+        "AI[editar | editar código]",
+        "National ideas[editar | editar código]",
+        "Traditions[editar | editar código]",
+        "Assignment of national ideas[editar | editar código]",
+        "Icons[editar | editar código]",
+        "Localisation[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Institutions modding",
+      "url": "https://eu4.paradoxwikis.com/Institutions_modding",
+      "oldid": "159239",
+      "last_modified": "Esta página se editó por última vez el 28 oct 2023 a las 03:55.",
+      "content_checksum": "2fc3fb73e1bf99d7412dba07f56c8b6d086d93aa8fe22abf9dd73284cba2f7fe",
+      "content_chars": 3926,
+      "headings": [
+        "Institution file[editar | editar código]",
+        "GFX[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Interface modding",
+      "url": "https://eu4.paradoxwikis.com/Interface_modding",
+      "oldid": "176010",
+      "last_modified": "Esta página se editó por última vez el 28 jul 2026 a las 01:46.",
+      "content_checksum": "b57e0fac4e47a47821d79557f2c478badc1e0920dc26cab20fbaa02629b9f8c4",
+      "content_chars": 23749,
+      "headings": [
+        "Sumario",
+        "Overview[editar | editar código]",
+        "Containers[editar | editar código]",
+        "windowType[editar | editar código]",
+        "scrollbarType[editar | editar código]",
+        "Elements[editar | editar código]",
+        "iconType[editar | editar código]",
+        "instantTextBoxType[editar | editar código]",
+        "guiButtonType[editar | editar código]",
+        "smoothListboxType[editar | editar código]",
+        "listboxType[editar | editar código]",
+        "checkboxType[editar | editar código]",
+        "editBoxType[editar | editar código]",
+        "OverlappingElementsBoxType[editar | editar código]",
+        "Position and Orientation[editar | editar código]",
+        "Resolution Checks[editar | editar código]",
+        "Custom GUI scopes[editar | editar código]"
+      ]
+    },
+    {
+      "title": "JoroDox mod making tool",
+      "url": "https://eu4.paradoxwikis.com/JoroDox_mod_making_tool",
+      "oldid": "172765",
+      "last_modified": "Esta página se editó por última vez el 27 mar 2025 a las 02:30.",
+      "content_checksum": "51c21ce1e1c6efa2f710b49d58a8334c00358622af4f6930123eac32a4c67fa1",
+      "content_chars": 3871,
+      "headings": [
+        "Sumario",
+        "Confirmed games this works with[editar | editar código]",
+        "Installation[editar | editar código]",
+        "Feature list[editar | editar código]",
+        "General Features[editar | editar código]",
+        "3D Modelling Features[editar | editar código]",
+        "Support & compatibility[editar | editar código]",
+        "History[editar | editar código]"
+      ]
+    },
+    {
+      "title": "List of common mission triggers",
+      "url": "https://eu4.paradoxwikis.com/List_of_common_mission_triggers",
+      "oldid": "135545",
+      "last_modified": "Esta página se editó por última vez el 7 may 2021 a las 06:41.",
+      "content_checksum": "a39a51c328c28c664dc57cc3bf4de7ef5367695c84771a8053339dc12a109787",
+      "content_chars": 19532,
+      "headings": [
+        "Sumario",
+        "Conquest missions[editar | editar código]",
+        "Military missions[editar | editar código]",
+        "Development[editar | editar código]",
+        "Administrative missions[editar | editar código]",
+        "Diplomatic missions[editar | editar código]",
+        "Trade missions[editar | editar código]",
+        "Economic missions[editar | editar código]",
+        "Religious missions[editar | editar código]",
+        "Colonial & discovery missions[editar | editar código]",
+        "Holy Roman Empire[editar | editar código]",
+        "Culture missions[editar | editar código]"
+      ]
+    },
+    {
+      "title": "List of event pictures",
+      "url": "https://eu4.paradoxwikis.com/List_of_event_pictures",
+      "oldid": "175439",
+      "last_modified": "Esta página se editó por última vez el 12 nov 2025 a las 22:04.",
+      "content_checksum": "f81a75a74ed2bd8dae46ea3bf3fb5cd6d6de10844ef30e772416f4d5987f0731",
+      "content_chars": 71013,
+      "headings": [
+        "Sumario",
+        "Overview[editar | editar código]",
+        "List[editar | editar código]",
+        "Unused event pictures[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Lists of provinces",
+      "url": "https://eu4.paradoxwikis.com/Lists_of_provinces",
+      "oldid": "145194",
+      "last_modified": "Esta página se editó por última vez el 17 sep 2022 a las 21:34.",
+      "content_checksum": "4bfda98984cf9df60de5a59fa7cc859f75706a6dfa330beee7813783d334f7e7",
+      "content_chars": 797,
+      "headings": []
+    },
+    {
+      "title": "Localisation",
+      "url": "https://eu4.paradoxwikis.com/Localisation",
+      "oldid": "175833",
+      "last_modified": "Esta página se editó por última vez el 19 abr 2026 a las 17:27.",
+      "content_checksum": "a31a1af00a0ee6ea57c389d9a481af1fd369c3fa1363c6416dc5c10f4ec391ad",
+      "content_chars": 21260,
+      "headings": [
+        "Sumario",
+        "Format[editar | editar código]",
+        "Text formatting[editar | editar código]",
+        "Variables[editar | editar código]",
+        "Bracket Commands[editar | editar código]",
+        "@TAG[editar | editar código]",
+        "Keys[editar | editar código]",
+        "Replace localisation keys[editar | editar código]",
+        "Cultural province names[editar | editar código]",
+        "Icons[editar | editar código]",
+        "Importing/exporting text to translate it[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Map modding",
+      "url": "https://eu4.paradoxwikis.com/Map_modding",
+      "oldid": "175745",
+      "last_modified": "Esta página se editó por última vez el 12 mar 2026 a las 12:55.",
+      "content_checksum": "124f2dcb94912316b9bc394abe203b1a1a804fcad0343349e8faef8c2c2ceb0a",
+      "content_chars": 25985,
+      "headings": [
+        "Sumario",
+        "Province map[editar | editar código]",
+        "Terrain map[editar | editar código]",
+        "Tree map[editar | editar código]",
+        "River map[editar | editar código]",
+        "Height map[editar | editar código]",
+        "Normal map[editar | editar código]",
+        "Color maps[editar | editar código]",
+        "Water map[editar | editar código]",
+        "Reflection map[editar | editar código]",
+        "default.map[editar | editar código]",
+        "Adjacencies[editar | editar código]",
+        "Areas[editar | editar código]",
+        "Regions[editar | editar código]",
+        "Superregions[editar | editar código]",
+        "Continents[editar | editar código]",
+        "Province Groups[editar | editar código]",
+        "Ambient Objects[editar | editar código]",
+        "Positions[editar | editar código]",
+        "Terrain[editar | editar código]",
+        "Terrain Atlas[editar | editar código]",
+        "Climate[editar | editar código]",
+        "Trade winds[editar | editar código]",
+        "Seasons[editar | editar código]",
+        "Elevated Lakes[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Map Modding Quick Reference",
+      "url": "https://eu4.paradoxwikis.com/Map_Modding_Quick_Reference",
+      "oldid": "173611",
+      "last_modified": "Esta página se editó por última vez el 21 abr 2025 a las 17:17.",
+      "content_checksum": "da2f2aa831201c3ff7879e92ce761c0b976a2c81f71831cdb796d41b53e1374c",
+      "content_chars": 7835,
+      "headings": [
+        "Sumario",
+        "Gimp Export Settings[editar | editar código]",
+        "Photoshop Export Settings[editar | editar código]",
+        "Paint.NET Export Settings[editar | editar código]",
+        "Gimp Normal Map Generation[editar | editar código]",
+        "Notes on working with indexed images[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Mercenaries modding",
+      "url": "https://eu4.paradoxwikis.com/Mercenaries_modding",
+      "oldid": "167574",
+      "last_modified": "Esta página se editó por última vez el 14 jun 2024 a las 18:38.",
+      "content_checksum": "b4cc36829fb33a69e88024fa5b87ae48e06a2951ef3d9fb962e46ca7f156e18e",
+      "content_chars": 6902,
+      "headings": [
+        "Sumario",
+        "Definition of a Mercenary Company[editar | editar código]",
+        "Composition of a Mercenary Company[editar | editar código]",
+        "Localisation of Mercenary Companies[editar | editar código]",
+        "Relevant to Modding Mercenary Companies[editar | editar código]",
+        "Defines[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Mission modding",
+      "url": "https://eu4.paradoxwikis.com/Mission_modding",
+      "oldid": "163967",
+      "last_modified": "Esta página se editó por última vez el 22 feb 2024 a las 03:48.",
+      "content_checksum": "cde8c9775eeb0a1c8b283bef150072bb431b612b719ced2f3d3a878d21488542",
+      "content_chars": 8039,
+      "headings": [
+        "Sumario",
+        "Overriding missions[editar | editar código]",
+        "Missions[editar | editar código]",
+        "Interface[editar | editar código]",
+        "Localisation[editar | editar código]",
+        "Index of missions[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Mod structure",
+      "url": "https://eu4.paradoxwikis.com/Mod_structure",
+      "oldid": "176018",
+      "last_modified": "Esta página se editó por última vez el 30 jul 2026 a las 19:32.",
+      "content_checksum": "98316ed02f136295e6b586cda4643a89db77aec6020d69f8a5f56a35407733c2",
+      "content_chars": 23173,
+      "headings": [
+        "Sumario",
+        ".mod file[editar | editar código]",
+        "Steam tags[editar | editar código]",
+        "General notes[editar | editar código]",
+        "Mod folder[editar | editar código]",
+        "Submod[editar | editar código]",
+        "Uploading The Mod[editar | editar código]",
+        "What is in each folder[editar | editar código]",
+        "common[editar | editar código]",
+        "decisions[editar | editar código]",
+        "events[editar | editar código]",
+        "gfx[editar | editar código]",
+        "history[editar | editar código]",
+        "interface[editar | editar código]",
+        "localisation[editar | editar código]",
+        "map[editar | editar código]",
+        "missions[editar | editar código]",
+        "References[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Mod troubleshooting",
+      "url": "https://eu4.paradoxwikis.com/Mod_troubleshooting",
+      "oldid": "172142",
+      "last_modified": "Esta página se editó por última vez el 1 mar 2025 a las 17:54.",
+      "content_checksum": "4a63744827918b2112251eb110b503e4d3e54d1186a347d677fdecf3e66ace40",
+      "content_chars": 12155,
+      "headings": [
+        "Sumario",
+        "Overview[editar | editar código]",
+        "Testing[editar | editar código]",
+        "Loading[editar | editar código]",
+        "Log files[editar | editar código]",
+        "Debugging[editar | editar código]",
+        "Crashes[editar | editar código]",
+        "Profiling[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Model modding",
+      "url": "https://eu4.paradoxwikis.com/Model_modding",
+      "oldid": "145815",
+      "last_modified": "Esta página se editó por última vez el 28 sep 2022 a las 09:13.",
+      "content_checksum": "bf2037bf71cedc505e092008cd43e0409dde9f4d6df9c21dce3bbd4a25ea52e9",
+      "content_chars": 8646,
+      "headings": [
+        "Sumario",
+        "Overview[editar | editar código]",
+        "Unit Models[editar | editar código]",
+        "Armies[editar | editar código]",
+        "Fleets[editar | editar código]",
+        "DLC[editar | editar código]",
+        "3D models[editar | editar código]",
+        "Types of models[editar | editar código]",
+        "Shaders[editar | editar código]",
+        "Unit Models[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Modifier list",
+      "url": "https://eu4.paradoxwikis.com/Modifier_list",
+      "oldid": "175956",
+      "last_modified": "Esta página se editó por última vez el 18 jun 2026 a las 03:37.",
+      "content_checksum": "3bb00e02f2dc3ad80e7dd42bb9a914f0c4c81db7e25abf0b40e875faa38a1ee3",
+      "content_chars": 101158,
+      "headings": [
+        "Sumario",
+        "Overview[editar | editar código]",
+        "Country modifiers[editar | editar código]",
+        "Military[editar | editar código]",
+        "Mercenary[editar | editar código]",
+        "Special Regiments[editar | editar código]",
+        "Navy[editar | editar código]",
+        "Flagships[editar | editar código]",
+        "Special Ships[editar | editar código]",
+        "Diplomacy[editar | editar código]",
+        "Economy[editar | editar código]",
+        "Core Creation[editar | editar código]",
+        "Technology[editar | editar código]",
+        "Court[editar | editar código]",
+        "Government[editar | editar código]",
+        "Estates[editar | editar código]",
+        "Holy Roman Empire[editar | editar código]",
+        "Culture[editar | editar código]",
+        "Stability[editar | editar código]",
+        "Subject[editar | editar código]",
+        "Espionage[editar | editar código]",
+        "Religion[editar | editar código]",
+        "Colonisation[editar | editar código]",
+        "Trade[editar | editar código]",
+        "Province modifiers[editar | editar código]",
+        "Military[editar | editar código]",
+        "Special Regiments[editar | editar código]",
+        "Navy[editar | editar código]",
+        "Special Ships[editar | editar código]",
+        "Diplomacy[editar | editar código]",
+        "Economy[editar | editar código]",
+        "Technology[editar | editar código]",
+        "Culture[editar | editar código]",
+        "Stability[editar | editar código]",
+        "Religion[editar | editar código]",
+        "Colonisation[editar | editar código]",
+        "Trade[editar | editar código]",
+        "Unique modifiers[editar | editar código]",
+        "Unit Scope[editar | editar código]",
+        "Removed modifiers[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Modifier modding",
+      "url": "https://eu4.paradoxwikis.com/Modifier_modding",
+      "oldid": "172248",
+      "last_modified": "Esta página se editó por última vez el 11 mar 2025 a las 20:41.",
+      "content_checksum": "3033b6c3b3ec4cc58eab53f717ceed96f4502057f3b24ec160e56d2f68db6b48",
+      "content_chars": 7914,
+      "headings": [
+        "Sumario",
+        "Static modifiers[editar | editar código]",
+        "Timed modifiers[editar | editar código]",
+        "Opinion modifiers[editar | editar código]",
+        "Event modifiers[editar | editar código]",
+        "Trade modifiers[editar | editar código]",
+        "Triggered modifiers[editar | editar código]",
+        "Province triggered modifiers[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Music modding",
+      "url": "https://eu4.paradoxwikis.com/Music_modding",
+      "oldid": "175885",
+      "last_modified": "Esta página se editó por última vez el 19 may 2026 a las 04:16.",
+      "content_checksum": "4ed6c1ee1235c264f93cedb50e0e57df84096a258480e9dd21a101f20336f3a2",
+      "content_chars": 16505,
+      "headings": [
+        "Sumario",
+        "Requirements[editar | editar código]",
+        "Music folder and supporting files[editar | editar código]",
+        "Known working triggers[editar | editar código]",
+        "Main theme loading music[editar | editar código]"
+      ]
+    },
+    {
+      "title": "On Actions",
+      "url": "https://eu4.paradoxwikis.com/On_Actions",
+      "oldid": "175839",
+      "last_modified": "Esta página se editó por última vez el 26 abr 2026 a las 12:52.",
+      "content_checksum": "4739ca2fdd5b1ed65794c5262b9a474d9c141a43851d193cdbbda86515577dd6",
+      "content_chars": 14682,
+      "headings": [
+        "Sumario",
+        "Overview[editar | editar código]",
+        "List[editar | editar código]",
+        "Actions not in the file[editar | editar código]",
+        "Removed on actions[editar | editar código]",
+        "Footnotes[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Parliament modding",
+      "url": "https://eu4.paradoxwikis.com/Parliament_modding",
+      "oldid": "154343",
+      "last_modified": "Esta página se editó por última vez el 21 may 2023 a las 05:44.",
+      "content_checksum": "5251f3f3009eefc0f355a75f73c86644106db81819e6e089921326f385dc53f0",
+      "content_chars": 3761,
+      "headings": [
+        "Adding a Bribe[editar | editar código]",
+        "Adding an Issue[editar | editar código]",
+        "Localisation[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Peace treaty modding",
+      "url": "https://eu4.paradoxwikis.com/Peace_treaty_modding",
+      "oldid": "163461",
+      "last_modified": "Esta página se editó por última vez el 10 feb 2024 a las 21:47.",
+      "content_checksum": "12992840bd423dd2bf46187b1c6bfc4f4c018dc2733176c1860e00361bb4e75e",
+      "content_chars": 5614,
+      "headings": [
+        "Adding a Peace Treaty[editar | editar código]",
+        "Localisation[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Policy modding",
+      "url": "https://eu4.paradoxwikis.com/Policy_modding",
+      "oldid": "174992",
+      "last_modified": "Esta página se editó por última vez el 31 ago 2025 a las 23:10.",
+      "content_checksum": "2b05dde78fffda5d3f1f06ac5910242041911f6576ae1ad062aa1112414cf156",
+      "content_chars": 3635,
+      "headings": [
+        "Adding a policy[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Political list of provinces",
+      "url": "https://eu4.paradoxwikis.com/Political_list_of_provinces",
+      "oldid": "166220",
+      "last_modified": "Esta página se editó por última vez el 16 may 2024 a las 17:44.",
+      "content_checksum": "1ba1634979acd739be1558c58470da6fc4e0f02d73e84da68c9318704f09917f",
+      "content_chars": 145025,
+      "headings": []
+    },
+    {
+      "title": "Province modding",
+      "url": "https://eu4.paradoxwikis.com/Province_modding",
+      "oldid": "141656",
+      "last_modified": "Esta página se editó por última vez el 23 feb 2022 a las 13:54.",
+      "content_checksum": "8ed15f7c7a4398c39160b2f8becfa25bdfe3646bf3c0403ed8a2a2bc601d89f4",
+      "content_chars": 15423,
+      "headings": [
+        "Sumario",
+        "Incompatible programs[editar | editar código]",
+        "GIMP[editar | editar código]",
+        "Setting up shop (Windows)[editar | editar código]",
+        "The \"Skimpy\" Way (Windows)[editar | editar código]",
+        "The Quick Way (Windows)[editar | editar código]",
+        "Setting up shop (Mac)[editar | editar código]",
+        "Setting up shop (Linux)[editar | editar código]",
+        "Editing heightmap.bmp[editar | editar código]",
+        "Editing terrain.bmp[editar | editar código]",
+        "Editing the Color .dds files[editar | editar código]",
+        "Adding a province and editing the provinces.bmp[editar | editar código]",
+        "Adding a new tradenode[editar | editar código]",
+        "Using nudge[editar | editar código]",
+        "Adding adjacencies[editar | editar código]",
+        "End product[editar | editar código]",
+        "How to edit existing provinces[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Random New World modding",
+      "url": "https://eu4.paradoxwikis.com/Random_New_World_modding",
+      "oldid": "175957",
+      "last_modified": "Esta página se editó por última vez el 18 jun 2026 a las 15:07.",
+      "content_checksum": "65a315238673c6e88050b42dd4a7c3a7bac98d494fa2d5dd4c7dfb4b338bab72",
+      "content_chars": 10484,
+      "headings": [
+        "Sumario",
+        "Map Generation[editar | editar código]",
+        "Tweaks[editar | editar código]",
+        "Scenarios[editar | editar código]",
+        "Tiles[editar | editar código]",
+        "Reference[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Rebel modding",
+      "url": "https://eu4.paradoxwikis.com/Rebel_modding",
+      "oldid": "175205",
+      "last_modified": "Esta página se editó por última vez el 28 sep 2025 a las 13:20.",
+      "content_checksum": "8a2650b56699fa4f5551a9633c8b9270a58d064cb75b35841ce9a9d23494defe",
+      "content_chars": 4172,
+      "headings": [
+        "File format[editar | editar código]",
+        "Localisation[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Religion modding",
+      "url": "https://eu4.paradoxwikis.com/Religion_modding",
+      "oldid": "170509",
+      "last_modified": "Esta página se editó por última vez el 5 dic 2024 a las 21:34.",
+      "content_checksum": "e7a2560b310cac73e3d1a1b514e3f1cc758ff2903939bfc2c157eb6f6d964282",
+      "content_chars": 27035,
+      "headings": [
+        "Sumario",
+        "Quick checklist[editar | editar código]",
+        "The religion file[editar | editar código]",
+        "Religion group[editar | editar código]",
+        "Custom and client nation flags[editar | editar código]",
+        "Religion entry[editar | editar código]",
+        "Religion graphics and interface[editar | editar código]",
+        "Icon graphics[editar | editar código]",
+        "Icon interface[editar | editar código]",
+        "Religion interface window[editar | editar código]",
+        "Localisation[editar | editar código]",
+        "Buddhist Karma modding[editar | editar código]",
+        "Personal deity modding[editar | editar código]",
+        "Personal deities file[editar | editar código]",
+        "Personal deity icons[editar | editar código]",
+        "Personal deity localisation[editar | editar código]",
+        "Church Aspects modding[editar | editar código]",
+        "Church Aspects file[editar | editar código]",
+        "Church Aspects GUI[editar | editar código]",
+        "Church Aspects localisation[editar | editar código]",
+        "Centre of Reformation modding[editar | editar código]",
+        "Centre of Reformation localisation[editar | editar código]",
+        "Sound effects[editar | editar código]",
+        "Vanilla religion names[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Ruler Personality modding",
+      "url": "https://eu4.paradoxwikis.com/Ruler_Personality_modding",
+      "oldid": "175672",
+      "last_modified": "Esta página se editó por última vez el 2 feb 2026 a las 10:46.",
+      "content_checksum": "01eb7c311ba9c9af6db11a655c6bc27400a07e348c43f1762018b7a334ae7f0f",
+      "content_chars": 4631,
+      "headings": [
+        "Sumario",
+        "Description[editar | editar código]",
+        "Name[editar | editar código]",
+        "Ruler allow[editar | editar código]",
+        "Consort allow[editar | editar código]",
+        "Heir allow[editar | editar código]",
+        "Chance[editar | editar código]",
+        "Modifiers[editar | editar código]",
+        "Custom AI Explanation[editar | editar código]",
+        "Localisation[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Run files",
+      "url": "https://eu4.paradoxwikis.com/Run_files",
+      "oldid": "164907",
+      "last_modified": "Esta página se editó por última vez el 29 abr 2024 a las 22:41.",
+      "content_checksum": "482924410969dba0616f68ad4318f5bcde88f97c920a3653924f75e05ce919d9",
+      "content_chars": 3291,
+      "headings": [
+        "Testing triggers[editar | editar código]",
+        "Output variables[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Save-game editing",
+      "url": "https://eu4.paradoxwikis.com/Save-game_editing",
+      "oldid": "165477",
+      "last_modified": "Esta página se editó por última vez el 12 may 2024 a las 04:46.",
+      "content_checksum": "affbc18e4c2555d759cf5aefd0c06ebec40e349ebbb93456b0f718999553889f",
+      "content_chars": 33457,
+      "headings": [
+        "Sumario",
+        "File locations[editar | editar código]",
+        "Local saves[editar | editar código]",
+        "Cloud saves[editar | editar código]",
+        "Editing Save[editar | editar código]",
+        "Types[editar | editar código]",
+        "Powerspend[editar | editar código]",
+        "Save File Contents[editar | editar código]",
+        "Player & campaign information[editar | editar código]",
+        "Areas[editar | editar código]",
+        "Other information & Institutions[editar | editar código]",
+        "Trade[editar | editar código]",
+        "Production[editar | editar código]",
+        "Change of price[editar | editar código]",
+        "ID & Dynasties[editar | editar código]",
+        "Rebel faction[editar | editar código]",
+        "Great powers & Empires[editar | editar código]",
+        "Trade leagues[editar | editar código]",
+        "Religion[editar | editar código]",
+        "Events[editar | editar código]",
+        "Provinces[editar | editar código]",
+        "Countries[editar | editar código]",
+        "Active advisors[editar | editar código]",
+        "Diplomacy[editar | editar código]",
+        "Combats[editar | editar código]",
+        "Wars[editar | editar código]",
+        "Statistics[editar | editar código]",
+        "Final information[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Scenario modding",
+      "url": "https://eu4.paradoxwikis.com/Scenario_modding",
+      "oldid": "95818",
+      "last_modified": "Esta página se editó por última vez el 27 nov 2017 a las 12:25.",
+      "content_checksum": "566b1a071de4306e1679c52859e0bd52faf895473c8301cc47bcfa7835e4a4bf",
+      "content_chars": 2450,
+      "headings": [
+        "Adding a bookmark[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Scopes",
+      "url": "https://eu4.paradoxwikis.com/Scopes",
+      "oldid": "175246",
+      "last_modified": "Esta página se editó por última vez el 1 oct 2025 a las 14:31.",
+      "content_checksum": "4aa53b3370645a46a1d059854337c36478615419f043daba0c0f23b2c99cf57c",
+      "content_chars": 34495,
+      "headings": [
+        "Sumario",
+        "Overview[editar | editar código]",
+        "Dynamic scopes[editar | editar código]",
+        "Logic scopes[editar | editar código]",
+        "Subscopes[editar | editar código]",
+        "Limit scope[editar | editar código]",
+        "Tradenode scopes[editar | editar código]",
+        "Dual scopes[editar | editar código]",
+        "Country and Province[editar | editar código]",
+        "Country[editar | editar código]",
+        "Province[editar | editar código]",
+        "Trade node[editar | editar código]",
+        "Effect scopes[editar | editar código]",
+        "Country[editar | editar código]",
+        "Province[editar | editar código]",
+        "Tradenode[editar | editar código]",
+        "Unit[editar | editar código]",
+        "Missions[editar | editar código]",
+        "Trigger scopes[editar | editar código]",
+        "Country[editar | editar código]",
+        "Province[editar | editar código]",
+        "Trade node[editar | editar código]",
+        "Removed scopes[editar | editar código]",
+        "Missions[editar | editar código]",
+        "References[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Sound modding",
+      "url": "https://eu4.paradoxwikis.com/Sound_modding",
+      "oldid": "123842",
+      "last_modified": "Esta página se editó por última vez el 21 jun 2020 a las 11:29.",
+      "content_checksum": "e30900a61c0172e31674441b488c64af1c01bedc03f9135cbdafd513563f4925",
+      "content_chars": 1762,
+      "headings": [
+        "Sound[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Subject type modding",
+      "url": "https://eu4.paradoxwikis.com/Subject_type_modding",
+      "oldid": "146087",
+      "last_modified": "Esta página se editó por última vez el 6 oct 2022 a las 19:18.",
+      "content_checksum": "ac5f68bd4d092d5e929dc37efa73753108cbd6ac95730b685e72c98735e32e05",
+      "content_chars": 14137,
+      "headings": [
+        "Sumario",
+        "Default subject[editar | editar código]",
+        "Example subject[editar | editar código]",
+        "Localisation[editar | editar código]",
+        "Interface/GFX[editar | editar código]",
+        "Peace options[editar | editar código]",
+        "Localisation of peace option[editar | editar código]",
+        "History[editar | editar código]",
+        "Checklist[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Technology modding",
+      "url": "https://eu4.paradoxwikis.com/Technology_modding",
+      "oldid": "172237",
+      "last_modified": "Esta página se editó por última vez el 11 mar 2025 a las 03:53.",
+      "content_checksum": "b2956e3f2368758c4f8a7cd8b79b38e288aa060842d4b7aa7ccc7e1021b09645",
+      "content_chars": 10167,
+      "headings": [
+        "Sumario",
+        "Technology Tables[editar | editar código]",
+        "Interface[editar | editar código]",
+        "Technologies[editar | editar código]",
+        "Ahead of time bonus[editar | editar código]",
+        "Technology[editar | editar código]",
+        "Technology Commands[editar | editar código]",
+        "Expected Institutions[editar | editar código]",
+        "Technology Groups[editar | editar código]",
+        "Tech group sprites[editar | editar código]",
+        "Localisation[editar | editar código]"
+      ]
+    },
+    {
+      "title": "The Validator",
+      "url": "https://eu4.paradoxwikis.com/The_Validator",
+      "oldid": "143938",
+      "last_modified": "Esta página se editó por última vez el 12 ago 2022 a las 16:38.",
+      "content_checksum": "6ba972705d9b45737a3bdffda0ee04bda19c92bd12da0f5f3e2ac2be7efbc022",
+      "content_chars": 3135,
+      "headings": [
+        "Features[editar | editar código]",
+        "Setup[editar | editar código]",
+        "See also[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Trade company modding",
+      "url": "https://eu4.paradoxwikis.com/Trade_company_modding",
+      "oldid": "124771",
+      "last_modified": "Esta página se editó por última vez el 28 jun 2020 a las 21:17.",
+      "content_checksum": "3e28bf7b0c618dea970f3b52caa0803062dad5e35029802a202e126f7aff7f2c",
+      "content_chars": 4000,
+      "headings": [
+        "Sumario",
+        "Trade company code[editar | editar código]",
+        "Name[editar | editar código]",
+        "Color[editar | editar código]",
+        "Provinces[editar | editar código]",
+        "Trade Company names[editar | editar código]",
+        "Localisations[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Trade goods modding",
+      "url": "https://eu4.paradoxwikis.com/Trade_goods_modding",
+      "oldid": "161371",
+      "last_modified": "Esta página se editó por última vez el 27 nov 2023 a las 01:28.",
+      "content_checksum": "a92e33bcf409bf50dfbf10beecd05c307b444239039c3b937e3dfeb8a5287c07",
+      "content_chars": 5405,
+      "headings": [
+        "Sumario",
+        "Adding a trade good[editar | editar código]",
+        "Price[editar | editar código]",
+        "Manufactory[editar | editar código]",
+        "Adding a picture for the trade good[editar | editar código]",
+        "Register the picture in interface[editar | editar código]",
+        "Localisation[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Trade node modding",
+      "url": "https://eu4.paradoxwikis.com/Trade_node_modding",
+      "oldid": "154189",
+      "last_modified": "Esta página se editó por última vez el 15 may 2023 a las 03:43.",
+      "content_checksum": "7172d7352c78a8a740b82715dabdf04bff85a5d2b219b027898223defbda739a",
+      "content_chars": 5805,
+      "headings": [
+        "Sumario",
+        "Trade nodes code[editar | editar código]",
+        "Name[editar | editar código]",
+        "Location[editar | editar código]",
+        "Members[editar | editar código]",
+        "Outgoing[editar | editar código]",
+        "A Complete Example[editar | editar código]",
+        "Localisations[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Triggers",
+      "url": "https://eu4.paradoxwikis.com/Triggers",
+      "oldid": "175855",
+      "last_modified": "Esta página se editó por última vez el 5 may 2026 a las 04:00.",
+      "content_checksum": "3c8cfd52f7e6e996b5a71e4e589f1d477668e92a8385464ea0d412d782033a06",
+      "content_chars": 133235,
+      "headings": [
+        "Sumario",
+        "Operators[editar | editar código]",
+        "Simple triggers[editar | editar código]",
+        "Base scopes[editar | editar código]",
+        "List of triggers[editar | editar código]",
+        "Scripted triggers[editar | editar código]",
+        "References[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Unit modding",
+      "url": "https://eu4.paradoxwikis.com/Unit_modding",
+      "oldid": "175072",
+      "last_modified": "Esta página se editó por última vez el 10 sep 2025 a las 19:43.",
+      "content_checksum": "3c4963bbfca75221a203df3044f9f3ffaf7a963588c215ec3bac62dd64a100ce",
+      "content_chars": 12897,
+      "headings": [
+        "Sumario",
+        "Modding Units[editar | editar código]",
+        "Land units[editar | editar código]",
+        "Ship units[editar | editar código]",
+        "Internal Types[editar | editar código]",
+        "Technology[editar | editar código]",
+        "Localisation[editar | editar código]",
+        "Special Unit Types[editar | editar código]",
+        "Banners[editar | editar código]",
+        "Cossacks[editar | editar código]",
+        "Janissaries[editar | editar código]",
+        "Streltsy[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Unit models",
+      "url": "https://eu4.paradoxwikis.com/Unit_models",
+      "oldid": "95413",
+      "last_modified": "Esta página se editó por última vez el 24 nov 2017 a las 15:48.",
+      "content_checksum": "ac8b50abb20e4885910fa7a1172d980a365122990b9c69e955fc478e969f6ac8",
+      "content_chars": 5620,
+      "headings": [
+        "Sumario",
+        "Background[editar | editar código]",
+        "Armies[editar | editar código]",
+        "Fleets[editar | editar código]",
+        "DLC[editar | editar código]",
+        "3D models[editar | editar código]",
+        "Types of models[editar | editar código]",
+        "Shaders[editar | editar código]"
+      ]
+    },
+    {
+      "title": "Variables",
+      "url": "https://eu4.paradoxwikis.com/Variables",
+      "oldid": "175241",
+      "last_modified": "Esta página se editó por última vez el 1 oct 2025 a las 08:23.",
+      "content_checksum": "c5f0595df2e18a2dfb1efb9fef38ff91d1b2634a2b937a927c3892e63e7e0f4a",
+      "content_chars": 18349,
+      "headings": [
+        "Sumario",
+        "Using variables[editar | editar código]",
+        "Setup the variable[editar | editar código]",
+        "Increment the variable[editar | editar código]",
+        "Check the variable[editar | editar código]",
+        "Localising the variable[editar | editar código]",
+        "Exporting variables[editar | editar código]",
+        "Effects[editar | editar código]",
+        "Triggers[editar | editar código]",
+        "Variable Arithmetic Trigger[editar | editar código]",
+        "Event Scope Values[editar | editar código]",
+        "Exportable Values[editar | editar código]",
+        "Country[editar | editar código]",
+        "Province[editar | editar código]"
+      ]
+    }
+  ]
+}

@@ -11,6 +11,7 @@ from typing import Any, Iterable
 
 from .builder import build as build_indexes
 from .builder import verify as verify_indexes
+from .external import external_coverage, load_source_registry, source_by_id, source_diff, wiki_delta, write_cwtools_snapshot
 from .diagnostics import DiagnosticReport, diagnose_mod, explain_scope
 from .indexer import (
     default_index_path,
@@ -138,7 +139,7 @@ def create_parser() -> argparse.ArgumentParser:
 
     get = sub.add_parser("get", help="retrieve an exact structured entity")
     get.add_argument("kind")
-    get.add_argument("name")
+    get.add_argument("name", nargs="?", help="entity name; omit to resolve a unique name across kinds")
     get.add_argument("--context", choices=("short", "normal", "full"), default="normal")
     get.add_argument("--json", action="store_true")
 
@@ -213,6 +214,21 @@ def create_parser() -> argparse.ArgumentParser:
     coverage.add_argument("--json", action="store_true")
     references = sub.add_parser("references", help="list registered local vanilla/mod reference indexes")
     references.add_argument("--json", action="store_true")
+    sources = sub.add_parser("sources", help="list pinned external evidence sources")
+    sources.add_argument("--json", action="store_true")
+    source_info = sub.add_parser("source-info", help="show provenance, revision, authority, and license for a source")
+    source_info.add_argument("source_id")
+    source_info.add_argument("--json", action="store_true")
+    source_changes = sub.add_parser("source-diff", help="compare pinned source revisions with optional local research clones")
+    source_changes.add_argument("--cache-root", type=Path)
+    source_changes.add_argument("--json", action="store_true")
+    wiki_changes = sub.add_parser("wiki-diff", help="compare the pinned current wiki inventory with the local article corpus")
+    wiki_changes.add_argument("--json", action="store_true")
+    ext_coverage = sub.add_parser("external-coverage", help="report normalized and missing external schema coverage")
+    ext_coverage.add_argument("--json", action="store_true")
+    update_external = sub.add_parser("update-external", help="normalize a reviewed local CWTools EU4 config checkout")
+    update_external.add_argument("--cwtools-root", required=True, type=Path)
+    update_external.add_argument("--json", action="store_true")
     return parser
 
 
@@ -233,6 +249,39 @@ def main(argv: list[str] | None = None) -> int:
         result = verify_indexes(root)
         print(_json(result) if args.json else (f"OK: {result['checked']} generated files are current" if result["ok"] else f"FAILED: missing={result['missing']} stale={result['stale']} extra={result['extra']}"))
         return 0 if result["ok"] else 1
+    if args.command == "update-external":
+        result = write_cwtools_snapshot(args.cwtools_root, root / "external" / "cwtools-eu4-config.json")
+        summary = {key: len(result.get(key, [])) for key in ("files", "content_roots", "content_types", "scopes", "enums", "entity_schemas", "localisation_commands", "modifiers")} | {"revision": result["revision"], "output": (root / "external" / "cwtools-eu4-config.json").as_posix()}
+        print(_json(summary) if args.json else f"normalized CWTools {summary['revision']}: {summary['entity_schemas']} schemas, {summary['enums']} enums")
+        return 0
+    if args.command == "sources":
+        result = load_source_registry(root)
+        print(_json(result) if args.json else "\n".join(f"{item['id']}: {item['source_class']} {item['revision']} ({item['license']})" for item in result))
+        return 0
+    if args.command == "source-info":
+        result = source_by_id(root, args.source_id)
+        if not result:
+            print(f"unknown source: {args.source_id}", file=sys.stderr)
+            return 1
+        print(_json(result) if args.json else "\n".join(f"{key}: {value}" for key, value in result.items()))
+        return 0
+    if args.command == "source-diff":
+        result = source_diff(root, args.cache_root.resolve() if args.cache_root else None)
+        print(_json(result) if args.json else "\n".join(f"{item['id']}: {item['status']}" for item in result['sources']))
+        return 0
+    if args.command == "wiki-diff":
+        result = wiki_delta(root)
+        print(_json(result) if args.json else "\n".join(f"{key}: {len(value)}" for key, value in result.items() if isinstance(value, list)))
+        return 0
+    if args.command == "external-coverage":
+        result = external_coverage(root)
+        if args.json:
+            print(_json(result))
+        else:
+            lines = [f"{key}: {value}" for key, value in result.items() if not isinstance(value, (list, dict))]
+            lines.extend(f"{key}: {len(value) if isinstance(value, list) else value}" for key, value in result.get("knowledge_gaps", {}).items())
+            print("\n".join(lines))
+        return 0
     kb = KnowledgeBase.open(root)
     if args.eu4_version:
         try:
@@ -249,9 +298,14 @@ def main(argv: list[str] | None = None) -> int:
             _print_results(results, args.context)
         return 0 if results else 1
     if args.command == "get":
-        entity = kb.get(args.kind, args.name)
+        if args.name:
+            entity = kb.get(args.kind, args.name)
+            label = f"{args.kind} {args.name}"
+        else:
+            entity = kb.get_any(args.kind)
+            label = args.kind
         if not entity:
-            print(f"not found: {args.kind} {args.name}", file=sys.stderr)
+            print(f"not found or ambiguous: {label}", file=sys.stderr)
             return 1
         print(_json(_entity_context(entity, args.context)) if args.json else "", end="" if args.json else "")
         if args.json:

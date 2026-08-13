@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "patterns": [
+    {
+      "id": "large_mod_namespaced_reuse",
+      "name": "Namespaced reusable scripting",
+      "evidence_kind": "COMMON_MODDING_PATTERN",
+      "source_id": "anbennar",
+      "source_paths": [
+        "common/scripted_effects/",
+        "common/scripted_triggers/",
+        "events/"
+      ],
+      "summary": "Large projects split namespaced reusable effects/triggers by subsystem and keep event namespaces/IDs collision-resistant. This is a demonstrated organization pattern, not an engine mandate.",
+      "confidence": "strongly_supported"
+    },
+    {
+      "id": "large_mod_qa_collision_checks",
+      "name": "Encoding and collision QA",
+      "evidence_kind": "COMMON_MODDING_PATTERN",
+      "source_id": "anbennar",
+      "source_paths": [
+        "checkEncoding.sh",
+        "hash_collision_detect.py",
+        "vanilla_hashes.txt"
+      ],
+      "summary": "Mature projects automate encoding checks and detect duplicate or vanilla-colliding file hashes before release.",
+      "confidence": "strongly_supported"
+    },
+    {
+      "id": "total_conversion_map_graph",
+      "name": "Total-conversion map dependency graph",
+      "evidence_kind": "COMMON_MODDING_PATTERN",
+      "source_id": "tales-of-rathnir",
+      "source_paths": [
+        "map/definition.csv",
+        "map/default.map",
+        "history/provinces/",
+        "common/tradenodes/"
+      ],
+      "summary": "A replacement map is a coordinated dataset: raster province IDs, definition.csv, default.map, geography groups, province history, trade nodes, and localisation must agree.",
+      "confidence": "strongly_supported"
+    },
+    {
+      "id": "custom_gui_batch_actions",
+      "name": "Custom GUI batch-action architecture",
+      "evidence_kind": "EXAMPLE_FROM_PUBLIC_MOD",
+      "source_id": "qol-interface-tools",
+      "source_paths": [
+        "common/custom_gui/upgrade_building_macro_ui.txt",
+        "interface/provinceview.gui",
+        "interface/building_macros.gfx",
+        "customizable_localization/"
+      ],
+      "summary": "Advanced batch interfaces coordinate custom_button/custom_window definitions, GUI placement, sprites, scripted state/effects, tooltips and localisation. The public mod demonstrates this composition; its exact implementation is not universal syntax.",
+      "confidence": "strongly_supported"
+    },
+    {
+      "id": "multi_file_history_editor",
+      "name": "Multi-file history editing workflow",
+      "evidence_kind": "TOOL_DERIVED_WORKFLOW",
+      "source_id": "eug",
+      "source_paths": [
+        "README.md",
+        "eugFile/",
+        "PositionsEditor/"
+      ],
+      "summary": "Scenario tooling treats Clausewitz parsing, province history, positions, trade nodes and visual map modes as linked views over multiple files; changes should be validated as a set.",
+      "confidence": "secondary"
+    },
+    {
+      "id": "pdxmesh_inspection",
+      "name": "Inspect before converting model assets",
+      "evidence_kind": "TOOL_DERIVED_WORKFLOW",
+      "source_id": "jorodox",
+      "source_paths": [
+        "stuff/screenshots/pdxmesh-read.png",
+        "js/"
+      ],
+      "summary": "Inspect pdxmesh metadata, material/texture links and the target game's asset declarations before conversion. Treat DAE conversion and shader compatibility as tool/version-dependent.",
+      "confidence": "secondary"
+    },
+    {
+      "id": "save_runtime_boundary",
+      "name": "Save files are runtime state",
+      "evidence_kind": "TOOL_DERIVED_WORKFLOW",
+      "source_id": "eu4-savegame",
+      "source_paths": [
+        "README.md"
+      ],
+      "summary": "Save parsers model serialized campaign objects and mod-defined identifiers. Save editing is not a substitute for changing common/, history/, events/ or missions/ source and must handle text/compressed formats separately.",
+      "confidence": "secondary"
+    }
+  ]
+}

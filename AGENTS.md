@@ -9,6 +9,20 @@
 - After modifying an EU4 mod, run `validate`, `localization-check`, and `diagnose-mod`, then give exact in-game test steps.
 - Keep the standard-library core functional; optional MCP features must remain isolated.
 
+## External evidence intelligence
+
+Before relying on remembered EU4 syntax:
+
+1. Search EU4-KB and retrieve the exact entity and source metadata.
+2. Use `eu4kb sources` / `source-info` to distinguish engine documentation, CWTools validation rules, local vanilla occurrences, public-mod patterns, tool workflows, and inference.
+3. Inspect `EU4 Vanilla 1.37.5` for a version-matched occurrence. It proves that context, not a universal rule.
+4. Use benchmark mods for architecture and composition, never to silently copy creative content.
+5. If sources disagree, report `CONFLICTING` or `VERSION_DEPENDENT`, pin the patch, and verify in vanilla and game logs.
+
+For custom GUI, maps, governments, religions, missions, and other cross-file systems, write the dependency graph before editing. Validate references across script, localisation, GUI/GFX, textures, history/map data, event targets, variables, and overrides. Read the external-evidence, custom-GUI, and large-mod architecture guides when relevant.
+
+Review revision and license before `update-external`; inspect `source-diff`, `wiki-diff`, and `external-coverage`; rebuild and test. Commit only normalized facts and provenance, never external source trees, vanilla files, bulk mod content, or artwork.
+
 ## Mission-tree design intelligence
 
 When asked to create or substantially revise an EU4 mission tree, do not begin by writing mission script. Treat the tree as a designed narrative graph and complete this workflow first:

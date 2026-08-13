@@ -18,6 +18,7 @@ One file per wiki page, converted from the official wiki. Full tables preserved.
 - [Variables](scripting/variables.md) — Explains variables, persistent values associated with a country or province.
 
 ## mechanics
+- [AI and content weighting](mechanics/ai-and-content-weighting.md) — Distinguishes global AI configuration, personalities, content weights, scripted eligibility, defines, and hardcoded behavior.
 - [Advisor modding](mechanics/advisor-modding.md) — Explains how to add new advisor types or edit existing ones via common/advisortypes script files.
 - [Age modding](mechanics/age-modding.md) — Documents how in-game Ages, which activate rules like Absolutism and Splendor, are defined in common/ages/*.txt.
 - [Building modding](mechanics/building-modding.md) — Describes the script format for defining buildings in common/buildings/.
@@ -63,6 +64,8 @@ One file per wiki page, converted from the official wiki. Full tables preserved.
 - [Unit modding](mechanics/unit-modding.md) — Explains how land, naval, and other unit types are defined in common/units.
 
 ## assets
+- [3D asset pipeline and model troubleshooting](assets/3d-asset-pipeline.md) — Evidence-aware workflow for EU4 meshes, conversion, materials, textures, shaders, animations, and asset declarations.
+- [Custom GUI and scripted interface systems](assets/custom-gui-and-scripted-interface.md) — Connects custom GUI script to GUI layout, sprites, textures, localisation, variables, and event targets.
 - [Font modding](assets/font-modding.md) — Explains how to create custom fonts with BMFont for use in the game interface.
 - [Graphical asset modding](assets/graphical-asset-modding.md) — Explains how graphical assets are defined in .gfx files and bound to interface .gui elements.
 - [Interface modding](assets/interface-modding.md) — Explains the .gui interface file format, covering containers, elements, and custom GUI files.
@@ -73,6 +76,9 @@ One file per wiki page, converted from the official wiki. Full tables preserved.
 - [Unit models](assets/unit-models.md) — Explains how unit 3D models (sprites) are set up for armies and fleets.
 
 ## meta
+- [External evidence and CWTools validation](meta/external-evidence-and-validation.md) — Defines evidence classes, normalized validator semantics, provenance, conflicts, and conservative diagnostics.
+- [Large EU4 mod architecture and QA](meta/large-mod-architecture.md) — Covers namespacing, reusable script, overrides, compatibility, encoding, collision checks, and safe refactoring.
+- [Save-game technical model](meta/save-game-technical-model.md) — Separates mod source, history initialization, runtime state, save formats, and serialized mod identifiers.
 - [Checksum](meta/checksum.md) — Explains what the EU4 checksum is and how it verifies file integrity and version compatibility between players.
 - [Console commands](meta/console-commands.md) — Lists debug console commands that can be entered in the in-game Console Window on non-ironman games.
 - [Mod structure](meta/mod-structure.md) — Explains how to set up a mod's directory structure and .mod file.

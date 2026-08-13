@@ -5,7 +5,10 @@ from __future__ import annotations
 from dataclasses import asdict, dataclass, field
 from typing import Any, Literal
 
-Confidence = Literal["documented", "inferred", "uncertain"]
+Confidence = Literal[
+    "verified", "strongly_supported", "secondary", "version_dependent",
+    "documented", "inferred", "uncertain", "conflicting",
+]
 Severity = Literal["ERROR", "WARNING", "INFO", "UNCERTAIN"]
 
 
@@ -19,6 +22,12 @@ class SourceRef:
     retrieved: str | None = None
     eu4_version: str | None = None
     checksum: str | None = None
+    source_id: str | None = None
+    source_class: str | None = None
+    revision: str | None = None
+    license: str | None = None
+    evidence_kind: str | None = None
+    authority: str | None = None
 
     def to_dict(self) -> dict[str, Any]:
         return {key: value for key, value in asdict(self).items() if value is not None}
@@ -116,4 +125,3 @@ class Diagnostic:
         if self.source:
             result["source"] = self.source.to_dict()
         return {key: value for key, value in result.items() if value not in (None, (), [])}
-

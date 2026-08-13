@@ -40,6 +40,14 @@ class KnowledgeBase:
         results = self.search(name, kind=kind, limit=1)
         return results[0].entity if results and results[0].entity.name.casefold() == name.casefold() else None
 
+    def get_any(self, name: str) -> Entity | None:
+        """Resolve a name across kinds using an evidence-oriented priority."""
+        matches = [item for item in self.entities if item.name.casefold() == name.casefold()]
+        if not matches:
+            return None
+        priority = {"entity_schema": 0, "effect_schema": 1, "trigger_schema": 2, "content_type": 3, "effect": 4, "trigger": 5, "scope": 6, "modifier": 7, "article": 8}
+        return min(matches, key=lambda item: (priority.get(item.kind, 99), item.entity_id))
+
     def related(self, name: str, *, limit: int = 10) -> list[SearchResult]:
         matches = self.search(name, limit=1)
         if not matches:

@@ -1,0 +1,221 @@
+{
+  "records": [
+    {
+      "aliases": [
+        "advisor"
+      ],
+      "is_subscope_of": [],
+      "name": "Advisor",
+      "source": {
+        "evidence_kind": "CWTOOLS_VALIDATION_RULE",
+        "line": 37,
+        "path": "scopes.cwt",
+        "revision": "a85622d368bbb7afca938ed70fdd5eda44aec769",
+        "source_id": "cwtools-eu4-config",
+        "url": "https://github.com/cwtools/cwtools-eu4-config/blob/a85622d368bbb7afca938ed70fdd5eda44aec769/scopes.cwt"
+      }
+    },
+    {
+      "aliases": [
+        "consort"
+      ],
+      "is_subscope_of": [],
+      "name": "Consort",
+      "source": {
+        "evidence_kind": "CWTOOLS_VALIDATION_RULE",
+        "line": 22,
+        "path": "scopes.cwt",
+        "revision": "a85622d368bbb7afca938ed70fdd5eda44aec769",
+        "source_id": "cwtools-eu4-config",
+        "url": "https://github.com/cwtools/cwtools-eu4-config/blob/a85622d368bbb7afca938ed70fdd5eda44aec769/scopes.cwt"
+      }
+    },
+    {
+      "aliases": [
+        "country"
+      ],
+      "is_subscope_of": [],
+      "name": "Country",
+      "source": {
+        "evidence_kind": "CWTOOLS_VALIDATION_RULE",
+        "line": 3,
+        "path": "scopes.cwt",
+        "revision": "a85622d368bbb7afca938ed70fdd5eda44aec769",
+        "source_id": "cwtools-eu4-config",
+        "url": "https://github.com/cwtools/cwtools-eu4-config/blob/a85622d368bbb7afca938ed70fdd5eda44aec769/scopes.cwt"
+      }
+    },
+    {
+      "aliases": [
+        "culture"
+      ],
+      "is_subscope_of": [],
+      "name": "Culture",
+      "source": {
+        "evidence_kind": "CWTOOLS_VALIDATION_RULE",
+        "line": 34,
+        "path": "scopes.cwt",
+        "revision": "a85622d368bbb7afca938ed70fdd5eda44aec769",
+        "source_id": "cwtools-eu4-config",
+        "url": "https://github.com/cwtools/cwtools-eu4-config/blob/a85622d368bbb7afca938ed70fdd5eda44aec769/scopes.cwt"
+      }
+    },
+    {
+      "aliases": [
+        "heir"
+      ],
+      "is_subscope_of": [],
+      "name": "Heir",
+      "source": {
+        "evidence_kind": "CWTOOLS_VALIDATION_RULE",
+        "line": 19,
+        "path": "scopes.cwt",
+        "revision": "a85622d368bbb7afca938ed70fdd5eda44aec769",
+        "source_id": "cwtools-eu4-config",
+        "url": "https://github.com/cwtools/cwtools-eu4-config/blob/a85622d368bbb7afca938ed70fdd5eda44aec769/scopes.cwt"
+      }
+    },
+    {
+      "aliases": [
+        "leader"
+      ],
+      "is_subscope_of": [],
+      "name": "Leader",
+      "source": {
+        "evidence_kind": "CWTOOLS_VALIDATION_RULE",
+        "line": 40,
+        "path": "scopes.cwt",
+        "revision": "a85622d368bbb7afca938ed70fdd5eda44aec769",
+        "source_id": "cwtools-eu4-config",
+        "url": "https://github.com/cwtools/cwtools-eu4-config/blob/a85622d368bbb7afca938ed70fdd5eda44aec769/scopes.cwt"
+      }
+    },
+    {
+      "aliases": [
+        "mercenary_company"
+      ],
+      "is_subscope_of": [],
+      "name": "Mercenary Company",
+      "source": {
+        "evidence_kind": "CWTOOLS_VALIDATION_RULE",
+        "line": 25,
+        "path": "scopes.cwt",
+        "revision": "a85622d368bbb7afca938ed70fdd5eda44aec769",
+        "source_id": "cwtools-eu4-config",
+        "url": "https://github.com/cwtools/cwtools-eu4-config/blob/a85622d368bbb7afca938ed70fdd5eda44aec769/scopes.cwt"
+      }
+    },
+    {
+      "aliases": [
+        "monarch"
+      ],
+      "is_subscope_of": [],
+      "name": "Monarch",
+      "source": {
+        "evidence_kind": "CWTOOLS_VALIDATION_RULE",
+        "line": 16,
+        "path": "scopes.cwt",
+        "revision": "a85622d368bbb7afca938ed70fdd5eda44aec769",
+        "source_id": "cwtools-eu4-config",
+        "url": "https://github.com/cwtools/cwtools-eu4-config/blob/a85622d368bbb7afca938ed70fdd5eda44aec769/scopes.cwt"
+      }
+    },
+    {
+      "aliases": [
+        "province"
+      ],
+      "is_subscope_of": [],
+      "name": "Province",
+      "source": {
+        "evidence_kind": "CWTOOLS_VALIDATION_RULE",
+        "line": 6,
+        "path": "scopes.cwt",
+        "revision": "a85622d368bbb7afca938ed70fdd5eda44aec769",
+        "source_id": "cwtools-eu4-config",
+        "url": "https://github.com/cwtools/cwtools-eu4-config/blob/a85622d368bbb7afca938ed70fdd5eda44aec769/scopes.cwt"
+      }
+    },
+    {
+      "aliases": [
+        "rebel_faction",
+        "rebelfaction"
+      ],
+      "is_subscope_of": [],
+      "name": "Rebel Faction",
+      "source": {
+        "evidence_kind": "CWTOOLS_VALIDATION_RULE",
+        "line": 28,
+        "path": "scopes.cwt",
+        "revision": "a85622d368bbb7afca938ed70fdd5eda44aec769",
+        "source_id": "cwtools-eu4-config",
+        "url": "https://github.com/cwtools/cwtools-eu4-config/blob/a85622d368bbb7afca938ed70fdd5eda44aec769/scopes.cwt"
+      }
+    },
+    {
+      "aliases": [
+        "religion"
+      ],
+      "is_subscope_of": [],
+      "name": "Religion",
+      "source": {
+        "evidence_kind": "CWTOOLS_VALIDATION_RULE",
+        "line": 31,
+        "path": "scopes.cwt",
+        "revision": "a85622d368bbb7afca938ed70fdd5eda44aec769",
+        "source_id": "cwtools-eu4-config",
+        "url": "https://github.com/cwtools/cwtools-eu4-config/blob/a85622d368bbb7afca938ed70fdd5eda44aec769/scopes.cwt"
+      }
+    },
+    {
+      "aliases": [
+        "trade_company"
+      ],
+      "is_subscope_of": [],
+      "name": "Trade Company",
+      "source": {
+        "evidence_kind": "CWTOOLS_VALIDATION_RULE",
+        "line": 43,
+        "path": "scopes.cwt",
+        "revision": "a85622d368bbb7afca938ed70fdd5eda44aec769",
+        "source_id": "cwtools-eu4-config",
+        "url": "https://github.com/cwtools/cwtools-eu4-config/blob/a85622d368bbb7afca938ed70fdd5eda44aec769/scopes.cwt"
+      }
+    },
+    {
+      "aliases": [
+        "trade_node",
+        "tradenode"
+      ],
+      "is_subscope_of": [
+        "province"
+      ],
+      "name": "Trade Node",
+      "source": {
+        "evidence_kind": "CWTOOLS_VALIDATION_RULE",
+        "line": 9,
+        "path": "scopes.cwt",
+        "revision": "a85622d368bbb7afca938ed70fdd5eda44aec769",
+        "source_id": "cwtools-eu4-config",
+        "url": "https://github.com/cwtools/cwtools-eu4-config/blob/a85622d368bbb7afca938ed70fdd5eda44aec769/scopes.cwt"
+      }
+    },
+    {
+      "aliases": [
+        "unit"
+      ],
+      "is_subscope_of": [],
+      "name": "Unit",
+      "source": {
+        "evidence_kind": "CWTOOLS_VALIDATION_RULE",
+        "line": 13,
+        "path": "scopes.cwt",
+        "revision": "a85622d368bbb7afca938ed70fdd5eda44aec769",
+        "source_id": "cwtools-eu4-config",
+        "url": "https://github.com/cwtools/cwtools-eu4-config/blob/a85622d368bbb7afca938ed70fdd5eda44aec769/scopes.cwt"
+      }
+    }
+  ],
+  "revision": "a85622d368bbb7afca938ed70fdd5eda44aec769",
+  "schema_version": 1,
+  "source_id": "cwtools-eu4-config"
+}

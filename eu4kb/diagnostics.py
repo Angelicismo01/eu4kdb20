@@ -169,11 +169,55 @@ def _missing_localization(index: ProjectIndex) -> list[Diagnostic]:
     return diagnostics
 
 
+def _schema_diagnostics(block: Block, schemas: dict[str, Entity], file: str) -> list[Diagnostic]:
+    """Apply high-confidence top-level CWT cardinality and primitive checks.
+
+    This intentionally implements only checks whose meaning is unambiguous. It
+    does not pretend to be CWTools or infer engine semantics from a schema.
+    """
+    diagnostics: list[Diagnostic] = []
+    for item in block.assignments():
+        schema = schemas.get(item.key.casefold())
+        if schema and schema.sources:
+            actual = file.casefold().replace("\\", "/")
+            content_paths = [str(value).casefold().rstrip("/") for value in schema.metadata.get("content_paths", [])]
+            if not content_paths or not any(actual.startswith(value + "/") for value in content_paths):
+                schema = None
+        if schema and isinstance(item.value, Block):
+            fields = schema.metadata.get("fields", [])
+            counts = Counter(child.key for child in item.value.assignments())
+            for field in fields:
+                name = field.get("name")
+                if not name or name.startswith(("alias_", "type[", "value[", "enum[", "scope[", "<")):
+                    continue
+                count = counts.get(name, 0)
+                cardinality = str(field.get("cardinality", "1..1"))
+                minimum, maximum = cardinality.split("..", 1) if ".." in cardinality else ("1", "1")
+                if minimum.isdigit() and count < int(minimum):
+                    configured = str(field.get("validation", {}).get("severity", "error")).casefold()
+                    severity = {"warning": "WARNING", "info": "INFO"}.get(configured, "ERROR")
+                    diagnostics.append(Diagnostic(severity, "SCH100", f"{item.key} requires field {name!r} according to the pinned CWTools schema", file, item.line, source=_source(schema), suggestion=f"Add {name} with the value type documented by the schema, then validate in-game."))
+                if maximum.isdigit() and count > int(maximum):
+                    diagnostics.append(Diagnostic("ERROR", "SCH101", f"{item.key}.{name} occurs {count} times; CWTools cardinality permits at most {maximum}", file, item.line, source=_source(schema)))
+                for child in item.value.assignments(name):
+                    expected = field.get("value_type")
+                    if not isinstance(child.value, Scalar):
+                        continue
+                    value = child.value.value
+                    bad = (expected == "bool" and value not in {"yes", "no"}) or (expected == "int" and not value.lstrip("-").isdigit())
+                    if bad:
+                        diagnostics.append(Diagnostic("ERROR", "SCH102", f"{item.key}.{name} expects {expected} according to the pinned CWTools schema, found {value!r}", file, child.line, source=_source(schema)))
+        if isinstance(item.value, Block):
+            diagnostics.extend(_schema_diagnostics(item.value, schemas, file))
+    return diagnostics
+
+
 def diagnose_mod(root: Path, kb: KnowledgeBase, *, project_index: ProjectIndex | None = None) -> DiagnosticReport:
     root = root.resolve()
     index = project_index or index_project(root, kind="mod")
     diagnostics = list(index.diagnostics)
     effects, triggers, scopes = _known_maps(kb)
+    schemas = {entity.name.casefold(): entity for entity in kb.entities if entity.kind == "entity_schema"}
     definitions = defaultdict(set)
     for symbol in index.symbols:
         definitions[symbol.kind].add(symbol.name)
@@ -190,6 +234,7 @@ def diagnose_mod(root: Path, kb: KnowledgeBase, *, project_index: ProjectIndex |
     for path in sorted(script_paths):
         relative = path.relative_to(root).as_posix()
         parsed = parse_file(path)
+        diagnostics.extend(_schema_diagnostics(parsed.root, schemas, relative))
         default_mode = _mode_for_file(relative)
         for top in parsed.root.assignments():
             if not isinstance(top.value, Block):

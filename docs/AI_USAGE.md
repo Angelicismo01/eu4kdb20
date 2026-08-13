@@ -2,6 +2,12 @@
 
 Use EU4-KB before guessing EU4 syntax or engine behavior.
 
+## Evidence-first retrieval
+
+Use `eu4kb get <name>` for a unique structured entity, or the explicit kind/name form. Inspect `sources`, `source-info`, `wiki-diff`, and `external-coverage` before treating external material as current. A CWTools schema is a validation rule, a vanilla occurrence is an observed implementation, and a public mod is a pattern example; none automatically substitutes for an engine rule.
+
+For custom GUI and other cross-file systems, plan the dependency graph before generation. Search local vanilla for exact usage, preserve uncertainty and version metadata, then validate and check the game logs.
+
 ## Implementation workflow
 
 1. Identify the target EU4 version. If unknown, say so.
