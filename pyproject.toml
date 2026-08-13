@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eu4-kb"
+version = "2.0.0a1"
+description = "Offline EU4 modding knowledge, retrieval, indexing, and diagnostics"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "EU4-KB contributors"}]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+mcp = ["mcp>=2,<3"]
+
+[project.scripts]
+eu4kb = "eu4kb.cli:main"
+eu4kb-mcp = "eu4kb.mcp_server:main"
+
+[tool.setuptools.packages.find]
+include = ["eu4kb*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "tools"]
+addopts = "-q"

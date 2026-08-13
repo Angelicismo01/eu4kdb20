@@ -1,0 +1,565 @@
+{
+  "articles": [
+    {
+      "category": "assets",
+      "checksum": "7f59b6d92ce64ca2a71c897db7210fde01f06f2aeceeed9fdf9d2664459f9b7f",
+      "description": "Explains how to create custom fonts with BMFont for use in the game interface.",
+      "file": "assets/font-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Font_modding",
+      "title": "Font modding"
+    },
+    {
+      "category": "assets",
+      "checksum": "e1639eabfb8b4ba3a14a10849831f9386eff36e3c5d05e2fb69198944d6055b0",
+      "description": "Explains how graphical assets are defined in .gfx files and bound to interface .gui elements.",
+      "file": "assets/graphical-asset-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Graphical_asset_modding",
+      "title": "Graphical asset modding"
+    },
+    {
+      "category": "assets",
+      "checksum": "217dc614286f4d646abee2290c5ace6c696da181d9827f4e35ae62ec84f5e1c7",
+      "description": "Explains the .gui interface file format, covering containers, elements, and custom GUI files.",
+      "file": "assets/interface-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Interface_modding",
+      "title": "Interface modding"
+    },
+    {
+      "category": "assets",
+      "checksum": "3994658c0ae66bf8cc1c33254ac33b242cadf2c9c87886a00a60e04fcbd51a65",
+      "description": "Lists event picture files present in the game or a DLC but not yet referenced in a .gfx file.",
+      "file": "assets/list-of-event-pictures.md",
+      "source_url": "https://eu4.paradoxwikis.com/List_of_event_pictures",
+      "title": "List of event pictures"
+    },
+    {
+      "category": "assets",
+      "checksum": "93c0d2a01fab68104b0225d9c5db8a5ab7cf6e216bcd9cf1115da667a1b67ad7",
+      "description": "Explains the 3D model and animation files used for units, buildings, and other graphical objects.",
+      "file": "assets/model-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Model_modding",
+      "title": "Model modding"
+    },
+    {
+      "category": "assets",
+      "checksum": "9afcef939e02a8a9ddc27d5d4d94e727b0130c58ede789bc60ee0a2c52769a3f",
+      "description": "Explains how to add music files (.ogg) to the game and configure them with songs.txt.",
+      "file": "assets/music-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Music_modding",
+      "title": "Music modding"
+    },
+    {
+      "category": "assets",
+      "checksum": "954ac3422c0a5d57ff3cfcefe76b67141f4fbf2ce0ef7bf66b703df0d47f7266",
+      "description": "Explains sound file requirements and how sound entries are defined.",
+      "file": "assets/sound-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Sound_modding",
+      "title": "Sound modding"
+    },
+    {
+      "category": "assets",
+      "checksum": "8568bf356b0fcf86067671674414d2f0cec6aa0ba479ad17d2252b34426e21f9",
+      "description": "Explains how unit 3D models (sprites) are set up for armies and fleets.",
+      "file": "assets/unit-models.md",
+      "source_url": "https://eu4.paradoxwikis.com/Unit_models",
+      "title": "Unit models"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "081331bac1b7987f97b00a037d27c58a910dd96a1747ddb0221c272db7795ef9",
+      "description": "Explains how to add new advisor types or edit existing ones via common/advisortypes script files.",
+      "file": "mechanics/advisor-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Advisor_modding",
+      "title": "Advisor modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "a987d0502f1c7ab12d1e613fb145e8f8cde1f0298dbd1739b64eb7c292171cad",
+      "description": "Documents how in-game Ages, which activate rules like Absolutism and Splendor, are defined in common/ages/*.txt.",
+      "file": "mechanics/age-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Age_modding",
+      "title": "Age modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "cff345c6c2e1bba9c03f1908849ef04fb0ed1842f9d7e6c761b41807510a07ef",
+      "description": "Describes the script format for defining buildings in common/buildings/.",
+      "file": "mechanics/building-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Building_modding",
+      "title": "Building modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "e5ed8d6987d4bdf137e23e6147e8237b1ff7088878d8dcf8a2ed8151ef412261",
+      "description": "Explains how casus belli are structured and scripted, including prerequisites and triggered-only CBs.",
+      "file": "mechanics/casus-belli-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Casus_belli_modding",
+      "title": "Casus belli modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "5afe4ed668e5ba71bdfcdc76bd24ff3f76a6bde36e8aba2642cf94e96d58be1e",
+      "description": "Explains how to mod colonial regions defined in common/colonial_regions.",
+      "file": "mechanics/colonial-regions-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Colonial_regions_modding",
+      "title": "Colonial regions modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "0ad0cdb57715c446b444a6afc94458a8be49b69a8d44d79333853e0d3dbd9a89",
+      "description": "Lists all countries in Europa Universalis IV sorted by ID, with starting modifiers and a map overview.",
+      "file": "mechanics/countries.md",
+      "source_url": "https://eu4.paradoxwikis.com/Countries",
+      "title": "Countries"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "8cb6bd2746a51c13954df99d314d9b7daf296667d1cf6b5f6c135e0f2eb9624d",
+      "description": "Explains how to create new countries via 3-character country tags in common/country_tags.",
+      "file": "mechanics/country-creation.md",
+      "source_url": "https://eu4.paradoxwikis.com/Country_creation",
+      "title": "Country creation"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "a58d80e1f8fa0e238c3c0b32eb1e448d9be134d0c87dd6295f8c6ab2364c1c0a",
+      "description": "Explains how to define cultures and culture groups, including name lists and grouping requirements.",
+      "file": "mechanics/culture-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Culture_modding",
+      "title": "Culture modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "965603f20146e04e37fdd542c7402fe36094133460a198e24a429080d611b5f0",
+      "description": "Explains the required and optional fields for scripting decisions.",
+      "file": "mechanics/decision-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Decision_modding",
+      "title": "Decision modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "2889b17a333030a833af68dc9b5e4a25c278141b9299e177d0333502cc2b11ee",
+      "description": "Explains how to modify existing diplomatic actions or add new ones via common/diplomatic_actions.",
+      "file": "mechanics/diplomatic-action-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Diplomatic_action_modding",
+      "title": "Diplomatic action modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "4fdcf2732e30c25d8046e1631e5002e4c0b4567015a8bc4ca66f52bc91e25eb9",
+      "description": "Explains the disaster system, introduced in patch 1.9, which replaced the old MTTH-event-based national disasters.",
+      "file": "mechanics/disaster-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Disaster_modding",
+      "title": "Disaster modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "05d5dd854e0afe93ca90af6a7396c53d32fb1efc5cfadf5bb90f25439f260e6e",
+      "description": "Explains how to script Empire of China Reforms and Decrees in common/imperial_reforms and common/decrees.",
+      "file": "mechanics/empire-of-china-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Empire_of_China_modding",
+      "title": "Empire of China modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "4cd6044b17cb130671c9f7796d9be8f4bc0ef9986068d8a974ead3097159a5d9",
+      "description": "Explains how to define estates, the domestic political factions, in common/estates/*.txt.",
+      "file": "mechanics/estate-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Estate_modding",
+      "title": "Estate modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "8e655ed1a4f08fd5a15b803ede19d12f0c6cfe1bfa62904b92174ce61ef6e487",
+      "description": "Explains the required and optional fields for scripting events.",
+      "file": "mechanics/event-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Event_modding",
+      "title": "Event modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "43063c7f0ec5aed9e18901b24f9b6618a007d72ac97fc56dde92acd15d545b1b",
+      "description": "Explains how to create and edit factions in common/factions.",
+      "file": "mechanics/faction-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Faction_modding",
+      "title": "Faction modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "52114be6ee8069434cb06b5efc2437d7d74113939dc2f228031a4211bef87574",
+      "description": "Documents scriptable government mechanics in common/government_mechanics, fully enabled as of version 1.35.",
+      "file": "mechanics/government-mechanic-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Government_mechanic_modding",
+      "title": "Government mechanic modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "05147ede5a540d6137e8db9bcb92fbb2556cd53fc0ed7a53e1ef86a8f27a31f3",
+      "description": "Explains how governments and government types are defined in common/governments.",
+      "file": "mechanics/government-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Government_modding",
+      "title": "Government modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "f7ed02fa8cabae65a8b4de97911bc952c543bc53a1bdb08059d09c6d1efd3114",
+      "description": "Explains how to create Great Projects, special monument buildings that can alter the map.",
+      "file": "mechanics/great-project-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Great_project_modding",
+      "title": "Great project modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "b61cd53189160cc417992e41c65945c91d07a93076e147494962a0a9df9e4c66",
+      "description": "Explains how history files define the state of countries and provinces at specific dates.",
+      "file": "mechanics/history-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/History_modding",
+      "title": "History modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "3d723bf6cb2c8ab4f68aa859a935e52c168dbdb30dd9e91b4d91911591e87a5a",
+      "description": "Explains the Holy Roman Empire mechanic and the files used to implement it, including how provinces join.",
+      "file": "mechanics/holy-roman-empire-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Holy_Roman_Empire_modding",
+      "title": "Holy Roman Empire modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "9da8c65a76910cae447e0ef0f5e1b8fd05ec45611f9a94486c2c9dafa81c8b0d",
+      "description": "Explains how to add new idea groups in common/ideas, each requiring 7 ideas plus a bonus.",
+      "file": "mechanics/idea-group-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Idea_group_modding",
+      "title": "Idea group modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "1a10add1f3792df6eb05bbb6960f6035ba891584442d17ee86043e581ab8b10c",
+      "description": "Explains how institutions are scripted and how to add their interface icon files under gfx/interface/institutions.",
+      "file": "mechanics/institutions-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Institutions_modding",
+      "title": "Institutions modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "e91248cfa17a14595bdf1532c662128545e241e8776052071dd86cf051c3bd91",
+      "description": "This page will serve as a map modding quick reference guide to help modders quickly find the proper image export settings for their image editor of choice.",
+      "file": "mechanics/map-modding-quick-reference.md",
+      "source_url": "https://eu4.paradoxwikis.com/Map_Modding_Quick_Reference",
+      "title": "Map Modding Quick Reference"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "b930a7fa68fc8e8c4c4613d2bad512ee19d14dfec69114585b4416e732fc0720",
+      "description": "Explains the image and text files, such as provinces.bmp, used to define the game map.",
+      "file": "mechanics/map-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Map_modding",
+      "title": "Map modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "8e218ba221ce9774ef08ef3c2eaf93c1de66201cac70a459e692a65a8baeea0d",
+      "description": "Explains how mercenary companies are defined in common/mercenary_companies.",
+      "file": "mechanics/mercenaries-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Mercenaries_modding",
+      "title": "Mercenaries modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "5ec206dcf1ce6d96a619189c39f2b2dfb183a33235dd12494d802df4e7c46a40",
+      "description": "Explains how mission series and individual missions are structured in the missions files.",
+      "file": "mechanics/mission-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Mission_modding",
+      "title": "Mission modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "a4040c9a7debb6216ac8f252ed4cd8993bbf90fc7617fbedc44046f0a6fa71f8",
+      "description": "Explains the different types of modifiers and how static modifiers are scripted.",
+      "file": "mechanics/modifier-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Modifier_modding",
+      "title": "Modifier modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "2cdade8c81f4b733310fa55387160ec7cf1dbdc443704747c8f2e038fc82071d",
+      "description": "Explains how Parliament Bribes and Issues are scripted in common/parliament_bribes and common/parliament_issues.",
+      "file": "mechanics/parliament-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Parliament_modding",
+      "title": "Parliament modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "a9c0ddcc353cf52c89ba6b6cb5bdd7986b454110fcc4f1821ecd112f1d51f33b",
+      "description": "Explains how peace treaties are scripted in common/peace_treaties.",
+      "file": "mechanics/peace-treaty-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Peace_treaty_modding",
+      "title": "Peace treaty modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "e7d91e7baeb0bb1e5f206d58b4badfb66c4d5941a52eaaaae04fd168c95a7a8e",
+      "description": "Explains the required and optional fields for scripting policies.",
+      "file": "mechanics/policy-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Policy_modding",
+      "title": "Policy modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "5bff4070c5a4488f76cb9975e21b97cb8fc9967082723d1a40aa842a0d664a54",
+      "description": "Guides creating new provinces on the map using image-editing tools.",
+      "file": "mechanics/province-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Province_modding",
+      "title": "Province modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "11688f25436504d549bae1693eb1dc0bceace4c4c2df97ac212ae8025e752932",
+      "description": "Explains the Random New World (RNW) generator files in map/random/.",
+      "file": "mechanics/random-new-world-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Random_New_World_modding",
+      "title": "Random New World modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "45d7023243da96b687e2127fd3c0d063cc4342d155ad5a348045c373b66cced3",
+      "description": "Explains how rebel types are scripted in common/rebel_types/*.txt.",
+      "file": "mechanics/rebel-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Rebel_modding",
+      "title": "Rebel modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "bf9b22f9faaeac16d219614a7a9194c2fed5afc8438435390447d669e47825cb",
+      "description": "Explains how to add new religions and religion groups or edit existing ones.",
+      "file": "mechanics/religion-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Religion_modding",
+      "title": "Religion modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "e047938070b1308f445b70f0c59721b136ca3db504668118e7a04c1111164a31",
+      "description": "Explains how to add or edit ruler personalities in common/ruler_personalities.",
+      "file": "mechanics/ruler-personality-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Ruler_Personality_modding",
+      "title": "Ruler Personality modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "63be8f72c7f60c077fd4d393a90545d6dd510482eb32e2b7a0192d3471bbfe1e",
+      "description": "Explains how to add new bookmarks (scenarios) in common/bookmarks.",
+      "file": "mechanics/scenario-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Scenario_modding",
+      "title": "Scenario modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "758270e93c692b48d0d3cd03c586ae14fe2c21e81e26199416e95f9d89206147",
+      "description": "Explains how to create new subject types in common/subject_types by copying from a template.",
+      "file": "mechanics/subject-type-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Subject_type_modding",
+      "title": "Subject type modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "6f6bf21f5828d9f9031a8170b753d7f587bf466c65a0f173a7e35b2d8a63c549",
+      "description": "Explains how technology tables are defined in common/technology.txt and how to add custom ones.",
+      "file": "mechanics/technology-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Technology_modding",
+      "title": "Technology modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "4586d3bd5ec82f1c3274ab07d347e68905ada0233661102ec1657800bb672afc",
+      "description": "Explains how to define a trade company in common/trade_companies.",
+      "file": "mechanics/trade-company-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Trade_company_modding",
+      "title": "Trade company modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "30c59c8c2f2d46e812a9a55743e5014b6cc8a1805a07eb9ff0089ef7f08c3f86",
+      "description": "Explains how trade goods are defined in common/tradegoods.",
+      "file": "mechanics/trade-goods-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Trade_goods_modding",
+      "title": "Trade goods modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "f46de7f0159d8eead66b97efa22feb77c349c171cfb3958415b5d2edfa556e28",
+      "description": "Explains how trade nodes are defined in common/tradenodes, including the importance of node ordering.",
+      "file": "mechanics/trade-node-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Trade_node_modding",
+      "title": "Trade node modding"
+    },
+    {
+      "category": "mechanics",
+      "checksum": "08b721496bfd2d9c074d9e89bb23e9775772b87114ee3d230502ec4363cfa793",
+      "description": "Explains how land, naval, and other unit types are defined in common/units.",
+      "file": "mechanics/unit-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Unit_modding",
+      "title": "Unit modding"
+    },
+    {
+      "category": "meta",
+      "checksum": "5ddf90ff0f3f5e5d996884808996c5b8cefb9faf8657a2dd821816304ec20b60",
+      "description": "Explains what the EU4 checksum is and how it verifies file integrity and version compatibility between players.",
+      "file": "meta/checksum.md",
+      "source_url": "https://eu4.paradoxwikis.com/Checksum",
+      "title": "Checksum"
+    },
+    {
+      "category": "meta",
+      "checksum": "97dc54d8ac21318c484fc2d57306494b34dad38b11d2185b10fd843e9b80a4fa",
+      "description": "Lists debug console commands that can be entered in the in-game Console Window on non-ironman games.",
+      "file": "meta/console-commands.md",
+      "source_url": "https://eu4.paradoxwikis.com/Console_commands",
+      "title": "Console commands"
+    },
+    {
+      "category": "meta",
+      "checksum": "4b8c4ad942fe8f3ea4ca877e34e5f5dc93576d12b3a6a8fe3fa4be94bec3a3c1",
+      "description": "Explains how to set up a mod's directory structure and .mod file.",
+      "file": "meta/mod-structure.md",
+      "source_url": "https://eu4.paradoxwikis.com/Mod_structure",
+      "title": "Mod structure"
+    },
+    {
+      "category": "meta",
+      "checksum": "e2ab62e8698f98d1b8057ec9c054c03498f4ad5a1a3ab605d537be2356f3ce20",
+      "description": "Explains how to diagnose fatal and non-fatal errors using the exceptions.log and error.log files.",
+      "file": "meta/mod-troubleshooting.md",
+      "source_url": "https://eu4.paradoxwikis.com/Mod_troubleshooting",
+      "title": "Mod troubleshooting"
+    },
+    {
+      "category": "meta",
+      "checksum": "bd59cced3fff1f7fd669336355a2fb244e1acc59f7b5ed71da4bb7f914b3707c",
+      "description": "Portal page linking to all modding-related pages on the wiki.",
+      "file": "meta/modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Modding",
+      "title": "Modding"
+    },
+    {
+      "category": "meta",
+      "checksum": "d13a7b34def0d915b95eacb3b9dfe1f4cc002f3574f829682891fb3038100ac1",
+      "description": "Explains how to locate and safely edit EU4 save game files.",
+      "file": "meta/save-game-editing.md",
+      "source_url": "https://eu4.paradoxwikis.com/Save-game_editing",
+      "title": "Save-game editing"
+    },
+    {
+      "category": "scripting",
+      "checksum": "f0f45a37ac21909a088f548686b3528f0a9f65b39d8e6e7cbed8b1f915f29f18",
+      "description": "Documents the customizable localization system (added in 1.20) for dynamic bracket commands in localisation text.",
+      "file": "scripting/customizable-localization.md",
+      "source_url": "https://eu4.paradoxwikis.com/Customizable_localization",
+      "title": "Customizable localization"
+    },
+    {
+      "category": "scripting",
+      "checksum": "df2296df8067803e2a256d7c12b87456527e69ea67ac784b9cb756bc4722c02d",
+      "description": "Explains defines.lua constants and toggles that control game balance, AI behavior, and graphical elements.",
+      "file": "scripting/defines.md",
+      "source_url": "https://eu4.paradoxwikis.com/Defines",
+      "title": "Defines"
+    },
+    {
+      "category": "scripting",
+      "checksum": "c18d5660dc83af01a56bcb053962085bcb42125608634257f0d30312d0ab820d",
+      "description": "Documents effects, the commands used to dynamically change game state within a specific scope.",
+      "file": "scripting/effects.md",
+      "source_url": "https://eu4.paradoxwikis.com/Effects",
+      "title": "Effects"
+    },
+    {
+      "category": "scripting",
+      "checksum": "014d0420fc132cf51f85c3fd88b771f1689f217cdfd4d45e519383c2b45cd067",
+      "description": "Community mega-list of effects, modifiers, scopes, triggers and localization strings (forum thread, first post).",
+      "file": "scripting/forum-effects-modifiers-scopes-triggers-localization.md",
+      "source_url": "https://forum.paradoxplaza.com/forum/threads/list-of-effects-modifiers-scopes-triggers-and-localization-strings-oh-my.722090/",
+      "title": "List of Effects, Modifiers, Scopes, Triggers, and Localization Strings (Oh My!) _ Paradox Interactive Forums"
+    },
+    {
+      "category": "scripting",
+      "checksum": "33b203adec95efa07a7e18df36a916d700ac4f49600b637c1a47edf4b148491c",
+      "description": "Explains the YAML-like localisation file format that maps in-code names to displayed text.",
+      "file": "scripting/localisation.md",
+      "source_url": "https://eu4.paradoxwikis.com/Localisation",
+      "title": "Localisation"
+    },
+    {
+      "category": "scripting",
+      "checksum": "6ee5adc38b4939ac98ce963d0f846f283c9f9f07e5c2891aa5c4a5fa7fc7758a",
+      "description": "Explains how modifiers work, including additive stacking and additive vs. multiplicative effects.",
+      "file": "scripting/modifier-list.md",
+      "source_url": "https://eu4.paradoxwikis.com/Modifier_list",
+      "title": "Modifier list"
+    },
+    {
+      "category": "scripting",
+      "checksum": "11f78511e8c289fff4b06439c45b9f9c475c5cddacfb8206718f4e65110da9d3",
+      "description": "Documents On Actions, effects triggered by hardcoded game events such as button presses.",
+      "file": "scripting/on-actions.md",
+      "source_url": "https://eu4.paradoxwikis.com/On_Actions",
+      "title": "On Actions"
+    },
+    {
+      "category": "scripting",
+      "checksum": "e05d836da7ccce5c2c710d313b3c77bb06dc02936fc01be3603941b1febf4355",
+      "description": "Explains run files (effect files), a way to test triggers and effects without restarting the game.",
+      "file": "scripting/run-files.md",
+      "source_url": "https://eu4.paradoxwikis.com/Run_files",
+      "title": "Run files"
+    },
+    {
+      "category": "scripting",
+      "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+      "description": "Explains scopes, the context in which triggers and effects operate.",
+      "file": "scripting/scopes.md",
+      "source_url": "https://eu4.paradoxwikis.com/Scopes",
+      "title": "Scopes"
+    },
+    {
+      "category": "scripting",
+      "checksum": "0ed7219123ad33f0203d9ac80b2a839e00fd2d90662528a31f69e76a08a71bfb",
+      "description": "Explains scripted functions, which let modders disable hardcoded actions under given conditions.",
+      "file": "scripting/scripted-function-modding.md",
+      "source_url": "https://eu4.paradoxwikis.com/Scripted_function_modding",
+      "title": "Scripted function modding"
+    },
+    {
+      "category": "scripting",
+      "checksum": "426137c67d7bc6ff7c4cc5dd3ac9f783a200a973733e6d735f5763b21d5d4aa8",
+      "description": "EU4 scripting can be intimidating for newcomers, regardless of previous programming experience.",
+      "file": "scripting/scripting-tutorial.md",
+      "source_url": "https://eu4.paradoxwikis.com/Scripting_Tutorial",
+      "title": "Scripting Tutorial"
+    },
+    {
+      "category": "scripting",
+      "checksum": "fae1e6f667c4bb999fd16f63c14ecc47dcbe328a5f9f20e933a90ca9c362a2c0",
+      "description": "Documents triggers, conditions checked to control when effects execute, and operators like AND/OR/NOT.",
+      "file": "scripting/triggers.md",
+      "source_url": "https://eu4.paradoxwikis.com/Triggers",
+      "title": "Triggers"
+    },
+    {
+      "category": "scripting",
+      "checksum": "d8a79915790e81ea75b6b92e8d273b1e7214f1efb0d230e749936cc04e26db58",
+      "description": "Explains variables, persistent values associated with a country or province.",
+      "file": "scripting/variables.md",
+      "source_url": "https://eu4.paradoxwikis.com/Variables",
+      "title": "Variables"
+    }
+  ],
+  "counts": {
+    "article": 69,
+    "effect": 468,
+    "modifier": 668,
+    "scope": 154,
+    "trigger": 784
+  },
+  "parser_version": "2.0.0a1",
+  "schema_version": 1
+}

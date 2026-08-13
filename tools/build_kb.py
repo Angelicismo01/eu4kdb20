@@ -141,7 +141,8 @@ def _link(node, text, ctx):
         return text
     target, cur = entry["file"], ctx.current_file
     cur_dir = os.path.dirname(cur)
-    rel = os.path.relpath(target, cur_dir) if cur_dir else target
+    # Markdown links always use URL separators, even when built on Windows.
+    rel = (os.path.relpath(target, cur_dir) if cur_dir else target).replace(os.sep, "/")
     return "[%s](%s)" % (text, rel)
 
 
@@ -404,32 +405,58 @@ def main():
     raw, kb = os.path.join(root, "raw"), os.path.join(root, "kb")
     manifest = json.load(open(os.path.join(root, "tools", "manifest.json"),
                               encoding="utf-8"))
-    import shutil
-    if os.path.isdir(kb):
-        shutil.rmtree(kb)
+    # Public source distributions intentionally omit the saved upstream HTML.
+    # Preflight every input before touching the committed KB; the historical
+    # implementation removed kb/ first and then failed with FileNotFoundError.
+    required = [os.path.join(raw, raw_filename(title)) for title in manifest]
+    required.append(os.path.join(raw, "Province_ID_map.png"))
+    missing = [path for path in required if not os.path.isfile(path)]
+    if missing:
+        print("error: raw source corpus is unavailable; kb/ was left unchanged", file=sys.stderr)
+        print("missing %d inputs (first: %s)" % (len(missing), missing[0]), file=sys.stderr)
+        return 2
+    import shutil, tempfile
+    stage = tempfile.mkdtemp(prefix="eu4kb-build-", dir=root)
     failures = {}
-    for title, entry in manifest.items():
-        html_text = open(os.path.join(raw, raw_filename(title)),
-                         encoding="utf-8", errors="replace").read()
-        convert = convert_forum_page if title == FORUM_TITLE else convert_mediawiki_page
-        md, ctx = convert(html_text, title, manifest)
-        errs = qc(title, md, ctx)
-        if errs:
-            failures[title] = errs
-            continue
-        out = os.path.join(kb, entry["file"])
-        os.makedirs(os.path.dirname(out), exist_ok=True)
-        with open(out, "w", encoding="utf-8") as fh:
-            fh.write(md)
-    os.makedirs(os.path.join(kb, "images"), exist_ok=True)
-    shutil.copy2(os.path.join(raw, "Province_ID_map.png"),
-                 os.path.join(kb, "images", "province-id-map.png"))
-    with open(os.path.join(kb, "INDEX.md"), "w", encoding="utf-8") as fh:
-        fh.write(build_index(manifest))
-    if failures:
-        for t, errs in failures.items():
-            print("QC FAIL %s: %s" % (t, "; ".join(errs)), file=sys.stderr)
-        return 1
+    try:
+        for title, entry in manifest.items():
+            html_text = open(os.path.join(raw, raw_filename(title)),
+                             encoding="utf-8", errors="replace").read()
+            convert = convert_forum_page if title == FORUM_TITLE else convert_mediawiki_page
+            md, ctx = convert(html_text, title, manifest)
+            errs = qc(title, md, ctx)
+            if errs:
+                failures[title] = errs
+                continue
+            out = os.path.join(stage, entry["file"])
+            os.makedirs(os.path.dirname(out), exist_ok=True)
+            with open(out, "w", encoding="utf-8", newline="\n") as fh:
+                fh.write(md)
+        os.makedirs(os.path.join(stage, "images"), exist_ok=True)
+        shutil.copy2(os.path.join(raw, "Province_ID_map.png"),
+                     os.path.join(stage, "images", "province-id-map.png"))
+        with open(os.path.join(stage, "INDEX.md"), "w", encoding="utf-8", newline="\n") as fh:
+            fh.write(build_index(manifest))
+        if failures:
+            for t, errs in failures.items():
+                print("QC FAIL %s: %s" % (t, "; ".join(errs)), file=sys.stderr)
+            return 1
+        backup = kb + ".previous"
+        if os.path.isdir(backup):
+            shutil.rmtree(backup)
+        if os.path.isdir(kb):
+            os.replace(kb, backup)
+        try:
+            os.replace(stage, kb)
+        except Exception:
+            if os.path.isdir(backup) and not os.path.isdir(kb):
+                os.replace(backup, kb)
+            raise
+        if os.path.isdir(backup):
+            shutil.rmtree(backup)
+    finally:
+        if os.path.isdir(stage):
+            shutil.rmtree(stage)
     print("built %d pages -> kb/" % len(manifest))
     return 0
 

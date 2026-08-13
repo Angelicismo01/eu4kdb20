@@ -1,0 +1,5116 @@
+{
+  "kind": "scope",
+  "records": [
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all active trade nodes.",
+      "examples": [
+        "all_active_trade_node = { }"
+      ],
+      "id": "scope:all_active_trade_node",
+      "introduced_version": "1.18",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "all_active_trade_node",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 352,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all valid countries that meet the triggers.",
+      "examples": [
+        "all_ally = { }"
+      ],
+      "id": "scope:all_ally",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "all_ally",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 331,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all capital provinces in the world.",
+      "examples": [
+        "all_capital_provinces = { }"
+      ],
+      "id": "scope:all_capital_provinces",
+      "introduced_version": "1.34",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "all_capital_provinces",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 379,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all claimed provinces of the current country scope.",
+      "examples": [
+        "all_claimed_provinces = { }"
+      ],
+      "id": "scope:all_claimed_provinces",
+      "introduced_version": "1.34",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "all_claimed_provinces",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 381,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all members of the coalition against the current scope (if any).",
+      "examples": [
+        "all_coalition_member = { }"
+      ],
+      "id": "scope:all_coalition_member",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "all_coalition_member",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 332,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all countries that have a core on the current scope, whether existing or not.",
+      "examples": [
+        "all_core_country = { }"
+      ],
+      "id": "scope:all_core_country",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "all_core_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Province",
+          "line": 399,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all provinces that the current scope has a core on, whether owned or not.",
+      "examples": [
+        "all_core_province = { }"
+      ],
+      "id": "scope:all_core_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "all_core_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 344,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all countries in the world including your own country. Avoid this if you can use something more specific.",
+      "examples": [
+        "all_countries_including_self = { }"
+      ],
+      "id": "scope:all_countries_including_self",
+      "introduced_version": "1.26",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "all_countries_including_self",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 334,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all countries in the world excluding your own country. Avoid this if you can use something more specific.",
+      "examples": [
+        "all_country = { }"
+      ],
+      "id": "scope:all_country",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "all_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 333,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all electors of the HRE",
+      "examples": [
+        "all_elector = { }"
+      ],
+      "id": "scope:all_elector",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "all_elector",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 335,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all provinces sharing a land/strait border with the current scope that are colonizable and uncolonized.",
+      "examples": [
+        "all_empty_neighbor_province = { }"
+      ],
+      "id": "scope:all_empty_neighbor_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "all_empty_neighbor_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Province",
+          "line": 391,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all countries that have rivalled the current scope.",
+      "examples": [
+        "all_enemy_country = { }"
+      ],
+      "id": "scope:all_enemy_country",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "all_enemy_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 336,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all countries in the same federation as the current scope.",
+      "examples": [
+        "all_federation_members = { }"
+      ],
+      "id": "scope:all_federation_members",
+      "introduced_version": null,
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "all_federation_members",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 343,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all provinces whose religion is heretic to the current scope.",
+      "examples": [
+        "all_heretic_province = { }"
+      ],
+      "id": "scope:all_heretic_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "all_heretic_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 345,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all countries that have been discovered by the current scope.",
+      "examples": [
+        "all_known_country = { }"
+      ],
+      "id": "scope:all_known_country",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "all_known_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 337,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "???",
+      "examples": [
+        "all_local_enemy = { }"
+      ],
+      "id": "scope:all_local_enemy",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "all_local_enemy",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 338,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all countries that own a province that shares a land/strait border with a province owned by the current scope.",
+      "examples": [
+        "all_neighbor_country = { }"
+      ],
+      "id": "scope:all_neighbor_country",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "all_neighbor_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 339,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all provinces sharing a land/strait border with the current scope.",
+      "examples": [
+        "all_neighbor_province = { }"
+      ],
+      "id": "scope:all_neighbor_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "all_neighbor_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Province",
+          "line": 393,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all provinces owned by the current scope or its non-tributary subjects.",
+      "examples": [
+        "all_owned_or_non_tributary_subject_province = { }"
+      ],
+      "id": "scope:all_owned_or_non_tributary_subject_province",
+      "introduced_version": null,
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "all_owned_or_non_tributary_subject_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 348,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all provinces owned by the current scope or its subjects.",
+      "examples": [
+        "all_owned_or_subject_province = { }"
+      ],
+      "id": "scope:all_owned_or_subject_province",
+      "introduced_version": null,
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "all_owned_or_subject_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 347,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all provinces owned by the current scope.",
+      "examples": [
+        "all_owned_province = { }"
+      ],
+      "id": "scope:all_owned_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "all_owned_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 346,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Trade node",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all countries that are sending privateers to the current scope.",
+      "examples": [
+        "all_privateering_country = { }"
+      ],
+      "id": "scope:all_privateering_country",
+      "introduced_version": "1.6",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "all_privateering_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Trade node",
+          "line": 411,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "tradenode"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all provinces in the world. Avoid this if you can use something more specific.",
+      "examples": [
+        "all_province = { }"
+      ],
+      "id": "scope:all_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "all_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 349,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all provinces in the same state as the current scope.",
+      "examples": [
+        "all_province_in_state = { }"
+      ],
+      "id": "scope:all_province_in_state",
+      "introduced_version": "1.20",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "all_province_in_state",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Province",
+          "line": 392,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all countries that the current scope has rivalled.",
+      "examples": [
+        "all_rival_country = { }"
+      ],
+      "id": "scope:all_rival_country",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "all_rival_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 340,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all provinces in states of the current scope.",
+      "examples": [
+        "all_state_province = { }"
+      ],
+      "id": "scope:all_state_province",
+      "introduced_version": "1.20",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "all_state_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 350,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all states of the current scope.",
+      "examples": [
+        "all_states = { }"
+      ],
+      "id": "scope:all_states",
+      "introduced_version": "1.20",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "all_states",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 351,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all subject countries under the current scope.",
+      "examples": [
+        "all_subject_country = { }"
+      ],
+      "id": "scope:all_subject_country",
+      "introduced_version": "1.4",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "all_subject_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 341,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Removed scopes / Missions",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all provinces specified as a target in the mission.",
+      "examples": [
+        "all_target_province = { }"
+      ],
+      "id": "scope:all_target_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "removed"
+      },
+      "name": "all_target_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Removed scopes / Missions",
+          "line": 430,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "missions"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all trade nodes.",
+      "examples": [
+        "all_trade_node = { }"
+      ],
+      "id": "scope:all_trade_node",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "all_trade_node",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 353,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Trade node",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all countries that own a province in the current trade node.",
+      "examples": [
+        "all_trade_node_member_country = { }"
+      ],
+      "id": "scope:all_trade_node_member_country",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "all_trade_node_member_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Trade node",
+          "line": 412,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "tradenode"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Trade node",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all provinces in the current trade node.",
+      "examples": [
+        "all_trade_node_member_province = { }"
+      ],
+      "id": "scope:all_trade_node_member_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "all_trade_node_member_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Trade node",
+          "line": 415,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "tradenode"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all countries that are at war with the current scope.",
+      "examples": [
+        "all_war_enemy_countries = { }"
+      ],
+      "id": "scope:all_war_enemy_countries",
+      "introduced_version": "1.34",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "all_war_enemy_countries",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 342,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one valid tradenode (province) that meet the triggers.\nNote: will return true if a merchant is placed, even without explicit triggers.",
+      "examples": [
+        "any_active_trade_node = { }"
+      ],
+      "id": "scope:any_active_trade_node",
+      "introduced_version": "1.18",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "any_active_trade_node",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 374,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one valid country that meet the triggers.",
+      "examples": [
+        "any_ally = { }"
+      ],
+      "id": "scope:any_ally",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "any_ally",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 354,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all armies currently fielded by the current scope.",
+      "examples": [
+        "any_army = { }"
+      ],
+      "id": "scope:any_army",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "unit",
+        "usage": "trigger"
+      },
+      "name": "any_army",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 330,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one capital province among all capitals in the world.",
+      "examples": [
+        "any_capital_province = { }"
+      ],
+      "id": "scope:any_capital_province",
+      "introduced_version": "1.34",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "any_capital_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 380,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one province claimed by the current country scope.",
+      "examples": [
+        "any_claimed_province = { }"
+      ],
+      "id": "scope:any_claimed_province",
+      "introduced_version": "1.34",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "any_claimed_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 382,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one member of the coalition against the current scope.",
+      "examples": [
+        "any_coalition_member = { }"
+      ],
+      "id": "scope:any_coalition_member",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "any_coalition_member",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 355,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one country that has a core on the current scope, whether existing or not.",
+      "examples": [
+        "any_core_country = { }"
+      ],
+      "id": "scope:any_core_country",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "any_core_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Province",
+          "line": 400,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one province that the current scope has a core on, whether owned or not.",
+      "examples": [
+        "any_core_province = { }"
+      ],
+      "id": "scope:any_core_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "any_core_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 366,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one country among all countries in the world. Avoid this if you can use something more specific.",
+      "examples": [
+        "any_country = { }"
+      ],
+      "id": "scope:any_country",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "any_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 356,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one elector of the HRE.",
+      "examples": [
+        "any_elector = { }"
+      ],
+      "id": "scope:any_elector",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "any_elector",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 357,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one province sharing a land/strait border with the current scope that is colonizable and uncolonized.",
+      "examples": [
+        "any_empty_neighbor_province = { }"
+      ],
+      "id": "scope:any_empty_neighbor_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "any_empty_neighbor_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Province",
+          "line": 394,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one country that has rivalled the current scope.",
+      "examples": [
+        "any_enemy_country = { }"
+      ],
+      "id": "scope:any_enemy_country",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "any_enemy_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 358,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one country that is in the same federation as the current scope.",
+      "examples": [
+        "any_federation_members = { }"
+      ],
+      "id": "scope:any_federation_members",
+      "introduced_version": null,
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "any_federation_members",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 365,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one province that shares a border or sea zone with the current scope that is friendly to the current scope (meaning its owner is the same or has positive relations).",
+      "examples": [
+        "any_friendly_coast_border_province = { }"
+      ],
+      "id": "scope:any_friendly_coast_border_province",
+      "introduced_version": "1.18",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "any_friendly_coast_border_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Province",
+          "line": 397,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one great power among all great powers in the world including the ROOT country.",
+      "examples": [
+        "any_great_power = { }"
+      ],
+      "id": "scope:any_great_power",
+      "introduced_version": "1.30",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "any_great_power",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 377,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one province whose religion is heretic to the current scope.",
+      "examples": [
+        "any_heretic_province = { }"
+      ],
+      "id": "scope:any_heretic_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "any_heretic_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 367,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one mercenary companies currently hired by the current scope.",
+      "examples": [
+        "any_hired_mercenary_company = { }",
+        "template = <string>",
+        "is_foreign_company = yes",
+        "hired_for_months = <int>",
+        "has_company_manpower = <int>",
+        "NOT = { }",
+        "home_province = { }",
+        "location = { }"
+      ],
+      "id": "scope:any_hired_mercenary_company",
+      "introduced_version": "1.30",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "unit",
+        "usage": "trigger"
+      },
+      "name": "any_hired_mercenary_company",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 368,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one country that has been discovered by the current scope.",
+      "examples": [
+        "any_known_country = { }"
+      ],
+      "id": "scope:any_known_country",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "any_known_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 359,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "???",
+      "examples": [
+        "any_local_enemy = { }"
+      ],
+      "id": "scope:any_local_enemy",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "any_local_enemy",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 360,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one country sharing a land/strait border with the current scope.",
+      "examples": [
+        "any_neighbor_country = { }"
+      ],
+      "id": "scope:any_neighbor_country",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "any_neighbor_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 361,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one province that shares a border with the current scope. May also be used within country scope to specify any province which borders the current scope.",
+      "examples": [
+        "any_neighbor_province = { }"
+      ],
+      "id": "scope:any_neighbor_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "any_neighbor_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Province",
+          "line": 398,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one great power among all great powers in the world except the ROOT country.",
+      "examples": [
+        "any_other_great_power = { }"
+      ],
+      "id": "scope:any_other_great_power",
+      "introduced_version": "1.30",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "any_other_great_power",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 378,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one province owned by the current scope or its non-tributary subjects.",
+      "examples": [
+        "any_owned_or_non_tributary_subject_province = { }"
+      ],
+      "id": "scope:any_owned_or_non_tributary_subject_province",
+      "introduced_version": null,
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "any_owned_or_non_tributary_subject_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 371,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one province owned by the current scope or its subjects.",
+      "examples": [
+        "any_owned_or_subject_province = { }"
+      ],
+      "id": "scope:any_owned_or_subject_province",
+      "introduced_version": null,
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "any_owned_or_subject_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 370,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one province owned by the current scope.",
+      "examples": [
+        "any_owned_province = { }"
+      ],
+      "id": "scope:any_owned_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "any_owned_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 369,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Trade node",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one country that is sending privateers to the current scope.",
+      "examples": [
+        "any_privateering_country = { }"
+      ],
+      "id": "scope:any_privateering_country",
+      "introduced_version": "1.6",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "any_privateering_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Trade node",
+          "line": 413,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "tradenode"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one province from among all provinces in the world. Avoid this if you can use something more specific.",
+      "examples": [
+        "any_province = { }"
+      ],
+      "id": "scope:any_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "documented_entries": 2,
+        "usage": "trigger"
+      },
+      "name": "any_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 372,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        },
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Province",
+          "line": 395,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country",
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one province in the same state as the current scope.",
+      "examples": [
+        "any_province_in_state = { }"
+      ],
+      "id": "scope:any_province_in_state",
+      "introduced_version": "1.20",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "any_province_in_state",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Province",
+          "line": 396,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one country that the current scope has rivalled.",
+      "examples": [
+        "any_rival_country = { }"
+      ],
+      "id": "scope:any_rival_country",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "any_rival_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 362,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one state of the current country.",
+      "examples": [
+        "any_state = { }"
+      ],
+      "id": "scope:any_state",
+      "introduced_version": "1.20",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "any_state",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 373,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one subject country under the current scope.",
+      "examples": [
+        "any_subject_country = { }"
+      ],
+      "id": "scope:any_subject_country",
+      "introduced_version": "1.4",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "any_subject_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 363,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Removed scopes / Missions",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one province specified as a target in the mission.",
+      "examples": [
+        "any_target_province = { }"
+      ],
+      "id": "scope:any_target_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "removed"
+      },
+      "name": "any_target_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Removed scopes / Missions",
+          "line": 431,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "missions"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one trade node among all trade nodes in the world.",
+      "examples": [
+        "any_trade_node = { }"
+      ],
+      "id": "scope:any_trade_node",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "any_trade_node",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 375,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Trade node",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one country that owns a province in the current trade node.",
+      "examples": [
+        "any_trade_node_member_country = { }"
+      ],
+      "id": "scope:any_trade_node_member_country",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "any_trade_node_member_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Trade node",
+          "line": 414,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "tradenode"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Trade node",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one province in the current trade node.",
+      "examples": [
+        "any_trade_node_member_province = { }"
+      ],
+      "id": "scope:any_trade_node_member_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "any_trade_node_member_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Trade node",
+          "line": 416,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "tradenode"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to tribal land provinces of the country",
+      "examples": [
+        "any_tribal_land = { }"
+      ],
+      "id": "scope:any_tribal_land",
+      "introduced_version": "1.32",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "any_tribal_land",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 383,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one country that is at war with the current scope.",
+      "examples": [
+        "any_war_enemy_country = { }"
+      ],
+      "id": "scope:any_war_enemy_country",
+      "introduced_version": "1.34",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "trigger"
+      },
+      "name": "any_war_enemy_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 364,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Refers to all provinces in the area that the current province scope is in.",
+      "examples": [
+        "area = { }"
+      ],
+      "id": "scope:area",
+      "introduced_version": "1.14",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "area",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Province",
+          "line": 287,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to the area that the current province scope is in. Used with type = all when you want to target all provinces of an area.",
+      "examples": [
+        "area_for_scope_province = { }"
+      ],
+      "id": "scope:area_for_scope_province",
+      "introduced_version": "1.14",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "area_for_scope_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Province",
+          "line": 401,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Dual scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Refers to the capital province of the current country scope.",
+      "examples": [
+        "capital_scope = { }"
+      ],
+      "id": "scope:capital_scope",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "dual"
+      },
+      "name": "capital_scope",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Dual scopes / Country",
+          "line": 187,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Dual scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Refers to the country (if it exists) that is the colonial parent of the current country scope.",
+      "examples": [
+        "colonial_parent = { }"
+      ],
+      "id": "scope:colonial_parent",
+      "introduced_version": "1.4",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "dual"
+      },
+      "name": "colonial_parent",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Dual scopes / Country",
+          "line": 185,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to the colonial region that the current province scope is in. Used with type = all when you want to target all provinces of a colonial region.",
+      "examples": [
+        "colonial_region_for_scope_province = { }"
+      ],
+      "id": "scope:colonial_region_for_scope_province",
+      "introduced_version": "1.30",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "colonial_region_for_scope_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Province",
+          "line": 403,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Dual scopes / Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Refers to the country that controls the current province scope.",
+      "examples": [
+        "controller = { }"
+      ],
+      "id": "scope:controller",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "dual"
+      },
+      "name": "controller",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Dual scopes / Province",
+          "line": 194,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Dual scopes / Country and Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Refers to the country (if it exists) that is the current crusade target.",
+      "examples": [
+        "crusade_target = { }"
+      ],
+      "id": "scope:crusade_target",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "dual"
+      },
+      "name": "crusade_target",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Dual scopes / Country and Province",
+          "line": 178,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country",
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Dual scopes / Country and Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Refers to the country (if it exists) that is currently the Holy Roman Emperor.",
+      "examples": [
+        "emperor = { }"
+      ],
+      "id": "scope:emperor",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "dual"
+      },
+      "name": "emperor",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Dual scopes / Country and Province",
+          "line": 176,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country",
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Unit",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to units that are considered enemies. Only used within on_battle_won_unit and on_battle_lost_unit on actions.",
+      "examples": [
+        "enemy_unit = { }"
+      ],
+      "id": "scope:enemy_unit",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "unit",
+        "usage": "effect"
+      },
+      "name": "enemy_unit",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Unit",
+          "line": 310,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "unit"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all valid countries that meet the triggers in the limit.",
+      "examples": [
+        "every_ally = { }"
+      ],
+      "id": "scope:every_ally",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "every_ally",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 226,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all capital provinces in the world.",
+      "examples": [
+        "every_capital_province = { }"
+      ],
+      "id": "scope:every_capital_province",
+      "introduced_version": "1.34",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "every_capital_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 266,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all provinces claimed by the current country scope.",
+      "examples": [
+        "every_claimed_province = { }"
+      ],
+      "id": "scope:every_claimed_province",
+      "introduced_version": "1.34",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "every_claimed_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 268,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all members of the coalition against the current scope (if any).",
+      "examples": [
+        "every_coalition_member = { }"
+      ],
+      "id": "scope:every_coalition_member",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "every_coalition_member",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 227,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all countries that have a core on the current scope, whether existing or not.",
+      "examples": [
+        "every_core_country = { }"
+      ],
+      "id": "scope:every_core_country",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "every_core_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Province",
+          "line": 285,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all provinces that this country has a core on, whether owned or not.",
+      "examples": [
+        "every_core_province = { }"
+      ],
+      "id": "scope:every_core_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "every_core_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 251,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all countries in the world. Avoid this if you can use something more specific.",
+      "examples": [
+        "every_country = { }"
+      ],
+      "id": "scope:every_country",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "every_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 228,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all country tags, even countries that do not own any provinces on the map. Avoid this if you can use something more specific.",
+      "examples": [
+        "every_country_including_inactive = { }"
+      ],
+      "id": "scope:every_country_including_inactive",
+      "introduced_version": "1.31.4",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "every_country_including_inactive",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 229,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all electors of the HRE.",
+      "examples": [
+        "every_elector = { }"
+      ],
+      "id": "scope:every_elector",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "every_elector",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 230,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all provinces sharing a land/strait border with the current scope that are colonizable and uncolonized.",
+      "examples": [
+        "every_empty_neighbor_province = { }"
+      ],
+      "id": "scope:every_empty_neighbor_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "every_empty_neighbor_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Province",
+          "line": 277,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all countries that have rivalled the current scope.",
+      "examples": [
+        "every_enemy_country = { }"
+      ],
+      "id": "scope:every_enemy_country",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "every_enemy_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 231,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all countries in the same federation as the current scope.",
+      "examples": [
+        "every_federation_member = { }"
+      ],
+      "id": "scope:every_federation_member",
+      "introduced_version": null,
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "every_federation_member",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 238,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all provinces whose religion is heretic to the current scope.",
+      "examples": [
+        "every_heretic_province = { }"
+      ],
+      "id": "scope:every_heretic_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "every_heretic_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 252,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all countries that have been discovered by the current scope.",
+      "examples": [
+        "every_known_country = { }"
+      ],
+      "id": "scope:every_known_country",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "every_known_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 232,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "???",
+      "examples": [
+        "every_local_enemy = { }"
+      ],
+      "id": "scope:every_local_enemy",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "every_local_enemy",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 233,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all countries that share a land/strait border with the current scope.",
+      "examples": [
+        "every_neighbor_country = { }"
+      ],
+      "id": "scope:every_neighbor_country",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "every_neighbor_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 234,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all provinces sharing a land/strait border with the current scope.\nDoes not include empty provinces. May also be used within country scope to specify all provinces which border the current scope.",
+      "examples": [
+        "every_neighbor_province = { }"
+      ],
+      "id": "scope:every_neighbor_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "every_neighbor_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Province",
+          "line": 278,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all provinces the current scope or its non-tributary subjects own.",
+      "examples": [
+        "every_owned_or_non_tributary_subject_province = { }"
+      ],
+      "id": "scope:every_owned_or_non_tributary_subject_province",
+      "introduced_version": null,
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "every_owned_or_non_tributary_subject_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 255,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all provinces the current scope or its subjects own.",
+      "examples": [
+        "every_owned_or_subject_province = { }"
+      ],
+      "id": "scope:every_owned_or_subject_province",
+      "introduced_version": null,
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "every_owned_or_subject_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 254,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all provinces the current scope owns.",
+      "examples": [
+        "every_owned_province = { }"
+      ],
+      "id": "scope:every_owned_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "every_owned_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 253,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Tradenode",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all countries that are sending privateers to the current scope.",
+      "examples": [
+        "every_privateering_country = { }"
+      ],
+      "id": "scope:every_privateering_country",
+      "introduced_version": "1.6",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "every_privateering_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Tradenode",
+          "line": 296,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "tradenode"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all provinces in the world.\nNote: executing effects on every province without a limit will cause slowdown in game. Use something more specific if you can.",
+      "examples": [
+        "every_province = { }"
+      ],
+      "id": "scope:every_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "every_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 256,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all provinces in the same state (Does not apply to provinces in territories, if you want to apply in territories, then use area = { limit = { owned_by = ROOT } ... }).",
+      "examples": [
+        "every_province_in_state = { }"
+      ],
+      "id": "scope:every_province_in_state",
+      "introduced_version": "1.20",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "every_province_in_state",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Province",
+          "line": 279,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all countries that the current scope has rivalled.",
+      "examples": [
+        "every_rival_country = { }"
+      ],
+      "id": "scope:every_rival_country",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "every_rival_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 235,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all subject nations under the current scope.",
+      "examples": [
+        "every_subject_country = { }"
+      ],
+      "id": "scope:every_subject_country",
+      "introduced_version": "1.4",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "every_subject_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 236,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Missions",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all provinces among those specified as targets in the mission.",
+      "examples": [
+        "every_target_province = { }"
+      ],
+      "id": "scope:every_target_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "every_target_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Missions",
+          "line": 319,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "missions"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Tradenode",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all countries that own a province in the current scope.",
+      "examples": [
+        "every_trade_node_member_country = { }"
+      ],
+      "id": "scope:every_trade_node_member_country",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "every_trade_node_member_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Tradenode",
+          "line": 298,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "tradenode"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Tradenode",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all provinces in the current trade node.",
+      "examples": [
+        "every_trade_node_member_province = { }"
+      ],
+      "id": "scope:every_trade_node_member_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "every_trade_node_member_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Tradenode",
+          "line": 300,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "tradenode"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to all countries that are at war with the current scope.",
+      "examples": [
+        "every_war_enemy_country = { }"
+      ],
+      "id": "scope:every_war_enemy_country",
+      "introduced_version": "1.34",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "every_war_enemy_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 237,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to the trade node containing the current scope's main trade port.",
+      "examples": [
+        "home_trade_node = { }"
+      ],
+      "id": "scope:home_trade_node",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "home_trade_node",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Country",
+          "line": 376,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to the trade node where the country has its main trading port.",
+      "examples": [
+        "home_trade_node_effect_scope = { }"
+      ],
+      "id": "scope:home_trade_node_effect_scope",
+      "introduced_version": null,
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "home_trade_node_effect_scope",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 265,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Unit",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to the unit's current location.",
+      "examples": [
+        "location = { }"
+      ],
+      "id": "scope:location",
+      "introduced_version": "1.30",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "location",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Unit",
+          "line": 311,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "unit"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Dual scopes / Trade node",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "The country in the trade node that generates the most trade power from provinces.",
+      "examples": [
+        "most_province_trade_power = { }"
+      ],
+      "id": "scope:most_province_trade_power",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "dual"
+      },
+      "name": "most_province_trade_power",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Dual scopes / Trade node",
+          "line": 202,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "tradenode"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Dual scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Refers to the country (if it exists) that is the overlord of the current country scope.",
+      "examples": [
+        "overlord = { }"
+      ],
+      "id": "scope:overlord",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "dual"
+      },
+      "name": "overlord",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Dual scopes / Country",
+          "line": 186,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Dual scopes / Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Refers to the country that owns the current province scope.",
+      "examples": [
+        "owner = { }"
+      ],
+      "id": "scope:owner",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "dual"
+      },
+      "name": "owner",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Dual scopes / Province",
+          "line": 193,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Dual scopes / Country and Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Refers to the country (if it exists) that is the current papal controller.",
+      "examples": [
+        "papal_controller = { }"
+      ],
+      "id": "scope:papal_controller",
+      "introduced_version": "1.35",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "dual"
+      },
+      "name": "papal_controller",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Dual scopes / Country and Province",
+          "line": 179,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country",
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one valid tradenode (province) that meet the triggers in the limit.\nActive means the current scope is interacting with the trade node in some way.",
+      "examples": [
+        "random_active_trade_node = { }"
+      ],
+      "id": "scope:random_active_trade_node",
+      "introduced_version": "1.18",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "random_active_trade_node",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 263,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one valid country that meet the triggers in the limit.",
+      "examples": [
+        "random_ally = { }"
+      ],
+      "id": "scope:random_ally",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "random_ally",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 239,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one random province in the same area as the current scope.",
+      "examples": [
+        "random_area_province = { }"
+      ],
+      "id": "scope:random_area_province",
+      "introduced_version": "1.35",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "random_area_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Province",
+          "line": 283,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one random capital province.",
+      "examples": [
+        "random_capital_province = { }"
+      ],
+      "id": "scope:random_capital_province",
+      "introduced_version": "1.34",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "random_capital_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 267,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one random province claimed by the current country scope.",
+      "examples": [
+        "random_claimed_province = { }"
+      ],
+      "id": "scope:random_claimed_province",
+      "introduced_version": "1.34",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "random_claimed_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 269,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one random member of the coalition against the current scope.",
+      "examples": [
+        "random_coalition_member = { }"
+      ],
+      "id": "scope:random_coalition_member",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "random_coalition_member",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 240,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one random country that has a core on the current scope, whether existing or not.",
+      "examples": [
+        "random_core_country = { }"
+      ],
+      "id": "scope:random_core_country",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "random_core_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Province",
+          "line": 286,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one random province that the current scope has a core on, whether owned or not.",
+      "examples": [
+        "random_core_province = { }"
+      ],
+      "id": "scope:random_core_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "random_core_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 257,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one random country among all countries in the world. Avoid this if you can use something more specific.",
+      "examples": [
+        "random_country = { }"
+      ],
+      "id": "scope:random_country",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "random_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 241,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one random elector of the HRE.",
+      "examples": [
+        "random_elector = { }"
+      ],
+      "id": "scope:random_elector",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "random_elector",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 242,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one random province sharing a land/strait border with the current scope that is colonizable and uncolonized.",
+      "examples": [
+        "random_empty_neighbor_province = { }"
+      ],
+      "id": "scope:random_empty_neighbor_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "random_empty_neighbor_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Province",
+          "line": 280,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one country that has rivalled the current scope.",
+      "examples": [
+        "random_enemy_country = { }"
+      ],
+      "id": "scope:random_enemy_country",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "random_enemy_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 243,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one random province whose religion is heretic to the current scope.",
+      "examples": [
+        "random_heretic_province = { }"
+      ],
+      "id": "scope:random_heretic_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "random_heretic_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 258,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one random mercenary companies currently hired by the current scope.",
+      "examples": [
+        "random_hired_mercenary_company = { }",
+        "template = <string>",
+        "is_foreign_company = yes",
+        "hired_for_months = <int>",
+        "has_company_manpower = <int>",
+        "NOT = { }",
+        "home_province = { }",
+        "location = { }"
+      ],
+      "id": "scope:random_hired_mercenary_company",
+      "introduced_version": "1.30",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "unit",
+        "usage": "effect"
+      },
+      "name": "random_hired_mercenary_company",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 244,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one random country that has been discovered by the current scope.",
+      "examples": [
+        "random_known_country = { }"
+      ],
+      "id": "scope:random_known_country",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "random_known_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 245,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "???",
+      "examples": [
+        "random_local_enemy = { }"
+      ],
+      "id": "scope:random_local_enemy",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "random_local_enemy",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 246,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one random country that shares a land/strait border with the current scope.",
+      "examples": [
+        "random_neighbor_country = { }"
+      ],
+      "id": "scope:random_neighbor_country",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "random_neighbor_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 247,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one random province sharing a land/strait border with the current scope.\nDoes not include empty provinces.",
+      "examples": [
+        "random_neighbor_province = { }"
+      ],
+      "id": "scope:random_neighbor_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "random_neighbor_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Province",
+          "line": 281,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one valid area that meet the triggers in the limit.",
+      "examples": [
+        "random_owned_area = { }"
+      ],
+      "id": "scope:random_owned_area",
+      "introduced_version": "1.18",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "random_owned_area",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 259,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one random province the current scope or its non-tributary subjects own.",
+      "examples": [
+        "random_owned_or_non_tributary_subject_province = { }"
+      ],
+      "id": "scope:random_owned_or_non_tributary_subject_province",
+      "introduced_version": null,
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "random_owned_or_non_tributary_subject_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 262,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one random province the current scope or its subjects own.",
+      "examples": [
+        "random_owned_or_subject_province = { }"
+      ],
+      "id": "scope:random_owned_or_subject_province",
+      "introduced_version": null,
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "random_owned_or_subject_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 261,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one random province the current scope owns.",
+      "examples": [
+        "random_owned_province = { }"
+      ],
+      "id": "scope:random_owned_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "random_owned_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 260,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Tradenode",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one random country that is sending privateers to the current scope.",
+      "examples": [
+        "random_privateering_country = { }"
+      ],
+      "id": "scope:random_privateering_country",
+      "introduced_version": "1.6",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "random_privateering_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Tradenode",
+          "line": 297,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "tradenode"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one random province among all provinces in the world.",
+      "examples": [
+        "random_province = { }"
+      ],
+      "id": "scope:random_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "random_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Province",
+          "line": 284,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one random province in the same state as the current scope.",
+      "examples": [
+        "random_province_in_state = { }"
+      ],
+      "id": "scope:random_province_in_state",
+      "introduced_version": "1.20",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "random_province_in_state",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Province",
+          "line": 282,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one country that the current scope has rivalled.",
+      "examples": [
+        "random_rival_country = { }"
+      ],
+      "id": "scope:random_rival_country",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "random_rival_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 248,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one random subject country under the current scope.",
+      "examples": [
+        "random_subject_country = { }"
+      ],
+      "id": "scope:random_subject_country",
+      "introduced_version": "1.4",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "random_subject_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 249,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Missions",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one random province among those specified as targets in the mission.",
+      "examples": [
+        "random_target_province = { }"
+      ],
+      "id": "scope:random_target_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "random_target_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Missions",
+          "line": 320,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "missions"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one random trade node.",
+      "examples": [
+        "random_trade_node = { }"
+      ],
+      "id": "scope:random_trade_node",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "random_trade_node",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 264,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Tradenode",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one random country that owns a province in the current scope.",
+      "examples": [
+        "random_trade_node_member_country = { }"
+      ],
+      "id": "scope:random_trade_node_member_country",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "random_trade_node_member_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Tradenode",
+          "line": 299,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "tradenode"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Tradenode",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one random province in the current trade node.",
+      "examples": [
+        "random_trade_node_member_province = { }"
+      ],
+      "id": "scope:random_trade_node_member_province",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "random_trade_node_member_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Tradenode",
+          "line": 301,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "tradenode"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Country",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to one random country that is at war with the current scope.",
+      "examples": [
+        "random_war_enemy_country = { }"
+      ],
+      "id": "scope:random_war_enemy_country",
+      "introduced_version": "1.34",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "random_war_enemy_country",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Country",
+          "line": 250,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Refers to all provinces in the region that the current province scope is in.",
+      "examples": [
+        "region = { }"
+      ],
+      "id": "scope:region",
+      "introduced_version": "1.14",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "effect"
+      },
+      "name": "region",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Province",
+          "line": 288,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Trigger scopes / Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to the region that the current province scope is in. Used with type = all when you want to target all provinces of a region.",
+      "examples": [
+        "region_for_scope_province = { }"
+      ],
+      "id": "scope:region_for_scope_province",
+      "introduced_version": "1.14",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "trigger"
+      },
+      "name": "region_for_scope_province",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Trigger scopes / Province",
+          "line": 402,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Dual scopes / Country and Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Refers to the country (if it exists) that is the current revolution target.",
+      "examples": [
+        "revolution_target = { }"
+      ],
+      "id": "scope:revolution_target",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "dual"
+      },
+      "name": "revolution_target",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Dual scopes / Country and Province",
+          "line": 177,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "country",
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Dual scopes / Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Refers to the sea province on which the current land province scope has a port.",
+      "examples": [
+        "sea_zone = { }"
+      ],
+      "id": "scope:sea_zone",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "province",
+        "usage": "dual"
+      },
+      "name": "sea_zone",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Dual scopes / Province",
+          "line": 195,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Dual scopes / Trade node",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "The country with the most trade power in the node.",
+      "examples": [
+        "strongest_trade_power = { }"
+      ],
+      "id": "scope:strongest_trade_power",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "dual"
+      },
+      "name": "strongest_trade_power",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Dual scopes / Trade node",
+          "line": 203,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "tradenode"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Dual scopes / Province",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to the country that has the current province as tribal land",
+      "examples": [
+        "tribal_owner = { }"
+      ],
+      "id": "scope:tribal_owner",
+      "introduced_version": "1.32",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "dual"
+      },
+      "name": "tribal_owner",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Dual scopes / Province",
+          "line": 196,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "province"
+      ]
+    },
+    {
+      "aliases": [],
+      "category": "Effect scopes / Unit",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Scopes to the owner of the unit.",
+      "examples": [
+        "unit_owner = { }"
+      ],
+      "id": "scope:unit_owner",
+      "introduced_version": "1.1",
+      "kind": "scope",
+      "metadata": {
+        "changes_scope_to": "country",
+        "usage": "effect"
+      },
+      "name": "unit_owner",
+      "parameters": null,
+      "related": [],
+      "sources": [
+        {
+          "checksum": "3b4d4c192314e3379d02d8e199fc0dadd5881f473382591917fd149a1c71db49",
+          "heading": "Scopes / Effect scopes / Unit",
+          "line": 309,
+          "path": "kb/scripting/scopes.md",
+          "title": "Scopes",
+          "url": "https://eu4.paradoxwikis.com/Scopes"
+        }
+      ],
+      "valid_scopes": [
+        "unit"
+      ]
+    }
+  ],
+  "schema_version": 1
+}

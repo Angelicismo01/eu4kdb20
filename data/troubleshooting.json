@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "raw-localisation-key",
+      "symptoms": ["The UI displays a localisation key instead of text."],
+      "likely_causes": ["The file is outside localisation/.", "The file is not UTF-8 with BOM.", "The language header or an earlier entry is malformed.", "The key is absent or misspelled."],
+      "files_to_inspect": ["localisation/*.yml"],
+      "diagnostic_command": "eu4kb localization-check <mod>",
+      "sources": [{"path": "kb/scripting/localisation.md", "heading": "Localisation"}]
+    },
+    {
+      "id": "mission-tree-does-not-load",
+      "symptoms": ["A mission series or mission tree is absent or malformed."],
+      "likely_causes": ["Malformed script.", "Series potential does not match.", "Required mission is unresolved.", "Mission identifiers or explicit positions collide."],
+      "files_to_inspect": ["missions/*.txt", "localisation/*.yml", "interface/countrymissionsview.gui"],
+      "diagnostic_command": "eu4kb diagnose-mod <mod>",
+      "sources": [{"path": "kb/mechanics/mission-modding.md", "heading": "Mission modding"}]
+    },
+    {
+      "id": "event-not-firing",
+      "symptoms": ["An event cannot be fired or never appears."],
+      "likely_causes": ["Malformed or duplicate event ID.", "Namespace is undeclared.", "Trigger is false or in the wrong scope.", "Referenced event is absent."],
+      "files_to_inspect": ["events/*.txt", "localisation/*.yml"],
+      "diagnostic_command": "eu4kb diagnose-mod <mod>",
+      "sources": [{"path": "kb/mechanics/event-modding.md", "heading": "On the importance of namespaces"}]
+    },
+    {
+      "id": "sprite-or-gui-element-missing",
+      "symptoms": ["An icon, sprite, or interface element is invisible."],
+      "likely_causes": ["The sprite name is unresolved.", "The texture path or DDS asset is missing.", "The .gfx name does not match the .gui reference.", "Position, size, or container configuration hides the element."],
+      "files_to_inspect": ["interface/*.gfx", "interface/*.gui", "gfx/interface/**/*.dds"],
+      "diagnostic_command": "eu4kb search \"interface sprite gfx dds\"",
+      "sources": [{"path": "kb/assets/graphical-asset-modding.md", "heading": "Graphical asset modding"}, {"path": "kb/assets/interface-modding.md", "heading": "Interface modding"}]
+    }
+  ]
+}

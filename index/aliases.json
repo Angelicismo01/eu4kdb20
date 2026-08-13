@@ -1,0 +1,6373 @@
+{
+  "aliases": {
+    "absolutism": [
+      "trigger:absolutism"
+    ],
+    "accept vassalization reasons": [
+      "modifier:accept_vassalization_reasons"
+    ],
+    "accepted culture": [
+      "trigger:accepted_culture"
+    ],
+    "active major mission": [
+      "trigger:active_major_mission"
+    ],
+    "add absolutism": [
+      "effect:add_absolutism"
+    ],
+    "add accepted culture": [
+      "effect:add_accepted_culture"
+    ],
+    "add accepted culture or dip power": [
+      "effect:add_accepted_culture_or_dip_power"
+    ],
+    "add active policy": [
+      "effect:add_active_policy"
+    ],
+    "add adm power": [
+      "effect:add_adm_power"
+    ],
+    "add adm tech": [
+      "effect:add_adm_tech"
+    ],
+    "add aggressive expansion": [
+      "effect:add_aggressive_expansion"
+    ],
+    "add army professionalism": [
+      "effect:add_army_professionalism"
+    ],
+    "add army tradition": [
+      "effect:add_army_tradition"
+    ],
+    "add authority": [
+      "effect:add_authority"
+    ],
+    "add base manpower": [
+      "effect:add_base_manpower"
+    ],
+    "add base production": [
+      "effect:add_base_production"
+    ],
+    "add base tax": [
+      "effect:add_base_tax"
+    ],
+    "add building": [
+      "effect:add_building"
+    ],
+    "add building construction": [
+      "effect:add_building_construction"
+    ],
+    "add cardinal": [
+      "effect:add_cardinal"
+    ],
+    "add casus belli": [
+      "effect:add_casus_belli"
+    ],
+    "add center of trade level": [
+      "effect:add_center_of_trade_level"
+    ],
+    "add church aspect": [
+      "effect:add_church_aspect"
+    ],
+    "add church power": [
+      "effect:add_church_power"
+    ],
+    "add claim": [
+      "effect:add_claim"
+    ],
+    "add colonysize": [
+      "effect:add_colonysize"
+    ],
+    "add company manpower": [
+      "effect:add_company_manpower"
+    ],
+    "add construction progress": [
+      "effect:add_construction_progress"
+    ],
+    "add core": [
+      "effect:add_core"
+    ],
+    "add core construction": [
+      "effect:add_core_construction"
+    ],
+    "add corruption": [
+      "effect:add_corruption"
+    ],
+    "add country modifier": [
+      "effect:add_country_modifier"
+    ],
+    "add culture construction": [
+      "effect:add_culture_construction"
+    ],
+    "add curia treasury": [
+      "effect:add_curia_treasury"
+    ],
+    "add devastation": [
+      "effect:add_devastation"
+    ],
+    "add devotion": [
+      "effect:add_devotion"
+    ],
+    "add dip power": [
+      "effect:add_dip_power"
+    ],
+    "add dip tech": [
+      "effect:add_dip_tech"
+    ],
+    "add disaster modifier": [
+      "effect:add_disaster_modifier"
+    ],
+    "add disaster progress": [
+      "effect:add_disaster_progress"
+    ],
+    "add doom": [
+      "effect:add_doom"
+    ],
+    "add estate influence modifier": [
+      "effect:add_estate_influence_modifier"
+    ],
+    "add estate loyalty": [
+      "effect:add_estate_loyalty"
+    ],
+    "add estate loyalty modifier": [
+      "effect:add_estate_loyalty_modifier"
+    ],
+    "add faction": [
+      "effect:add_faction"
+    ],
+    "add faction influence": [
+      "effect:add_faction_influence"
+    ],
+    "add favors": [
+      "effect:add_favors"
+    ],
+    "add fervor": [
+      "effect:add_fervor"
+    ],
+    "add garrison": [
+      "effect:add_garrison"
+    ],
+    "add government power": [
+      "effect:add_government_power"
+    ],
+    "add government power scaled to seats": [
+      "effect:add_government_power_scaled_to_seats"
+    ],
+    "add government reform": [
+      "effect:add_government_reform"
+    ],
+    "add great project": [
+      "effect:add_great_project"
+    ],
+    "add great project tier": [
+      "effect:add_great_project_tier"
+    ],
+    "add harmonization progress": [
+      "effect:add_harmonization_progress"
+    ],
+    "add harmonized religion": [
+      "effect:add_harmonized_religion"
+    ],
+    "add harmony": [
+      "effect:add_harmony"
+    ],
+    "add heir claim": [
+      "effect:add_heir_claim"
+    ],
+    "add heir personality": [
+      "effect:add_heir_personality"
+    ],
+    "add heir support": [
+      "effect:add_heir_support"
+    ],
+    "add historical friend": [
+      "effect:add_historical_friend"
+    ],
+    "add historical rival": [
+      "effect:add_historical_rival"
+    ],
+    "add horde unity": [
+      "effect:add_horde_unity"
+    ],
+    "add idea": [
+      "effect:add_idea"
+    ],
+    "add idea group": [
+      "effect:add_idea_group"
+    ],
+    "add imperial influence": [
+      "effect:add_imperial_influence"
+    ],
+    "add incident variable value": [
+      "effect:add_incident_variable_value"
+    ],
+    "add inflation": [
+      "effect:add_inflation"
+    ],
+    "add institution embracement": [
+      "effect:add_institution_embracement"
+    ],
+    "add isolationism": [
+      "effect:add_isolationism"
+    ],
+    "add karma": [
+      "effect:add_karma"
+    ],
+    "add latent trade goods": [
+      "effect:add_latent_trade_goods"
+    ],
+    "add legitimacy": [
+      "effect:add_legitimacy"
+    ],
+    "add liberty desire": [
+      "effect:add_liberty_desire"
+    ],
+    "add loan": [
+      "effect:add_loan"
+    ],
+    "add local autonomy": [
+      "effect:add_local_autonomy"
+    ],
+    "add mandate": [
+      "effect:add_mandate"
+    ],
+    "add manpower": [
+      "effect:add_manpower"
+    ],
+    "add mercantilism": [
+      "effect:add_mercantilism"
+    ],
+    "add meritocracy": [
+      "effect:add_meritocracy"
+    ],
+    "add mil power": [
+      "effect:add_mil_power"
+    ],
+    "add mil tech": [
+      "effect:add_mil_tech"
+    ],
+    "add nationalism": [
+      "effect:add_nationalism"
+    ],
+    "add navy tradition": [
+      "effect:add_navy_tradition"
+    ],
+    "add next institution embracement": [
+      "effect:add_next_institution_embracement"
+    ],
+    "add next institution embracement scaled": [
+      "effect:add_next_institution_embracement_scaled"
+    ],
+    "add opinion": [
+      "effect:add_opinion"
+    ],
+    "add owned provinces development ducats": [
+      "effect:add_owned_provinces_development_ducats"
+    ],
+    "add owned provinces development manpower": [
+      "effect:add_owned_provinces_development_manpower"
+    ],
+    "add papal influence": [
+      "effect:add_papal_influence"
+    ],
+    "add patriarch authority": [
+      "effect:add_patriarch_authority"
+    ],
+    "add permanent claim": [
+      "effect:add_permanent_claim"
+    ],
+    "add permanent province modifier": [
+      "effect:add_permanent_province_modifier"
+    ],
+    "add piety": [
+      "effect:add_piety"
+    ],
+    "add power projection": [
+      "effect:add_power_projection"
+    ],
+    "add prestige": [
+      "effect:add_prestige"
+    ],
+    "add prosperity": [
+      "effect:add_prosperity"
+    ],
+    "add province modifier": [
+      "effect:add_province_modifier"
+    ],
+    "add province triggered modifier": [
+      "effect:add_province_triggered_modifier"
+    ],
+    "add queen personality": [
+      "effect:add_queen_personality"
+    ],
+    "add random development": [
+      "effect:add_random_development"
+    ],
+    "add rebel progress": [
+      "effect:add_rebel_progress"
+    ],
+    "add reform center": [
+      "effect:add_reform_center"
+    ],
+    "add reform desire": [
+      "effect:add_reform_desire"
+    ],
+    "add republican tradition": [
+      "effect:add_republican_tradition"
+    ],
+    "add revolutionary zeal": [
+      "effect:add_revolutionary_zeal"
+    ],
+    "add rival": [
+      "effect:add_rival"
+    ],
+    "add ruler modifier": [
+      "effect:add_ruler_modifier"
+    ],
+    "add ruler personality": [
+      "effect:add_ruler_personality"
+    ],
+    "add sailors": [
+      "effect:add_sailors"
+    ],
+    "add scaled imperial influence": [
+      "effect:add_scaled_imperial_influence"
+    ],
+    "add scaled local adm power": [
+      "effect:add_scaled_local_adm_power"
+    ],
+    "add scaled local dip power": [
+      "effect:add_scaled_local_dip_power"
+    ],
+    "add scaled local mil power": [
+      "effect:add_scaled_local_mil_power"
+    ],
+    "add scaled republican tradition": [
+      "effect:add_scaled_republican_tradition"
+    ],
+    "add siberian construction": [
+      "effect:add_siberian_construction"
+    ],
+    "add splendor": [
+      "effect:add_splendor"
+    ],
+    "add spy network from": [
+      "effect:add_spy_network_from"
+    ],
+    "add spy network in": [
+      "effect:add_spy_network_in"
+    ],
+    "add stability": [
+      "effect:add_stability"
+    ],
+    "add subjects development ducats": [
+      "effect:add_subjects_development_ducats"
+    ],
+    "add subjects development manpower": [
+      "effect:add_subjects_development_manpower"
+    ],
+    "add tariff value": [
+      "effect:add_tariff_value"
+    ],
+    "add territorial core": [
+      "effect:add_territorial_core"
+    ],
+    "add to trade company": [
+      "effect:add_to_trade_company"
+    ],
+    "add trade company investment": [
+      "effect:add_trade_company_investment"
+    ],
+    "add trade modifier": [
+      "effect:add_trade_modifier"
+    ],
+    "add trade node income": [
+      "effect:add_trade_node_income"
+    ],
+    "add treasury": [
+      "effect:add_treasury"
+    ],
+    "add tribal land cost": [
+      "modifier:add_tribal_land_cost"
+    ],
+    "add truce with": [
+      "effect:add_truce_with"
+    ],
+    "add trust": [
+      "effect:add_trust"
+    ],
+    "add unit construction": [
+      "effect:add_unit_construction"
+    ],
+    "add unrest": [
+      "effect:add_unrest"
+    ],
+    "add war exhaustion": [
+      "effect:add_war_exhaustion"
+    ],
+    "add yearly manpower": [
+      "effect:add_yearly_manpower"
+    ],
+    "add yearly sailors": [
+      "effect:add_yearly_sailors"
+    ],
+    "add years of income": [
+      "effect:add_years_of_income"
+    ],
+    "add years of owned provinces manpower": [
+      "effect:add_years_of_owned_provinces_manpower"
+    ],
+    "add years of owned provinces production income": [
+      "effect:add_years_of_owned_provinces_production_income"
+    ],
+    "add years of owned provinces sailors": [
+      "effect:add_years_of_owned_provinces_sailors"
+    ],
+    "adm": [
+      "trigger:adm"
+    ],
+    "adm advisor cost": [
+      "modifier:adm_advisor_cost"
+    ],
+    "adm power": [
+      "trigger:adm_power"
+    ],
+    "adm power cost": [
+      "effect:adm_power_cost"
+    ],
+    "adm tech": [
+      "trigger:adm_tech"
+    ],
+    "administrative efficiency": [
+      "modifier:administrative_efficiency"
+    ],
+    "admiral cost": [
+      "modifier:admiral_cost"
+    ],
+    "admiral skill gain modifier": [
+      "modifier:admiral_skill_gain_modifier"
+    ],
+    "adopt reform progress": [
+      "effect:adopt_reform_progress"
+    ],
+    "advisor": [
+      "trigger:advisor"
+    ],
+    "advisor cost": [
+      "modifier:advisor_cost"
+    ],
+    "advisor exists": [
+      "trigger:advisor_exists"
+    ],
+    "advisor modding": [
+      "article:Advisor modding"
+    ],
+    "advisor pool": [
+      "modifier:advisor_pool"
+    ],
+    "ae impact": [
+      "modifier:ae_impact"
+    ],
+    "age modding": [
+      "article:Age modding"
+    ],
+    "ai": [
+      "trigger:ai"
+    ],
+    "ai attitude": [
+      "trigger:ai_attitude"
+    ],
+    "all active trade node": [
+      "scope:all_active_trade_node"
+    ],
+    "all ally": [
+      "scope:all_ally"
+    ],
+    "all capital provinces": [
+      "scope:all_capital_provinces"
+    ],
+    "all claimed provinces": [
+      "scope:all_claimed_provinces"
+    ],
+    "all coalition member": [
+      "scope:all_coalition_member"
+    ],
+    "all core country": [
+      "scope:all_core_country"
+    ],
+    "all core province": [
+      "scope:all_core_province"
+    ],
+    "all countries including self": [
+      "scope:all_countries_including_self"
+    ],
+    "all country": [
+      "scope:all_country"
+    ],
+    "all elector": [
+      "scope:all_elector"
+    ],
+    "all empty neighbor province": [
+      "scope:all_empty_neighbor_province"
+    ],
+    "all enemy country": [
+      "scope:all_enemy_country"
+    ],
+    "all estate influence modifier": [
+      "modifier:all_estate_influence_modifier"
+    ],
+    "all estate loyalty equilibrium": [
+      "modifier:all_estate_loyalty_equilibrium"
+    ],
+    "all estate possible privileges": [
+      "modifier:all_estate_possible_privileges"
+    ],
+    "all federation members": [
+      "scope:all_federation_members"
+    ],
+    "all heretic province": [
+      "scope:all_heretic_province"
+    ],
+    "all known country": [
+      "scope:all_known_country"
+    ],
+    "all local enemy": [
+      "scope:all_local_enemy"
+    ],
+    "all neighbor country": [
+      "scope:all_neighbor_country"
+    ],
+    "all neighbor province": [
+      "scope:all_neighbor_province"
+    ],
+    "all owned or non tributary subject province": [
+      "scope:all_owned_or_non_tributary_subject_province"
+    ],
+    "all owned or subject province": [
+      "scope:all_owned_or_subject_province"
+    ],
+    "all owned province": [
+      "scope:all_owned_province"
+    ],
+    "all power cost": [
+      "modifier:all_power_cost"
+    ],
+    "all privateering country": [
+      "scope:all_privateering_country"
+    ],
+    "all province": [
+      "scope:all_province"
+    ],
+    "all province in state": [
+      "scope:all_province_in_state"
+    ],
+    "all regiments morale percent": [
+      "trigger:all_regiments_morale_percent"
+    ],
+    "all rival country": [
+      "scope:all_rival_country"
+    ],
+    "all state province": [
+      "scope:all_state_province"
+    ],
+    "all states": [
+      "scope:all_states"
+    ],
+    "all subject country": [
+      "scope:all_subject_country"
+    ],
+    "all target province": [
+      "scope:all_target_province"
+    ],
+    "all trade node": [
+      "scope:all_trade_node"
+    ],
+    "all trade node member country": [
+      "scope:all_trade_node_member_country"
+    ],
+    "all trade node member province": [
+      "scope:all_trade_node_member_province"
+    ],
+    "all war enemy countries": [
+      "scope:all_war_enemy_countries"
+    ],
+    "alliance with": [
+      "trigger:alliance_with"
+    ],
+    "allow client states": [
+      "modifier:allow_client_states"
+    ],
+    "allow free estate privilege revocation": [
+      "modifier:allow_free_estate_privilege_revocation"
+    ],
+    "allow janissaries from own faith": [
+      "modifier:allow_janissaries_from_own_faith"
+    ],
+    "allow mercenaries to split": [
+      "modifier:allow_mercenaries_to_split"
+    ],
+    "allow mercenary drill": [
+      "modifier:allow_mercenary_drill"
+    ],
+    "allowed caravel fraction": [
+      "modifier:allowed_caravel_fraction"
+    ],
+    "allowed cossack fraction": [
+      "modifier:allowed_cossack_fraction"
+    ],
+    "allowed galleass fraction": [
+      "modifier:allowed_galleass_fraction"
+    ],
+    "allowed galleon fraction": [
+      "modifier:allowed_galleon_fraction"
+    ],
+    "allowed geobukseon fraction": [
+      "modifier:allowed_geobukseon_fraction"
+    ],
+    "allowed mamluks fraction": [
+      "modifier:allowed_mamluks_fraction"
+    ],
+    "allowed man of war fraction": [
+      "modifier:allowed_man_of_war_fraction"
+    ],
+    "allowed marine fraction": [
+      "modifier:allowed_marine_fraction"
+    ],
+    "allowed musketeer fraction": [
+      "modifier:allowed_musketeer_fraction"
+    ],
+    "allowed num of buildings": [
+      "modifier:allowed_num_of_buildings"
+    ],
+    "allowed num of manufactories": [
+      "modifier:allowed_num_of_manufactories"
+    ],
+    "allowed qizilbash fraction": [
+      "modifier:allowed_qizilbash_fraction"
+    ],
+    "allowed rajput fraction": [
+      "modifier:allowed_rajput_fraction"
+    ],
+    "allowed rev guard fraction": [
+      "modifier:allowed_rev_guard_fraction"
+    ],
+    "allowed samurai fraction": [
+      "modifier:allowed_samurai_fraction"
+    ],
+    "allowed streltsy fraction": [
+      "modifier:allowed_streltsy_fraction"
+    ],
+    "allowed tercio fraction": [
+      "modifier:allowed_tercio_fraction"
+    ],
+    "allowed voc indiamen fraction": [
+      "modifier:allowed_voc_indiamen_fraction"
+    ],
+    "allows female emperor": [
+      "trigger:allows_female_emperor"
+    ],
+    "always": [
+      "trigger:always"
+    ],
+    "amount of banners": [
+      "modifier:amount_of_banners"
+    ],
+    "amount of caravel": [
+      "modifier:amount_of_caravel"
+    ],
+    "amount of carolean": [
+      "modifier:amount_of_carolean"
+    ],
+    "amount of cawa": [
+      "modifier:amount_of_cawa"
+    ],
+    "amount of galleass": [
+      "modifier:amount_of_galleass"
+    ],
+    "amount of galleon": [
+      "modifier:amount_of_galleon"
+    ],
+    "amount of geobukseon": [
+      "modifier:amount_of_geobukseon"
+    ],
+    "amount of hussars": [
+      "modifier:amount_of_hussars"
+    ],
+    "amount of mamluks": [
+      "modifier:amount_of_mamluks"
+    ],
+    "amount of man of war": [
+      "modifier:amount_of_man_of_war"
+    ],
+    "amount of musketeers": [
+      "modifier:amount_of_musketeers"
+    ],
+    "amount of qizilbash": [
+      "modifier:amount_of_qizilbash"
+    ],
+    "amount of samurai": [
+      "modifier:amount_of_samurai"
+    ],
+    "amount of streltsy": [
+      "modifier:amount_of_streltsy"
+    ],
+    "amount of tercio": [
+      "modifier:amount_of_tercio"
+    ],
+    "amount of voc indiamen": [
+      "modifier:amount_of_voc_indiamen"
+    ],
+    "annexation relations impact": [
+      "modifier:annexation_relations_impact"
+    ],
+    "any active trade node": [
+      "scope:any_active_trade_node"
+    ],
+    "any ally": [
+      "scope:any_ally"
+    ],
+    "any army": [
+      "scope:any_army"
+    ],
+    "any capital province": [
+      "scope:any_capital_province"
+    ],
+    "any claimed province": [
+      "scope:any_claimed_province"
+    ],
+    "any coalition member": [
+      "scope:any_coalition_member"
+    ],
+    "any core country": [
+      "scope:any_core_country"
+    ],
+    "any core province": [
+      "scope:any_core_province"
+    ],
+    "any country": [
+      "scope:any_country"
+    ],
+    "any elector": [
+      "scope:any_elector"
+    ],
+    "any empty neighbor province": [
+      "scope:any_empty_neighbor_province"
+    ],
+    "any enemy country": [
+      "scope:any_enemy_country"
+    ],
+    "any federation members": [
+      "scope:any_federation_members"
+    ],
+    "any friendly coast border province": [
+      "scope:any_friendly_coast_border_province"
+    ],
+    "any great power": [
+      "scope:any_great_power"
+    ],
+    "any heretic province": [
+      "scope:any_heretic_province"
+    ],
+    "any hired mercenary company": [
+      "scope:any_hired_mercenary_company"
+    ],
+    "any known country": [
+      "scope:any_known_country"
+    ],
+    "any local enemy": [
+      "scope:any_local_enemy"
+    ],
+    "any neighbor country": [
+      "scope:any_neighbor_country"
+    ],
+    "any neighbor province": [
+      "scope:any_neighbor_province"
+    ],
+    "any other great power": [
+      "scope:any_other_great_power"
+    ],
+    "any owned or non tributary subject province": [
+      "scope:any_owned_or_non_tributary_subject_province"
+    ],
+    "any owned or subject province": [
+      "scope:any_owned_or_subject_province"
+    ],
+    "any owned province": [
+      "scope:any_owned_province"
+    ],
+    "any privateering country": [
+      "scope:any_privateering_country"
+    ],
+    "any province": [
+      "scope:any_province"
+    ],
+    "any province in state": [
+      "scope:any_province_in_state"
+    ],
+    "any rival country": [
+      "scope:any_rival_country"
+    ],
+    "any state": [
+      "scope:any_state"
+    ],
+    "any subject country": [
+      "scope:any_subject_country"
+    ],
+    "any target province": [
+      "scope:any_target_province"
+    ],
+    "any trade node": [
+      "scope:any_trade_node"
+    ],
+    "any trade node member country": [
+      "scope:any_trade_node_member_country"
+    ],
+    "any trade node member province": [
+      "scope:any_trade_node_member_province"
+    ],
+    "any tribal land": [
+      "scope:any_tribal_land"
+    ],
+    "any war enemy country": [
+      "scope:any_war_enemy_country"
+    ],
+    "appoint cardinal cost": [
+      "modifier:appoint_cardinal_cost"
+    ],
+    "area": [
+      "scope:area",
+      "trigger:area"
+    ],
+    "area for scope province": [
+      "scope:area_for_scope_province"
+    ],
+    "army professionalism": [
+      "trigger:army_professionalism"
+    ],
+    "army size": [
+      "trigger:army_size"
+    ],
+    "army size percentage": [
+      "trigger:army_size_percentage"
+    ],
+    "army strength": [
+      "trigger:army_strength"
+    ],
+    "army tradition": [
+      "modifier:army_tradition",
+      "trigger:army_tradition"
+    ],
+    "army tradition decay": [
+      "modifier:army_tradition_decay"
+    ],
+    "army tradition from battle": [
+      "modifier:army_tradition_from_battle"
+    ],
+    "artillery": [
+      "effect:artillery"
+    ],
+    "artillery barrage cost": [
+      "modifier:artillery_barrage_cost"
+    ],
+    "artillery cost": [
+      "modifier:artillery_cost"
+    ],
+    "artillery fire": [
+      "modifier:artillery_fire"
+    ],
+    "artillery fraction": [
+      "trigger:artillery_fraction"
+    ],
+    "artillery in province": [
+      "trigger:artillery_in_province"
+    ],
+    "artillery level modifier": [
+      "modifier:artillery_level_modifier"
+    ],
+    "artillery levels available vs fort": [
+      "modifier:artillery_levels_available_vs_fort"
+    ],
+    "artillery power": [
+      "modifier:artillery_power"
+    ],
+    "artillery shock": [
+      "modifier:artillery_shock"
+    ],
+    "assault fort ability": [
+      "modifier:assault_fort_ability"
+    ],
+    "assault fort cost modifier": [
+      "modifier:assault_fort_cost_modifier"
+    ],
+    "at war with religious enemy": [
+      "trigger:at_war_with_religious_enemy"
+    ],
+    "attack bonus in capital terrain": [
+      "modifier:attack_bonus_in_capital_terrain"
+    ],
+    "attrition": [
+      "modifier:attrition"
+    ],
+    "authority": [
+      "trigger:authority"
+    ],
+    "auto explore adjacent to colony": [
+      "modifier:auto_explore_adjacent_to_colony"
+    ],
+    "autonomy change time": [
+      "modifier:autonomy_change_time"
+    ],
+    "available province loot": [
+      "modifier:available_province_loot"
+    ],
+    "average autonomy": [
+      "trigger:average_autonomy"
+    ],
+    "average autonomy above min": [
+      "trigger:average_autonomy_above_min"
+    ],
+    "average effective unrest": [
+      "trigger:average_effective_unrest"
+    ],
+    "average home autonomy": [
+      "trigger:average_home_autonomy"
+    ],
+    "average unrest": [
+      "trigger:average_unrest"
+    ],
+    "back current issue": [
+      "effect:back_current_issue"
+    ],
+    "backrow artillery damage": [
+      "modifier:backrow_artillery_damage"
+    ],
+    "banner cavalry": [
+      "effect:banner_cavalry"
+    ],
+    "banner infantry": [
+      "effect:banner_infantry"
+    ],
+    "barrage cost in fleet modifier": [
+      "modifier:barrage_cost_in_fleet_modifier"
+    ],
+    "base manpower": [
+      "trigger:base_manpower"
+    ],
+    "base production": [
+      "trigger:base_production"
+    ],
+    "base tax": [
+      "trigger:base_tax"
+    ],
+    "block introduce heir": [
+      "modifier:block_introduce_heir"
+    ],
+    "block slave raid": [
+      "modifier:block_slave_raid"
+    ],
+    "blockade": [
+      "trigger:blockade"
+    ],
+    "blockade efficiency": [
+      "modifier:blockade_efficiency"
+    ],
+    "blockade force required": [
+      "modifier:blockade_force_required"
+    ],
+    "blockade impact on siege in fleet modifier": [
+      "modifier:blockade_impact_on_siege_in_fleet_modifier"
+    ],
+    "border distance": [
+      "trigger:border_distance"
+    ],
+    "break alliance": [
+      "effect:break_alliance"
+    ],
+    "break marriage": [
+      "effect:break_marriage"
+    ],
+    "break union": [
+      "effect:break_union"
+    ],
+    "build cost": [
+      "modifier:build_cost"
+    ],
+    "build time": [
+      "modifier:build_time"
+    ],
+    "build to forcelimit": [
+      "effect:build_to_forcelimit"
+    ],
+    "building modding": [
+      "article:Building modding"
+    ],
+    "calc true if": [
+      "trigger:calc_true_if"
+    ],
+    "can be overlord": [
+      "trigger:can_be_overlord"
+    ],
+    "can build": [
+      "trigger:can_build"
+    ],
+    "can bypass forts": [
+      "modifier:can_bypass_forts"
+    ],
+    "can chain claim": [
+      "modifier:can_chain_claim"
+    ],
+    "can claim states": [
+      "modifier:can_claim_states"
+    ],
+    "can create vassals": [
+      "trigger:can_create_vassals"
+    ],
+    "can fabricate for vassals": [
+      "modifier:can_fabricate_for_vassals"
+    ],
+    "can heir be child of consort": [
+      "trigger:can_heir_be_child_of_consort"
+    ],
+    "can justify trade conflict": [
+      "trigger:can_justify_trade_conflict"
+    ],
+    "can migrate": [
+      "trigger:can_migrate"
+    ],
+    "can not build buildings": [
+      "modifier:can_not_build_buildings"
+    ],
+    "can not build colonies": [
+      "modifier:can_not_build_colonies"
+    ],
+    "can not build missionaries": [
+      "modifier:can_not_build_missionaries"
+    ],
+    "can not declare war": [
+      "modifier:can_not_declare_war"
+    ],
+    "can not send merchants": [
+      "modifier:can_not_send_merchants"
+    ],
+    "can recruit cawa": [
+      "modifier:can_recruit_cawa"
+    ],
+    "can recruit cossacks": [
+      "modifier:can_recruit_cossacks"
+    ],
+    "can recruit hussars": [
+      "modifier:can_recruit_hussars"
+    ],
+    "can recruit janissaries": [
+      "modifier:can_recruit_janissaries"
+    ],
+    "can recruit rajputs": [
+      "modifier:can_recruit_rajputs"
+    ],
+    "can recruit revolutionary guards": [
+      "modifier:can_recruit_revolutionary_guards"
+    ],
+    "can revoke parliament seats": [
+      "modifier:can_revoke_parliament_seats"
+    ],
+    "can spawn rebels": [
+      "trigger:can_spawn_rebels"
+    ],
+    "can transfer vassal wargoal": [
+      "modifier:can_transfer_vassal_wargoal"
+    ],
+    "can transport units": [
+      "modifier:can_transport_units"
+    ],
+    "can use crown land interaction": [
+      "trigger:can_use_crown_land_interaction"
+    ],
+    "can use peace treaty": [
+      "trigger:can_use_peace_treaty"
+    ],
+    "cancel construction": [
+      "effect:cancel_construction"
+    ],
+    "cancel current debate": [
+      "effect:cancel_current_debate"
+    ],
+    "candidate random bonus": [
+      "modifier:candidate_random_bonus"
+    ],
+    "cannons for hunting pirates in fleet": [
+      "modifier:cannons_for_hunting_pirates_in_fleet"
+    ],
+    "capital": [
+      "trigger:capital"
+    ],
+    "capital distance": [
+      "trigger:capital_distance"
+    ],
+    "capital scope": [
+      "scope:capital_scope"
+    ],
+    "capped by forcelimit": [
+      "modifier:capped_by_forcelimit"
+    ],
+    "capture ship chance": [
+      "modifier:capture_ship_chance"
+    ],
+    "caravan power": [
+      "modifier:caravan_power"
+    ],
+    "caravel light": [
+      "effect:caravel_light"
+    ],
+    "carolean infantry": [
+      "effect:carolean_infantry"
+    ],
+    "casus belli modding": [
+      "article:Casus belli modding"
+    ],
+    "cav to inf ratio": [
+      "modifier:cav_to_inf_ratio"
+    ],
+    "cavalry": [
+      "effect:cavalry"
+    ],
+    "cavalry cost": [
+      "modifier:cavalry_cost"
+    ],
+    "cavalry fire": [
+      "modifier:cavalry_fire"
+    ],
+    "cavalry flanking": [
+      "modifier:cavalry_flanking"
+    ],
+    "cavalry fraction": [
+      "trigger:cavalry_fraction"
+    ],
+    "cavalry in province": [
+      "trigger:cavalry_in_province"
+    ],
+    "cavalry power": [
+      "modifier:cavalry_power"
+    ],
+    "cavalry shock": [
+      "modifier:cavalry_shock"
+    ],
+    "cawa cost modifier": [
+      "modifier:cawa_cost_modifier"
+    ],
+    "cawa infantry": [
+      "effect:cawa_infantry"
+    ],
+    "cb on government enemies": [
+      "modifier:cb_on_government_enemies"
+    ],
+    "cb on overseas": [
+      "modifier:cb_on_overseas"
+    ],
+    "cb on primitives": [
+      "modifier:cb_on_primitives"
+    ],
+    "cb on religious enemies": [
+      "modifier:cb_on_religious_enemies"
+    ],
+    "cede province": [
+      "effect:cede_province"
+    ],
+    "center of trade": [
+      "effect:center_of_trade"
+    ],
+    "center of trade upgrade cost": [
+      "modifier:center_of_trade_upgrade_cost"
+    ],
+    "centralize state cost": [
+      "modifier:centralize_state_cost"
+    ],
+    "chance to inherit": [
+      "modifier:chance_to_inherit"
+    ],
+    "change adm": [
+      "effect:change_adm"
+    ],
+    "change consort regent to ruler": [
+      "effect:change_consort_regent_to_ruler"
+    ],
+    "change controller": [
+      "effect:change_controller"
+    ],
+    "change country color": [
+      "effect:change_country_color"
+    ],
+    "change cult": [
+      "effect:change_cult"
+    ],
+    "change culture": [
+      "effect:change_culture"
+    ],
+    "change dip": [
+      "effect:change_dip"
+    ],
+    "change estate land share": [
+      "effect:change_estate_land_share"
+    ],
+    "change government": [
+      "effect:change_government"
+    ],
+    "change government reform progress": [
+      "effect:change_government_reform_progress"
+    ],
+    "change graphical culture": [
+      "effect:change_graphical_culture"
+    ],
+    "change heir adm": [
+      "effect:change_heir_adm"
+    ],
+    "change heir dip": [
+      "effect:change_heir_dip"
+    ],
+    "change heir mil": [
+      "effect:change_heir_mil"
+    ],
+    "change innovativeness": [
+      "effect:change_innovativeness"
+    ],
+    "change mil": [
+      "effect:change_mil"
+    ],
+    "change national focus": [
+      "effect:change_national_focus"
+    ],
+    "change native ferocity": [
+      "effect:change_native_ferocity"
+    ],
+    "change native hostileness": [
+      "effect:change_native_hostileness"
+    ],
+    "change native size": [
+      "effect:change_native_size"
+    ],
+    "change original culture": [
+      "effect:change_original_culture"
+    ],
+    "change personal deity": [
+      "effect:change_personal_deity"
+    ],
+    "change price": [
+      "effect:change_price"
+    ],
+    "change primary culture": [
+      "effect:change_primary_culture"
+    ],
+    "change province name": [
+      "effect:change_province_name"
+    ],
+    "change religion": [
+      "effect:change_religion"
+    ],
+    "change siege": [
+      "effect:change_siege"
+    ],
+    "change statists vs monarchists": [
+      "effect:change_statists_vs_monarchists"
+    ],
+    "change statists vs orangists": [
+      "effect:change_statists_vs_orangists"
+    ],
+    "change tag": [
+      "effect:change_tag"
+    ],
+    "change technology group": [
+      "effect:change_technology_group"
+    ],
+    "change to secondary religion": [
+      "effect:change_to_secondary_religion"
+    ],
+    "change trade goods": [
+      "effect:change_trade_goods"
+    ],
+    "change tribal land": [
+      "effect:change_tribal_land"
+    ],
+    "change unit type": [
+      "effect:change_unit_type"
+    ],
+    "check variable": [
+      "trigger:check_variable"
+    ],
+    "checksum": [
+      "article:Checksum"
+    ],
+    "church power": [
+      "trigger:church_power"
+    ],
+    "church power modifier": [
+      "modifier:church_power_modifier"
+    ],
+    "claim": [
+      "trigger:claim"
+    ],
+    "claim duration": [
+      "modifier:claim_duration"
+    ],
+    "clear exiled ruler": [
+      "effect:clear_exiled_ruler"
+    ],
+    "clear global event target": [
+      "effect:clear_global_event_target"
+    ],
+    "clear global event targets": [
+      "effect:clear_global_event_targets"
+    ],
+    "clear rebels": [
+      "effect:clear_rebels"
+    ],
+    "clear saved name": [
+      "effect:clear_saved_name"
+    ],
+    "clear scripted personalities": [
+      "effect:clear_scripted_personalities"
+    ],
+    "clr consort flag": [
+      "effect:clr_consort_flag"
+    ],
+    "clr country flag": [
+      "effect:clr_country_flag"
+    ],
+    "clr global flag": [
+      "effect:clr_global_flag"
+    ],
+    "clr heir flag": [
+      "effect:clr_heir_flag"
+    ],
+    "clr province flag": [
+      "effect:clr_province_flag"
+    ],
+    "clr ruler flag": [
+      "effect:clr_ruler_flag"
+    ],
+    "coalition target": [
+      "trigger:coalition_target"
+    ],
+    "coast raid range": [
+      "modifier:coast_raid_range"
+    ],
+    "collapse nation": [
+      "effect:collapse_nation"
+    ],
+    "colonial claim by anyone of religion": [
+      "trigger:colonial_claim_by_anyone_of_religion"
+    ],
+    "colonial parent": [
+      "scope:colonial_parent"
+    ],
+    "colonial region": [
+      "trigger:colonial_region"
+    ],
+    "colonial region for scope province": [
+      "scope:colonial_region_for_scope_province"
+    ],
+    "colonial regions modding": [
+      "article:Colonial regions modding"
+    ],
+    "colonial subject type upgrade cost modifier": [
+      "modifier:colonial_subject_type_upgrade_cost_modifier"
+    ],
+    "colonial type change cost modifier": [
+      "modifier:colonial_type_change_cost_modifier"
+    ],
+    "colonist placement chance": [
+      "modifier:colonist_placement_chance"
+    ],
+    "colonists": [
+      "modifier:colonists"
+    ],
+    "colony": [
+      "trigger:colony"
+    ],
+    "colony claim": [
+      "trigger:colony_claim"
+    ],
+    "colony cost modifier": [
+      "modifier:colony_cost_modifier"
+    ],
+    "colony development boost": [
+      "modifier:colony_development_boost"
+    ],
+    "colonysize": [
+      "trigger:colonysize"
+    ],
+    "complete mission": [
+      "effect:complete_mission"
+    ],
+    "console commands": [
+      "article:Console commands"
+    ],
+    "consort adm": [
+      "trigger:consort_adm"
+    ],
+    "consort age": [
+      "trigger:consort_age"
+    ],
+    "consort culture": [
+      "trigger:consort_culture"
+    ],
+    "consort dip": [
+      "trigger:consort_dip"
+    ],
+    "consort has personality": [
+      "trigger:consort_has_personality"
+    ],
+    "consort mil": [
+      "trigger:consort_mil"
+    ],
+    "consort religion": [
+      "trigger:consort_religion"
+    ],
+    "construction progress": [
+      "trigger:construction_progress"
+    ],
+    "continent": [
+      "trigger:continent"
+    ],
+    "controlled by": [
+      "trigger:controlled_by"
+    ],
+    "controller": [
+      "scope:controller",
+      "trigger:controller"
+    ],
+    "controls": [
+      "trigger:controls"
+    ],
+    "convert female heir to general": [
+      "effect:convert_female_heir_to_general"
+    ],
+    "convert female ruler to general": [
+      "effect:convert_female_ruler_to_general"
+    ],
+    "convert heir to general": [
+      "effect:convert_heir_to_general"
+    ],
+    "convert leader to general": [
+      "effect:convert_leader_to_general"
+    ],
+    "convert ruler to admiral": [
+      "effect:convert_ruler_to_admiral"
+    ],
+    "convert ruler to general": [
+      "effect:convert_ruler_to_general"
+    ],
+    "core claim": [
+      "trigger:core_claim"
+    ],
+    "core creation": [
+      "modifier:core_creation"
+    ],
+    "core decay on your own": [
+      "modifier:core_decay_on_your_own"
+    ],
+    "core percentage": [
+      "trigger:core_percentage"
+    ],
+    "corruption": [
+      "trigger:corruption"
+    ],
+    "cossack cavalry": [
+      "effect:cossack_cavalry"
+    ],
+    "cossack infantry": [
+      "effect:cossack_infantry"
+    ],
+    "council position": [
+      "trigger:council_position"
+    ],
+    "countries": [
+      "article:Countries"
+    ],
+    "country admin power": [
+      "modifier:country_admin_power"
+    ],
+    "country creation": [
+      "article:Country creation"
+    ],
+    "country diplomatic power": [
+      "modifier:country_diplomatic_power"
+    ],
+    "country event": [
+      "effect:country_event"
+    ],
+    "country military power": [
+      "modifier:country_military_power"
+    ],
+    "country or non sovereign subject holds": [
+      "trigger:country_or_non_sovereign_subject_holds"
+    ],
+    "country or subject holds": [
+      "trigger:country_or_subject_holds"
+    ],
+    "create admiral": [
+      "effect:create_admiral"
+    ],
+    "create advisor": [
+      "effect:create_advisor"
+    ],
+    "create alliance": [
+      "effect:create_alliance"
+    ],
+    "create colony": [
+      "effect:create_colony"
+    ],
+    "create conquistador": [
+      "effect:create_conquistador"
+    ],
+    "create explorer": [
+      "effect:create_explorer"
+    ],
+    "create flagship": [
+      "effect:create_flagship"
+    ],
+    "create general": [
+      "effect:create_general"
+    ],
+    "create guarantee": [
+      "effect:create_guarantee"
+    ],
+    "create independent estate": [
+      "effect:create_independent_estate"
+    ],
+    "create independent estate from religion": [
+      "effect:create_independent_estate_from_religion"
+    ],
+    "create march": [
+      "effect:create_march"
+    ],
+    "create marriage": [
+      "effect:create_marriage"
+    ],
+    "create native": [
+      "effect:create_native"
+    ],
+    "create pirate": [
+      "effect:create_pirate"
+    ],
+    "create revolt": [
+      "effect:create_revolt"
+    ],
+    "create subject": [
+      "effect:create_subject"
+    ],
+    "create union": [
+      "effect:create_union"
+    ],
+    "create unit forcelimit percentage": [
+      "effect:create_unit_forcelimit_percentage"
+    ],
+    "create vassal": [
+      "effect:create_vassal"
+    ],
+    "crown land share": [
+      "trigger:crown_land_share"
+    ],
+    "crusade target": [
+      "scope:crusade_target"
+    ],
+    "culture": [
+      "trigger:culture"
+    ],
+    "culture conversion cost": [
+      "modifier:culture_conversion_cost"
+    ],
+    "culture conversion time": [
+      "modifier:culture_conversion_time"
+    ],
+    "culture group": [
+      "trigger:culture_group"
+    ],
+    "culture group claim": [
+      "trigger:culture_group_claim"
+    ],
+    "culture modding": [
+      "article:Culture modding"
+    ],
+    "curia powers cost": [
+      "modifier:curia_powers_cost"
+    ],
+    "curia treasury contribution": [
+      "modifier:curia_treasury_contribution"
+    ],
+    "current age": [
+      "trigger:current_age"
+    ],
+    "current bribe": [
+      "trigger:current_bribe"
+    ],
+    "current debate": [
+      "trigger:current_debate"
+    ],
+    "current icon": [
+      "trigger:current_icon"
+    ],
+    "current income balance": [
+      "trigger:current_income_balance"
+    ],
+    "current institution": [
+      "trigger:current_institution"
+    ],
+    "current institution growth": [
+      "trigger:current_institution_growth"
+    ],
+    "current size of parliament": [
+      "trigger:current_size_of_parliament"
+    ],
+    "custom tooltip": [
+      "effect:custom_tooltip"
+    ],
+    "custom trigger tooltip": [
+      "trigger:custom_trigger_tooltip"
+    ],
+    "customizable localization": [
+      "article:Customizable localization"
+    ],
+    "decision modding": [
+      "article:Decision modding"
+    ],
+    "declare war": [
+      "effect:declare_war"
+    ],
+    "declare war with cb": [
+      "effect:declare_war_with_cb"
+    ],
+    "decolonize": [
+      "effect:decolonize"
+    ],
+    "defensive war with": [
+      "trigger:defensive_war_with"
+    ],
+    "defensiveness": [
+      "modifier:defensiveness"
+    ],
+    "define admiral": [
+      "effect:define_admiral"
+    ],
+    "define advisor": [
+      "effect:define_advisor"
+    ],
+    "define conquistador": [
+      "effect:define_conquistador"
+    ],
+    "define consort": [
+      "effect:define_consort"
+    ],
+    "define exiled ruler": [
+      "effect:define_exiled_ruler"
+    ],
+    "define explorer": [
+      "effect:define_explorer"
+    ],
+    "define general": [
+      "effect:define_general"
+    ],
+    "define heir": [
+      "effect:define_heir"
+    ],
+    "define heir to general": [
+      "effect:define_heir_to_general"
+    ],
+    "define leader to ruler": [
+      "effect:define_leader_to_ruler"
+    ],
+    "define ruler": [
+      "effect:define_ruler"
+    ],
+    "define ruler to general": [
+      "effect:define_ruler_to_general"
+    ],
+    "defines": [
+      "article:Defines"
+    ],
+    "destroy great project": [
+      "effect:destroy_great_project"
+    ],
+    "devastation": [
+      "trigger:devastation"
+    ],
+    "development": [
+      "trigger:development"
+    ],
+    "development cost": [
+      "modifier:development_cost"
+    ],
+    "development cost in primary culture": [
+      "modifier:development_cost_in_primary_culture"
+    ],
+    "development cost modifier": [
+      "modifier:development_cost_modifier"
+    ],
+    "development in provinces": [
+      "trigger:development_in_provinces"
+    ],
+    "development of overlord fraction": [
+      "trigger:development_of_overlord_fraction"
+    ],
+    "devotion": [
+      "modifier:devotion",
+      "trigger:devotion"
+    ],
+    "dip": [
+      "trigger:dip"
+    ],
+    "dip advisor cost": [
+      "modifier:dip_advisor_cost"
+    ],
+    "dip power": [
+      "trigger:dip_power"
+    ],
+    "dip power cost": [
+      "effect:dip_power_cost"
+    ],
+    "dip tech": [
+      "trigger:dip_tech"
+    ],
+    "diplomatic action modding": [
+      "article:Diplomatic action modding"
+    ],
+    "diplomatic annexation cost": [
+      "modifier:diplomatic_annexation_cost"
+    ],
+    "diplomatic reputation": [
+      "modifier:diplomatic_reputation",
+      "trigger:diplomatic_reputation"
+    ],
+    "diplomatic upkeep": [
+      "modifier:diplomatic_upkeep"
+    ],
+    "diplomats": [
+      "modifier:diplomats"
+    ],
+    "disaster modding": [
+      "article:Disaster modding"
+    ],
+    "disband all regiments": [
+      "effect:disband_all_regiments"
+    ],
+    "disband all ships": [
+      "effect:disband_all_ships"
+    ],
+    "disband all units": [
+      "effect:disband_all_units"
+    ],
+    "disband mercenary company": [
+      "effect:disband_mercenary_company"
+    ],
+    "disband rebels": [
+      "effect:disband_rebels"
+    ],
+    "discipline": [
+      "modifier:discipline"
+    ],
+    "discover country": [
+      "effect:discover_country"
+    ],
+    "discovered relations impact": [
+      "modifier:discovered_relations_impact"
+    ],
+    "disengagement chance": [
+      "modifier:disengagement_chance"
+    ],
+    "dismantle empire of china": [
+      "effect:dismantle_empire_of_china"
+    ],
+    "dismantle hre": [
+      "effect:dismantle_hre"
+    ],
+    "dissolve parliament": [
+      "effect:dissolve_parliament"
+    ],
+    "dominant culture": [
+      "trigger:dominant_culture"
+    ],
+    "dominant religion": [
+      "trigger:dominant_religion"
+    ],
+    "doom": [
+      "trigger:doom"
+    ],
+    "drill decay modifier": [
+      "modifier:drill_decay_modifier"
+    ],
+    "drill gain modifier": [
+      "modifier:drill_gain_modifier"
+    ],
+    "dynasty": [
+      "trigger:dynasty"
+    ],
+    "effects": [
+      "article:Effects"
+    ],
+    "election cycle": [
+      "modifier:election_cycle"
+    ],
+    "elector": [
+      "effect:elector"
+    ],
+    "embargo efficiency": [
+      "modifier:embargo_efficiency"
+    ],
+    "embracement cost": [
+      "modifier:embracement_cost"
+    ],
+    "emperor": [
+      "scope:emperor",
+      "trigger:emperor"
+    ],
+    "empire of china has active decree": [
+      "trigger:empire_of_china_has_active_decree"
+    ],
+    "empire of china modding": [
+      "article:Empire of China modding"
+    ],
+    "empire of china num reforms passed": [
+      "trigger:empire_of_china_num_reforms_passed"
+    ],
+    "empire of china reform passed": [
+      "trigger:empire_of_china_reform_passed"
+    ],
+    "employed advisor": [
+      "trigger:employed_advisor"
+    ],
+    "enable council": [
+      "effect:enable_council"
+    ],
+    "enable forced march": [
+      "modifier:enable_forced_march"
+    ],
+    "enable hre leagues": [
+      "effect:enable_hre_leagues"
+    ],
+    "enable religion": [
+      "effect:enable_religion"
+    ],
+    "enact issue": [
+      "effect:enact_issue"
+    ],
+    "end current debate": [
+      "effect:end_current_debate"
+    ],
+    "end disaster": [
+      "effect:end_disaster"
+    ],
+    "enemy core creation": [
+      "modifier:enemy_core_creation"
+    ],
+    "enemy unit": [
+      "scope:enemy_unit"
+    ],
+    "enforce religion cost": [
+      "modifier:enforce_religion_cost"
+    ],
+    "engagement cost": [
+      "modifier:engagement_cost"
+    ],
+    "engagement cost modifier": [
+      "modifier:engagement_cost_modifier"
+    ],
+    "envoy travel time": [
+      "modifier:envoy_travel_time"
+    ],
+    "establish order cost": [
+      "modifier:establish_order_cost"
+    ],
+    "estate influence": [
+      "trigger:estate_influence"
+    ],
+    "estate interaction cooldown modifier": [
+      "modifier:estate_interaction_cooldown_modifier"
+    ],
+    "estate led regency influence": [
+      "trigger:estate_led_regency_influence"
+    ],
+    "estate led regency loyalty": [
+      "trigger:estate_led_regency_loyalty"
+    ],
+    "estate loyalty": [
+      "trigger:estate_loyalty"
+    ],
+    "estate modding": [
+      "article:Estate modding"
+    ],
+    "estate territory": [
+      "trigger:estate_territory"
+    ],
+    "event modding": [
+      "article:Event modding"
+    ],
+    "event target target": [
+      "trigger:event_target:<target>"
+    ],
+    "every ally": [
+      "scope:every_ally"
+    ],
+    "every capital province": [
+      "scope:every_capital_province"
+    ],
+    "every claimed province": [
+      "scope:every_claimed_province"
+    ],
+    "every coalition member": [
+      "scope:every_coalition_member"
+    ],
+    "every core country": [
+      "scope:every_core_country"
+    ],
+    "every core province": [
+      "scope:every_core_province"
+    ],
+    "every country": [
+      "scope:every_country"
+    ],
+    "every country including inactive": [
+      "scope:every_country_including_inactive"
+    ],
+    "every elector": [
+      "scope:every_elector"
+    ],
+    "every empty neighbor province": [
+      "scope:every_empty_neighbor_province"
+    ],
+    "every enemy country": [
+      "scope:every_enemy_country"
+    ],
+    "every federation member": [
+      "scope:every_federation_member"
+    ],
+    "every heretic province": [
+      "scope:every_heretic_province"
+    ],
+    "every known country": [
+      "scope:every_known_country"
+    ],
+    "every local enemy": [
+      "scope:every_local_enemy"
+    ],
+    "every neighbor country": [
+      "scope:every_neighbor_country"
+    ],
+    "every neighbor province": [
+      "scope:every_neighbor_province"
+    ],
+    "every owned or non tributary subject province": [
+      "scope:every_owned_or_non_tributary_subject_province"
+    ],
+    "every owned or subject province": [
+      "scope:every_owned_or_subject_province"
+    ],
+    "every owned province": [
+      "scope:every_owned_province"
+    ],
+    "every privateering country": [
+      "scope:every_privateering_country"
+    ],
+    "every province": [
+      "scope:every_province"
+    ],
+    "every province in state": [
+      "scope:every_province_in_state"
+    ],
+    "every rival country": [
+      "scope:every_rival_country"
+    ],
+    "every subject country": [
+      "scope:every_subject_country"
+    ],
+    "every target province": [
+      "scope:every_target_province"
+    ],
+    "every trade node member country": [
+      "scope:every_trade_node_member_country"
+    ],
+    "every trade node member province": [
+      "scope:every_trade_node_member_province"
+    ],
+    "every war enemy country": [
+      "scope:every_war_enemy_country"
+    ],
+    "exclude from progress": [
+      "trigger:exclude_from_progress"
+    ],
+    "excommunicate": [
+      "effect:excommunicate"
+    ],
+    "exile consort as": [
+      "effect:exile_consort_as"
+    ],
+    "exile heir as": [
+      "effect:exile_heir_as"
+    ],
+    "exile ruler as": [
+      "effect:exile_ruler_as"
+    ],
+    "exiled same dynasty as current": [
+      "trigger:exiled_same_dynasty_as_current"
+    ],
+    "exists": [
+      "trigger:exists"
+    ],
+    "expand administration cost": [
+      "modifier:expand_administration_cost"
+    ],
+    "expand infrastructure cost modifier": [
+      "modifier:expand_infrastructure_cost_modifier"
+    ],
+    "expel minorities cost": [
+      "modifier:expel_minorities_cost"
+    ],
+    "expelled different minorities": [
+      "trigger:expelled_different_minorities"
+    ],
+    "exploration mission range in fleet modifier": [
+      "modifier:exploration_mission_range_in_fleet_modifier"
+    ],
+    "extend country modifier": [
+      "effect:extend_country_modifier"
+    ],
+    "extend golden age": [
+      "effect:extend_golden_age"
+    ],
+    "extend province modifier": [
+      "effect:extend_province_modifier"
+    ],
+    "extend regency": [
+      "effect:extend_regency"
+    ],
+    "extra manpower at religious war": [
+      "modifier:extra_manpower_at_religious_war"
+    ],
+    "fabricate claims cost": [
+      "modifier:fabricate_claims_cost"
+    ],
+    "faction in power": [
+      "trigger:faction_in_power"
+    ],
+    "faction influence": [
+      "trigger:faction_influence"
+    ],
+    "faction modding": [
+      "article:Faction modding"
+    ],
+    "federation size": [
+      "trigger:federation_size"
+    ],
+    "female advisor chance": [
+      "modifier:female_advisor_chance"
+    ],
+    "fervor": [
+      "trigger:fervor"
+    ],
+    "finish council": [
+      "effect:finish_council"
+    ],
+    "fire damage": [
+      "modifier:fire_damage"
+    ],
+    "fire damage received": [
+      "modifier:fire_damage_received"
+    ],
+    "flagship cost": [
+      "modifier:flagship_cost"
+    ],
+    "flagship durability": [
+      "modifier:flagship_durability"
+    ],
+    "flagship landing penalty": [
+      "modifier:flagship_landing_penalty"
+    ],
+    "flagship morale": [
+      "modifier:flagship_morale"
+    ],
+    "flagship naval engagement modifier": [
+      "modifier:flagship_naval_engagement_modifier"
+    ],
+    "font modding": [
+      "article:Font modding"
+    ],
+    "force converted": [
+      "effect:force_converted"
+    ],
+    "force create marriage": [
+      "effect:force_create_marriage"
+    ],
+    "force march free": [
+      "modifier:force_march_free"
+    ],
+    "force remove rival": [
+      "effect:force_remove_rival"
+    ],
+    "form coalition against": [
+      "effect:form_coalition_against"
+    ],
+    "fort level": [
+      "modifier:fort_level",
+      "trigger:fort_level"
+    ],
+    "fort maintenance modifier": [
+      "modifier:fort_maintenance_modifier"
+    ],
+    "forum effects modifiers scopes triggers localization": [
+      "article:List of Effects, Modifiers, Scopes, Triggers, and Localization Strings (Oh My!) _ Paradox Interactive Forums"
+    ],
+    "free adm policy": [
+      "modifier:free_adm_policy"
+    ],
+    "free city imperial authority": [
+      "modifier:free_city_imperial_authority"
+    ],
+    "free concentrate development": [
+      "modifier:free_concentrate_development"
+    ],
+    "free dip policy": [
+      "modifier:free_dip_policy"
+    ],
+    "free land leader pool": [
+      "modifier:free_land_leader_pool"
+    ],
+    "free leader pool": [
+      "modifier:free_leader_pool"
+    ],
+    "free maintenance on expl conq": [
+      "modifier:free_maintenance_on_expl_conq"
+    ],
+    "free mil policy": [
+      "modifier:free_mil_policy"
+    ],
+    "free navy leader pool": [
+      "modifier:free_navy_leader_pool"
+    ],
+    "free policy": [
+      "modifier:free_policy"
+    ],
+    "free vassal": [
+      "effect:free_vassal"
+    ],
+    "freeze government power": [
+      "effect:freeze_government_power"
+    ],
+    "from": [
+      "trigger:FROM"
+    ],
+    "full idea group": [
+      "trigger:full_idea_group"
+    ],
+    "galleass galley": [
+      "effect:galleass_galley"
+    ],
+    "galleon heavy": [
+      "effect:galleon_heavy"
+    ],
+    "galley": [
+      "effect:galley"
+    ],
+    "galley cost": [
+      "modifier:galley_cost"
+    ],
+    "galley fraction": [
+      "trigger:galley_fraction"
+    ],
+    "galley hull size modifier": [
+      "modifier:galley_hull_size_modifier"
+    ],
+    "galley number of cannons modifier": [
+      "modifier:galley_number_of_cannons_modifier"
+    ],
+    "galley power": [
+      "modifier:galley_power"
+    ],
+    "galleys in province": [
+      "trigger:galleys_in_province"
+    ],
+    "garrison": [
+      "trigger:garrison"
+    ],
+    "garrison damage": [
+      "modifier:garrison_damage"
+    ],
+    "garrison growth": [
+      "modifier:garrison_growth"
+    ],
+    "garrison size": [
+      "modifier:garrison_size"
+    ],
+    "general cost": [
+      "modifier:general_cost"
+    ],
+    "geobukseon galley": [
+      "effect:geobukseon_galley"
+    ],
+    "gives fleet basing rights to": [
+      "trigger:gives_fleet_basing_rights_to"
+    ],
+    "gives military access to": [
+      "trigger:gives_military_access_to"
+    ],
+    "global allowed num of buildings": [
+      "modifier:global_allowed_num_of_buildings"
+    ],
+    "global allowed num of manufactories": [
+      "modifier:global_allowed_num_of_manufactories"
+    ],
+    "global attacker dice roll bonus": [
+      "modifier:global_attacker_dice_roll_bonus"
+    ],
+    "global autonomy": [
+      "modifier:global_autonomy"
+    ],
+    "global colonial growth": [
+      "modifier:global_colonial_growth"
+    ],
+    "global defender dice roll bonus": [
+      "modifier:global_defender_dice_roll_bonus"
+    ],
+    "global foreign trade power": [
+      "modifier:global_foreign_trade_power"
+    ],
+    "global garrison growth": [
+      "modifier:global_garrison_growth"
+    ],
+    "global heathen missionary strength": [
+      "modifier:global_heathen_missionary_strength"
+    ],
+    "global heretic missionary strength": [
+      "modifier:global_heretic_missionary_strength"
+    ],
+    "global institution spread": [
+      "modifier:global_institution_spread"
+    ],
+    "global manpower": [
+      "modifier:global_manpower"
+    ],
+    "global manpower modifier": [
+      "modifier:global_manpower_modifier"
+    ],
+    "global missionary strength": [
+      "modifier:global_missionary_strength"
+    ],
+    "global monthly devastation": [
+      "modifier:global_monthly_devastation"
+    ],
+    "global naval barrage cost": [
+      "modifier:global_naval_barrage_cost"
+    ],
+    "global naval engagement": [
+      "modifier:global_naval_engagement"
+    ],
+    "global naval engagement modifier": [
+      "modifier:global_naval_engagement_modifier"
+    ],
+    "global own trade power": [
+      "modifier:global_own_trade_power"
+    ],
+    "global prosperity growth": [
+      "modifier:global_prosperity_growth"
+    ],
+    "global prov trade power modifier": [
+      "modifier:global_prov_trade_power_modifier"
+    ],
+    "global rebel suppression efficiency": [
+      "modifier:global_rebel_suppression_efficiency"
+    ],
+    "global regiment cost": [
+      "modifier:global_regiment_cost"
+    ],
+    "global regiment recruit speed": [
+      "modifier:global_regiment_recruit_speed"
+    ],
+    "global religious conversion resistance": [
+      "modifier:global_religious_conversion_resistance"
+    ],
+    "global sailors": [
+      "modifier:global_sailors"
+    ],
+    "global sailors modifier": [
+      "modifier:global_sailors_modifier"
+    ],
+    "global ship cost": [
+      "modifier:global_ship_cost"
+    ],
+    "global ship recruit speed": [
+      "modifier:global_ship_recruit_speed"
+    ],
+    "global ship repair": [
+      "modifier:global_ship_repair"
+    ],
+    "global ship trade power": [
+      "modifier:global_ship_trade_power"
+    ],
+    "global spy defence": [
+      "modifier:global_spy_defence"
+    ],
+    "global supply limit modifier": [
+      "modifier:global_supply_limit_modifier"
+    ],
+    "global tariffs": [
+      "modifier:global_tariffs"
+    ],
+    "global tax income": [
+      "modifier:global_tax_income"
+    ],
+    "global tax modifier": [
+      "modifier:global_tax_modifier"
+    ],
+    "global trade goods size": [
+      "modifier:global_trade_goods_size"
+    ],
+    "global trade goods size modifier": [
+      "modifier:global_trade_goods_size_modifier"
+    ],
+    "global trade power": [
+      "modifier:global_trade_power"
+    ],
+    "global unrest": [
+      "modifier:global_unrest"
+    ],
+    "gold depletion chance modifier": [
+      "modifier:gold_depletion_chance_modifier"
+    ],
+    "gold income": [
+      "trigger:gold_income"
+    ],
+    "gold income percentage": [
+      "trigger:gold_income_percentage"
+    ],
+    "governing capacity": [
+      "modifier:governing_capacity"
+    ],
+    "governing capacity modifier": [
+      "modifier:governing_capacity_modifier"
+    ],
+    "governing capacity percentage": [
+      "trigger:governing_capacity_percentage"
+    ],
+    "governing cost": [
+      "modifier:governing_cost"
+    ],
+    "government": [
+      "trigger:government"
+    ],
+    "government mechanic modding": [
+      "article:Government mechanic modding"
+    ],
+    "government modding": [
+      "article:Government modding"
+    ],
+    "government power frozen": [
+      "trigger:government_power_frozen"
+    ],
+    "government rank": [
+      "trigger:government_rank"
+    ],
+    "government reform progress": [
+      "trigger:government_reform_progress"
+    ],
+    "grant independence": [
+      "effect:grant_independence"
+    ],
+    "graphical asset modding": [
+      "article:Graphical asset modding"
+    ],
+    "great power rank": [
+      "trigger:great_power_rank"
+    ],
+    "great project modding": [
+      "article:Great project modding"
+    ],
+    "great project upgrade cost": [
+      "modifier:great_project_upgrade_cost"
+    ],
+    "great project upgrade time": [
+      "modifier:great_project_upgrade_time"
+    ],
+    "grown by development": [
+      "trigger:grown_by_development"
+    ],
+    "grown by states": [
+      "trigger:grown_by_states"
+    ],
+    "guaranteed by": [
+      "trigger:guaranteed_by"
+    ],
+    "had active policy": [
+      "trigger:had_active_policy"
+    ],
+    "had consort flag": [
+      "trigger:had_consort_flag"
+    ],
+    "had country flag": [
+      "trigger:had_country_flag"
+    ],
+    "had global flag": [
+      "trigger:had_global_flag"
+    ],
+    "had heir flag": [
+      "trigger:had_heir_flag"
+    ],
+    "had province flag": [
+      "trigger:had_province_flag"
+    ],
+    "had recent war": [
+      "trigger:had_recent_war"
+    ],
+    "had ruler flag": [
+      "trigger:had_ruler_flag"
+    ],
+    "harmonization progress": [
+      "trigger:harmonization_progress"
+    ],
+    "harmonization speed": [
+      "modifier:harmonization_speed"
+    ],
+    "harmony": [
+      "trigger:harmony"
+    ],
+    "harsh treatment cost": [
+      "modifier:harsh_treatment_cost"
+    ],
+    "has active debate": [
+      "trigger:has_active_debate"
+    ],
+    "has active fervor": [
+      "trigger:has_active_fervor"
+    ],
+    "has active policy": [
+      "trigger:has_active_policy"
+    ],
+    "has active triggered province modifier": [
+      "trigger:has_active_triggered_province_modifier"
+    ],
+    "has administration efficiency value": [
+      "trigger:has_administration_efficiency_value"
+    ],
+    "has adopted cult": [
+      "trigger:has_adopted_cult"
+    ],
+    "has advisor": [
+      "trigger:has_advisor"
+    ],
+    "has age ability": [
+      "trigger:has_age_ability"
+    ],
+    "has any active estate agenda": [
+      "trigger:has_any_active_estate_agenda"
+    ],
+    "has any disaster": [
+      "trigger:has_any_disaster"
+    ],
+    "has assimilated culture": [
+      "trigger:has_assimilated_culture"
+    ],
+    "has assimilated culture group": [
+      "trigger:has_assimilated_culture_group"
+    ],
+    "has banners": [
+      "modifier:has_banners"
+    ],
+    "has been eclipsed by": [
+      "trigger:has_been_eclipsed_by"
+    ],
+    "has border with religious enemy": [
+      "trigger:has_border_with_religious_enemy"
+    ],
+    "has building": [
+      "trigger:has_building"
+    ],
+    "has caravel": [
+      "modifier:has_caravel"
+    ],
+    "has cardinal": [
+      "trigger:has_cardinal"
+    ],
+    "has carolean": [
+      "modifier:has_carolean"
+    ],
+    "has casus belli": [
+      "trigger:has_casus_belli"
+    ],
+    "has casus belli against": [
+      "trigger:has_casus_belli_against"
+    ],
+    "has center of trade of level": [
+      "trigger:has_center_of_trade_of_level"
+    ],
+    "has changed nation": [
+      "trigger:has_changed_nation"
+    ],
+    "has church aspect": [
+      "trigger:has_church_aspect"
+    ],
+    "has climate": [
+      "trigger:has_climate"
+    ],
+    "has colonial parent": [
+      "trigger:has_colonial_parent"
+    ],
+    "has colonist": [
+      "trigger:has_colonist"
+    ],
+    "has commanding three star": [
+      "trigger:has_commanding_three_star"
+    ],
+    "has consort": [
+      "trigger:has_consort"
+    ],
+    "has consort flag": [
+      "trigger:has_consort_flag"
+    ],
+    "has consort regency": [
+      "trigger:has_consort_regency"
+    ],
+    "has construction": [
+      "trigger:has_construction"
+    ],
+    "has country flag": [
+      "trigger:has_country_flag"
+    ],
+    "has country modifier": [
+      "trigger:has_country_modifier"
+    ],
+    "has custom ideas": [
+      "trigger:has_custom_ideas"
+    ],
+    "has disaster": [
+      "trigger:has_disaster"
+    ],
+    "has disaster progress": [
+      "trigger:has_disaster_progress"
+    ],
+    "has discovered": [
+      "trigger:has_discovered"
+    ],
+    "has divert trade": [
+      "trigger:has_divert_trade"
+    ],
+    "has dlc": [
+      "trigger:has_dlc"
+    ],
+    "has eclipsed": [
+      "trigger:has_eclipsed"
+    ],
+    "has embargo rivals": [
+      "trigger:has_embargo_rivals"
+    ],
+    "has empty adjacent province": [
+      "trigger:has_empty_adjacent_province"
+    ],
+    "has estate": [
+      "trigger:has_estate"
+    ],
+    "has estate influence modifier": [
+      "trigger:has_estate_influence_modifier"
+    ],
+    "has estate loan": [
+      "trigger:has_estate_loan"
+    ],
+    "has estate loyalty modifier": [
+      "trigger:has_estate_loyalty_modifier"
+    ],
+    "has estate privilege": [
+      "trigger:has_estate_privilege"
+    ],
+    "has faction": [
+      "trigger:has_faction"
+    ],
+    "has factions": [
+      "trigger:has_factions"
+    ],
+    "has female consort": [
+      "trigger:has_female_consort"
+    ],
+    "has female heir": [
+      "trigger:has_female_heir"
+    ],
+    "has first revolution started": [
+      "trigger:has_first_revolution_started"
+    ],
+    "has flagship": [
+      "trigger:has_flagship"
+    ],
+    "has foreign consort": [
+      "trigger:has_foreign_consort"
+    ],
+    "has foreign heir": [
+      "trigger:has_foreign_heir"
+    ],
+    "has friendly reformation center": [
+      "trigger:has_friendly_reformation_center"
+    ],
+    "has galleass": [
+      "modifier:has_galleass"
+    ],
+    "has galleon": [
+      "modifier:has_galleon"
+    ],
+    "has game started": [
+      "trigger:has_game_started"
+    ],
+    "has geobukseon": [
+      "modifier:has_geobukseon"
+    ],
+    "has given consort to": [
+      "trigger:has_given_consort_to"
+    ],
+    "has global flag": [
+      "trigger:has_global_flag"
+    ],
+    "has global modifier value": [
+      "trigger:has_global_modifier_value"
+    ],
+    "has government attribute": [
+      "trigger:has_government_attribute"
+    ],
+    "has government mechanic": [
+      "trigger:has_government_mechanic"
+    ],
+    "has government power": [
+      "trigger:has_government_power"
+    ],
+    "has great project": [
+      "trigger:has_great_project"
+    ],
+    "has guaranteed": [
+      "trigger:has_guaranteed"
+    ],
+    "has had golden age": [
+      "trigger:has_had_golden_age"
+    ],
+    "has harmonized with": [
+      "trigger:has_harmonized_with"
+    ],
+    "has harsh treatment": [
+      "trigger:has_harsh_treatment"
+    ],
+    "has heir": [
+      "trigger:has_heir"
+    ],
+    "has heir flag": [
+      "trigger:has_heir_flag"
+    ],
+    "has heir leader from": [
+      "trigger:has_heir_leader_from"
+    ],
+    "has hostile reformation center": [
+      "trigger:has_hostile_reformation_center"
+    ],
+    "has idea": [
+      "trigger:has_idea"
+    ],
+    "has idea group": [
+      "trigger:has_idea_group"
+    ],
+    "has influencing fort": [
+      "trigger:has_influencing_fort"
+    ],
+    "has institution": [
+      "trigger:has_institution"
+    ],
+    "has latent trade goods": [
+      "trigger:has_latent_trade_goods"
+    ],
+    "has leader": [
+      "trigger:has_leader"
+    ],
+    "has leader with": [
+      "trigger:has_leader_with"
+    ],
+    "has leaders": [
+      "trigger:has_leaders"
+    ],
+    "has local modifier value": [
+      "trigger:has_local_modifier_value"
+    ],
+    "has mamluks": [
+      "modifier:has_mamluks"
+    ],
+    "has man of war": [
+      "modifier:has_man_of_war"
+    ],
+    "has marines": [
+      "modifier:has_marines"
+    ],
+    "has matching religion": [
+      "trigger:has_matching_religion"
+    ],
+    "has merchant": [
+      "trigger:has_merchant"
+    ],
+    "has mission": [
+      "trigger:has_mission"
+    ],
+    "has missionary": [
+      "trigger:has_missionary"
+    ],
+    "has monsoon": [
+      "trigger:has_monsoon"
+    ],
+    "has most province trade power": [
+      "trigger:has_most_province_trade_power"
+    ],
+    "has musketeer": [
+      "modifier:has_musketeer"
+    ],
+    "has naval doctrine": [
+      "trigger:has_naval_doctrine"
+    ],
+    "has neighbor": [
+      "trigger:has_neighbor"
+    ],
+    "has new dynasty": [
+      "trigger:has_new_dynasty"
+    ],
+    "has num flagships": [
+      "trigger:has_num_flagships"
+    ],
+    "has opinion": [
+      "trigger:has_opinion"
+    ],
+    "has opinion modifier": [
+      "trigger:has_opinion_modifier"
+    ],
+    "has or building flagship": [
+      "trigger:has_or_building_flagship"
+    ],
+    "has owner accepted culture": [
+      "trigger:has_owner_accepted_culture"
+    ],
+    "has owner culture": [
+      "trigger:has_owner_culture"
+    ],
+    "has owner religion": [
+      "trigger:has_owner_religion"
+    ],
+    "has owner secondary religion": [
+      "trigger:has_owner_secondary_religion"
+    ],
+    "has parliament": [
+      "trigger:has_parliament"
+    ],
+    "has pasha": [
+      "trigger:has_pasha"
+    ],
+    "has personal deity": [
+      "trigger:has_personal_deity"
+    ],
+    "has pillaged capital against": [
+      "trigger:has_pillaged_capital_against"
+    ],
+    "has port": [
+      "trigger:has_port"
+    ],
+    "has privateer share in trade node": [
+      "trigger:has_privateer_share_in_trade_node"
+    ],
+    "has privateers": [
+      "trigger:has_privateers"
+    ],
+    "has promote investments": [
+      "trigger:has_promote_investments"
+    ],
+    "has protecting trade share in trade node": [
+      "trigger:has_protecting_trade_share_in_trade_node"
+    ],
+    "has province flag": [
+      "trigger:has_province_flag"
+    ],
+    "has province modifier": [
+      "trigger:has_province_modifier"
+    ],
+    "has qizilbash": [
+      "modifier:has_qizilbash"
+    ],
+    "has rebel faction": [
+      "trigger:has_rebel_faction"
+    ],
+    "has reform": [
+      "trigger:has_reform"
+    ],
+    "has regency": [
+      "trigger:has_regency"
+    ],
+    "has removed fow": [
+      "trigger:has_removed_fow"
+    ],
+    "has revolution in province": [
+      "trigger:has_revolution_in_province"
+    ],
+    "has ruler": [
+      "trigger:has_ruler"
+    ],
+    "has ruler flag": [
+      "trigger:has_ruler_flag"
+    ],
+    "has ruler leader from": [
+      "trigger:has_ruler_leader_from"
+    ],
+    "has ruler modifier": [
+      "trigger:has_ruler_modifier"
+    ],
+    "has samurai": [
+      "modifier:has_samurai"
+    ],
+    "has saved event target": [
+      "trigger:has_saved_event_target"
+    ],
+    "has saved global event target": [
+      "trigger:has_saved_global_event_target"
+    ],
+    "has scutage": [
+      "trigger:has_scutage"
+    ],
+    "has seat in parliament": [
+      "trigger:has_seat_in_parliament"
+    ],
+    "has secondary religion": [
+      "trigger:has_secondary_religion"
+    ],
+    "has send officers": [
+      "trigger:has_send_officers"
+    ],
+    "has siege": [
+      "trigger:has_siege"
+    ],
+    "has spawned rebels": [
+      "trigger:has_spawned_rebels"
+    ],
+    "has spawned supported rebels": [
+      "trigger:has_spawned_supported_rebels"
+    ],
+    "has spy network from": [
+      "trigger:has_spy_network_from"
+    ],
+    "has spy network in": [
+      "trigger:has_spy_network_in"
+    ],
+    "has state edict": [
+      "trigger:has_state_edict"
+    ],
+    "has state patriach": [
+      "trigger:has_state_patriach"
+    ],
+    "has streltsy": [
+      "modifier:has_streltsy"
+    ],
+    "has subject of type": [
+      "trigger:has_subject_of_type"
+    ],
+    "has subsidize armies": [
+      "trigger:has_subsidize_armies"
+    ],
+    "has supply depot": [
+      "trigger:has_supply_depot"
+    ],
+    "has support loyalists": [
+      "trigger:has_support_loyalists"
+    ],
+    "has switched nation": [
+      "trigger:has_switched_nation"
+    ],
+    "has tercio": [
+      "modifier:has_tercio"
+    ],
+    "has terrain": [
+      "trigger:has_terrain"
+    ],
+    "has trade company investment in area": [
+      "trigger:has_trade_company_investment_in_area"
+    ],
+    "has trade modifier": [
+      "trigger:has_trade_modifier"
+    ],
+    "has trader": [
+      "trigger:has_trader"
+    ],
+    "has truce": [
+      "trigger:has_truce"
+    ],
+    "has unembraced institution": [
+      "trigger:has_unembraced_institution"
+    ],
+    "has unified culture group": [
+      "trigger:has_unified_culture_group"
+    ],
+    "has unit type": [
+      "trigger:has_unit_type"
+    ],
+    "has unlocked cult": [
+      "trigger:has_unlocked_cult"
+    ],
+    "has voc indiamen": [
+      "modifier:has_voc_indiamen"
+    ],
+    "has wartaxes": [
+      "trigger:has_wartaxes"
+    ],
+    "has winter": [
+      "trigger:has_winter"
+    ],
+    "has won war against": [
+      "trigger:has_won_war_against"
+    ],
+    "have had reform": [
+      "trigger:have_had_reform"
+    ],
+    "heavy ship": [
+      "effect:heavy_ship"
+    ],
+    "heavy ship cost": [
+      "modifier:heavy_ship_cost"
+    ],
+    "heavy ship fraction": [
+      "trigger:heavy_ship_fraction"
+    ],
+    "heavy ship hull size modifier": [
+      "modifier:heavy_ship_hull_size_modifier"
+    ],
+    "heavy ship number of cannons modifier": [
+      "modifier:heavy_ship_number_of_cannons_modifier"
+    ],
+    "heavy ship power": [
+      "modifier:heavy_ship_power"
+    ],
+    "heavy ships in province": [
+      "trigger:heavy_ships_in_province"
+    ],
+    "hegemon strength": [
+      "trigger:hegemon_strength"
+    ],
+    "heir adm": [
+      "trigger:heir_adm"
+    ],
+    "heir age": [
+      "trigger:heir_age"
+    ],
+    "heir chance": [
+      "modifier:heir_chance"
+    ],
+    "heir claim": [
+      "trigger:heir_claim"
+    ],
+    "heir culture": [
+      "trigger:heir_culture"
+    ],
+    "heir dip": [
+      "trigger:heir_dip"
+    ],
+    "heir has consort dynasty": [
+      "trigger:heir_has_consort_dynasty"
+    ],
+    "heir has personality": [
+      "trigger:heir_has_personality"
+    ],
+    "heir has ruler dynasty": [
+      "trigger:heir_has_ruler_dynasty"
+    ],
+    "heir mil": [
+      "trigger:heir_mil"
+    ],
+    "heir nationality": [
+      "trigger:heir_nationality"
+    ],
+    "heir religion": [
+      "trigger:heir_religion"
+    ],
+    "hidden trigger": [
+      "trigger:hidden_trigger"
+    ],
+    "hide ambient object": [
+      "effect:hide_ambient_object"
+    ],
+    "higher development than": [
+      "trigger:higher_development_than"
+    ],
+    "highest value trade node": [
+      "trigger:highest_value_trade_node"
+    ],
+    "hire advisor": [
+      "effect:hire_advisor"
+    ],
+    "historical friend with": [
+      "trigger:historical_friend_with"
+    ],
+    "historical rival with": [
+      "trigger:historical_rival_with"
+    ],
+    "history modding": [
+      "article:History modding"
+    ],
+    "holy order": [
+      "trigger:holy_order"
+    ],
+    "holy roman empire modding": [
+      "article:Holy Roman Empire modding"
+    ],
+    "home trade node": [
+      "scope:home_trade_node"
+    ],
+    "home trade node effect scope": [
+      "scope:home_trade_node_effect_scope"
+    ],
+    "horde unity": [
+      "modifier:horde_unity",
+      "trigger:horde_unity"
+    ],
+    "hostile attrition": [
+      "modifier:hostile_attrition"
+    ],
+    "hostile disembark speed": [
+      "modifier:hostile_disembark_speed"
+    ],
+    "hostile fleet attrition": [
+      "modifier:hostile_fleet_attrition"
+    ],
+    "hre heretic religion": [
+      "trigger:hre_heretic_religion"
+    ],
+    "hre inheritable": [
+      "effect:hre_inheritable"
+    ],
+    "hre leagues enabled": [
+      "trigger:hre_leagues_enabled"
+    ],
+    "hre reform passed": [
+      "trigger:hre_reform_passed"
+    ],
+    "hre religion": [
+      "trigger:hre_religion"
+    ],
+    "hre religion locked": [
+      "trigger:hre_religion_locked"
+    ],
+    "hre religion treaty": [
+      "trigger:hre_religion_treaty"
+    ],
+    "hre size": [
+      "trigger:hre_size"
+    ],
+    "hull size": [
+      "modifier:hull_size"
+    ],
+    "hull size modifier": [
+      "modifier:hull_size_modifier"
+    ],
+    "humiliated by": [
+      "trigger:humiliated_by"
+    ],
+    "hussars cavalry": [
+      "effect:hussars_cavalry"
+    ],
+    "hussars cost modifier": [
+      "modifier:hussars_cost_modifier"
+    ],
+    "idea claim colonies": [
+      "modifier:idea_claim_colonies"
+    ],
+    "idea cost": [
+      "modifier:idea_cost"
+    ],
+    "idea group modding": [
+      "article:Idea group modding"
+    ],
+    "ignore coring distance": [
+      "modifier:ignore_coring_distance"
+    ],
+    "imperial authority": [
+      "modifier:imperial_authority"
+    ],
+    "imperial authority value": [
+      "modifier:imperial_authority_value"
+    ],
+    "imperial ban allowed": [
+      "effect:imperial_ban_allowed"
+    ],
+    "imperial influence": [
+      "trigger:imperial_influence"
+    ],
+    "imperial mandate": [
+      "modifier:imperial_mandate",
+      "trigger:imperial_mandate"
+    ],
+    "imperial mercenary cost": [
+      "modifier:imperial_mercenary_cost"
+    ],
+    "imperial reform catholic approval": [
+      "modifier:imperial_reform_catholic_approval"
+    ],
+    "improve relation modifier": [
+      "modifier:improve_relation_modifier"
+    ],
+    "in golden age": [
+      "trigger:in_golden_age"
+    ],
+    "in league": [
+      "trigger:in_league"
+    ],
+    "incident variable value": [
+      "trigger:incident_variable_value"
+    ],
+    "infantry": [
+      "effect:infantry"
+    ],
+    "infantry cost": [
+      "modifier:infantry_cost"
+    ],
+    "infantry fire": [
+      "modifier:infantry_fire"
+    ],
+    "infantry fraction": [
+      "trigger:infantry_fraction"
+    ],
+    "infantry in province": [
+      "trigger:infantry_in_province"
+    ],
+    "infantry power": [
+      "modifier:infantry_power"
+    ],
+    "infantry shock": [
+      "modifier:infantry_shock"
+    ],
+    "inflation": [
+      "trigger:inflation"
+    ],
+    "inflation action cost": [
+      "modifier:inflation_action_cost"
+    ],
+    "inflation reduction": [
+      "modifier:inflation_reduction"
+    ],
+    "inflation reduction local": [
+      "modifier:inflation_reduction_local"
+    ],
+    "inherit": [
+      "effect:inherit"
+    ],
+    "innovativeness": [
+      "trigger:innovativeness"
+    ],
+    "innovativeness gain": [
+      "modifier:innovativeness_gain"
+    ],
+    "institution difference": [
+      "trigger:institution_difference"
+    ],
+    "institution growth": [
+      "modifier:institution_growth"
+    ],
+    "institution spread from true faith": [
+      "modifier:institution_spread_from_true_faith"
+    ],
+    "institutions modding": [
+      "article:Institutions modding"
+    ],
+    "interest": [
+      "modifier:interest"
+    ],
+    "interface modding": [
+      "article:Interface modding"
+    ],
+    "internal hre cb": [
+      "effect:internal_hre_cb"
+    ],
+    "invested papal influence": [
+      "trigger:invested_papal_influence"
+    ],
+    "ironman": [
+      "trigger:ironman"
+    ],
+    "is advisor employed": [
+      "trigger:is_advisor_employed"
+    ],
+    "is ahead of time in technology": [
+      "trigger:is_ahead_of_time_in_technology"
+    ],
+    "is all concessions in council taken": [
+      "trigger:is_all_concessions_in_council_taken"
+    ],
+    "is any heresy enabled": [
+      "trigger:is_any_heresy_enabled"
+    ],
+    "is at war": [
+      "trigger:is_at_war"
+    ],
+    "is backing current issue": [
+      "trigger:is_backing_current_issue"
+    ],
+    "is bankrupt": [
+      "trigger:is_bankrupt"
+    ],
+    "is banner modifier": [
+      "modifier:is_banner_modifier"
+    ],
+    "is blockaded": [
+      "trigger:is_blockaded"
+    ],
+    "is blockaded by": [
+      "trigger:is_blockaded_by"
+    ],
+    "is capital": [
+      "trigger:is_capital"
+    ],
+    "is capital of": [
+      "trigger:is_capital_of"
+    ],
+    "is caravel modifier": [
+      "modifier:is_caravel_modifier"
+    ],
+    "is carolean modifier": [
+      "modifier:is_carolean_modifier"
+    ],
+    "is cawa modifier": [
+      "modifier:is_cawa_modifier"
+    ],
+    "is city": [
+      "trigger:is_city"
+    ],
+    "is claim": [
+      "trigger:is_claim"
+    ],
+    "is client nation": [
+      "trigger:is_client_nation"
+    ],
+    "is client nation of": [
+      "trigger:is_client_nation_of"
+    ],
+    "is colonial nation": [
+      "trigger:is_colonial_nation"
+    ],
+    "is colonial nation of": [
+      "trigger:is_colonial_nation_of"
+    ],
+    "is colony": [
+      "trigger:is_colony"
+    ],
+    "is core": [
+      "trigger:is_core"
+    ],
+    "is cossack modifier": [
+      "modifier:is_cossack_modifier"
+    ],
+    "is council enabled": [
+      "trigger:is_council_enabled"
+    ],
+    "is crusade target": [
+      "trigger:is_crusade_target"
+    ],
+    "is defender of faith": [
+      "trigger:is_defender_of_faith"
+    ],
+    "is defender of faith of tier": [
+      "trigger:is_defender_of_faith_of_tier"
+    ],
+    "is dynamic tag": [
+      "trigger:is_dynamic_tag"
+    ],
+    "is elector": [
+      "trigger:is_elector"
+    ],
+    "is emperor": [
+      "trigger:is_emperor"
+    ],
+    "is emperor of china": [
+      "trigger:is_emperor_of_china"
+    ],
+    "is empty": [
+      "trigger:is_empty"
+    ],
+    "is enemy": [
+      "trigger:is_enemy"
+    ],
+    "is excommunicated": [
+      "trigger:is_excommunicated"
+    ],
+    "is federation leader": [
+      "trigger:is_federation_leader"
+    ],
+    "is federation nation": [
+      "trigger:is_federation_nation"
+    ],
+    "is female": [
+      "trigger:is_female"
+    ],
+    "is force converted": [
+      "trigger:is_force_converted"
+    ],
+    "is foreign claim": [
+      "trigger:is_foreign_claim"
+    ],
+    "is former colonial nation": [
+      "trigger:is_former_colonial_nation"
+    ],
+    "is galleass modifier": [
+      "modifier:is_galleass_modifier"
+    ],
+    "is galleon modifier": [
+      "modifier:is_galleon_modifier"
+    ],
+    "is geobukseon modifier": [
+      "modifier:is_geobukseon_modifier"
+    ],
+    "is great power": [
+      "trigger:is_great_power"
+    ],
+    "is harmonizing with": [
+      "trigger:is_harmonizing_with"
+    ],
+    "is hegemon": [
+      "trigger:is_hegemon"
+    ],
+    "is hegemon of type": [
+      "trigger:is_hegemon_of_type"
+    ],
+    "is heir leader": [
+      "trigger:is_heir_leader"
+    ],
+    "is hiring condottiere from": [
+      "trigger:is_hiring_condottiere_from"
+    ],
+    "is hussars modifier": [
+      "modifier:is_hussars_modifier"
+    ],
+    "is imperial ban allowed": [
+      "trigger:is_imperial_ban_allowed"
+    ],
+    "is in capital area": [
+      "trigger:is_in_capital_area"
+    ],
+    "is in coalition": [
+      "trigger:is_in_coalition"
+    ],
+    "is in coalition war": [
+      "trigger:is_in_coalition_war"
+    ],
+    "is in deficit": [
+      "trigger:is_in_deficit"
+    ],
+    "is in extended regency": [
+      "trigger:is_in_extended_regency"
+    ],
+    "is in league war": [
+      "trigger:is_in_league_war"
+    ],
+    "is in trade league": [
+      "trigger:is_in_trade_league"
+    ],
+    "is in trade league with": [
+      "trigger:is_in_trade_league_with"
+    ],
+    "is in war": [
+      "trigger:is_in_war"
+    ],
+    "is incident active": [
+      "trigger:is_incident_active"
+    ],
+    "is incident happened": [
+      "trigger:is_incident_happened"
+    ],
+    "is incident possible": [
+      "trigger:is_incident_possible"
+    ],
+    "is incident potential": [
+      "trigger:is_incident_potential"
+    ],
+    "is institution enabled": [
+      "trigger:is_institution_enabled"
+    ],
+    "is institution origin": [
+      "trigger:is_institution_origin"
+    ],
+    "is island": [
+      "trigger:is_island"
+    ],
+    "is janissary modifier": [
+      "modifier:is_janissary_modifier"
+    ],
+    "is lacking institutions": [
+      "trigger:is_lacking_institutions"
+    ],
+    "is league enemy": [
+      "trigger:is_league_enemy"
+    ],
+    "is league friend": [
+      "trigger:is_league_friend"
+    ],
+    "is league leader": [
+      "trigger:is_league_leader"
+    ],
+    "is lesser in union": [
+      "trigger:is_lesser_in_union"
+    ],
+    "is looted": [
+      "trigger:is_looted"
+    ],
+    "is mamluks modifier": [
+      "modifier:is_mamluks_modifier"
+    ],
+    "is man of war modifier": [
+      "modifier:is_man_of_war_modifier"
+    ],
+    "is march": [
+      "trigger:is_march"
+    ],
+    "is marine modifier": [
+      "modifier:is_marine_modifier"
+    ],
+    "is mercenary modifier": [
+      "modifier:is_mercenary_modifier"
+    ],
+    "is migratory tribe": [
+      "trigger:is_migratory_tribe"
+    ],
+    "is mod active": [
+      "trigger:is_mod_active"
+    ],
+    "is monarch leader": [
+      "trigger:is_monarch_leader"
+    ],
+    "is month": [
+      "trigger:is_month"
+    ],
+    "is most powerful estate": [
+      "trigger:is_most_powerful_estate"
+    ],
+    "is musketeer modifier": [
+      "modifier:is_musketeer_modifier"
+    ],
+    "is neighbor of": [
+      "trigger:is_neighbor_of"
+    ],
+    "is neighbor of province": [
+      "trigger:is_neighbor_of_province"
+    ],
+    "is node in trade company region": [
+      "trigger:is_node_in_trade_company_region"
+    ],
+    "is nomad": [
+      "trigger:is_nomad"
+    ],
+    "is or was tag": [
+      "trigger:is_or_was_tag"
+    ],
+    "is orangists in power": [
+      "trigger:is_orangists_in_power"
+    ],
+    "is origin of consort": [
+      "trigger:is_origin_of_consort"
+    ],
+    "is overseas": [
+      "trigger:is_overseas"
+    ],
+    "is overseas subject": [
+      "trigger:is_overseas_subject"
+    ],
+    "is owned by trade company": [
+      "trigger:is_owned_by_trade_company"
+    ],
+    "is papal controller": [
+      "trigger:is_papal_controller"
+    ],
+    "is part of hre": [
+      "trigger:is_part_of_hre"
+    ],
+    "is permament claim": [
+      "trigger:is_permament_claim"
+    ],
+    "is playing custom nation": [
+      "trigger:is_playing_custom_nation"
+    ],
+    "is possible march": [
+      "trigger:is_possible_march"
+    ],
+    "is possible vassal": [
+      "trigger:is_possible_vassal"
+    ],
+    "is previous papal controller": [
+      "trigger:is_previous_papal_controller"
+    ],
+    "is prosperous": [
+      "trigger:is_prosperous"
+    ],
+    "is protectorate": [
+      "trigger:is_protectorate"
+    ],
+    "is qizilbash modifier": [
+      "modifier:is_qizilbash_modifier"
+    ],
+    "is rajput modifier": [
+      "modifier:is_rajput_modifier"
+    ],
+    "is random new world": [
+      "trigger:is_random_new_world"
+    ],
+    "is reform available": [
+      "trigger:is_reform_available"
+    ],
+    "is reformation center": [
+      "trigger:is_reformation_center"
+    ],
+    "is religion enabled": [
+      "trigger:is_religion_enabled"
+    ],
+    "is religion grant colonial claim": [
+      "trigger:is_religion_grant_colonial_claim"
+    ],
+    "is religion reformed": [
+      "trigger:is_religion_reformed"
+    ],
+    "is renting condottieri to": [
+      "trigger:is_renting_condottieri_to"
+    ],
+    "is revolution target": [
+      "trigger:is_revolution_target"
+    ],
+    "is revolutionary": [
+      "trigger:is_revolutionary"
+    ],
+    "is revolutionary guard modifier": [
+      "modifier:is_revolutionary_guard_modifier"
+    ],
+    "is rival": [
+      "trigger:is_rival"
+    ],
+    "is ruler commanding unit": [
+      "trigger:is_ruler_commanding_unit"
+    ],
+    "is samurai modifier": [
+      "modifier:is_samurai_modifier"
+    ],
+    "is sea": [
+      "trigger:is_sea"
+    ],
+    "is state": [
+      "trigger:is_state"
+    ],
+    "is state core": [
+      "trigger:is_state_core"
+    ],
+    "is statists in power": [
+      "trigger:is_statists_in_power"
+    ],
+    "is streltsy modifier": [
+      "modifier:is_streltsy_modifier"
+    ],
+    "is strongest trade power": [
+      "trigger:is_strongest_trade_power"
+    ],
+    "is subject": [
+      "trigger:is_subject"
+    ],
+    "is subject of": [
+      "trigger:is_subject_of"
+    ],
+    "is subject of type": [
+      "trigger:is_subject_of_type"
+    ],
+    "is subject of type with overlord": [
+      "trigger:is_subject_of_type_with_overlord"
+    ],
+    "is supporting independence of": [
+      "trigger:is_supporting_independence_of"
+    ],
+    "is tercio modifier": [
+      "modifier:is_tercio_modifier"
+    ],
+    "is territorial core": [
+      "trigger:is_territorial_core"
+    ],
+    "is territory": [
+      "trigger:is_territory"
+    ],
+    "is threat": [
+      "trigger:is_threat"
+    ],
+    "is trade league leader": [
+      "trigger:is_trade_league_leader"
+    ],
+    "is tribal": [
+      "trigger:is_tribal"
+    ],
+    "is variable equal": [
+      "trigger:is_variable_equal"
+    ],
+    "is vassal": [
+      "trigger:is_vassal"
+    ],
+    "is voc indiamen modifier": [
+      "modifier:is_voc_indiamen_modifier"
+    ],
+    "is wasteland": [
+      "trigger:is_wasteland"
+    ],
+    "is year": [
+      "trigger:is_year"
+    ],
+    "island": [
+      "trigger:island"
+    ],
+    "isolationism": [
+      "trigger:isolationism"
+    ],
+    "janissary cost modifier": [
+      "modifier:janissary_cost_modifier"
+    ],
+    "janissary infantry": [
+      "effect:janissary_infantry"
+    ],
+    "janissary percentage": [
+      "trigger:janissary_percentage"
+    ],
+    "join all defensive wars of": [
+      "effect:join_all_defensive_wars_of"
+    ],
+    "join all offensive wars of": [
+      "effect:join_all_offensive_wars_of"
+    ],
+    "join league": [
+      "effect:join_league"
+    ],
+    "junior union with": [
+      "trigger:junior_union_with"
+    ],
+    "justify trade conflict cost": [
+      "modifier:justify_trade_conflict_cost"
+    ],
+    "karma": [
+      "trigger:karma"
+    ],
+    "kill advisor": [
+      "effect:kill_advisor"
+    ],
+    "kill heir": [
+      "effect:kill_heir"
+    ],
+    "kill leader": [
+      "effect:kill_leader"
+    ],
+    "kill mercenary leader": [
+      "effect:kill_mercenary_leader"
+    ],
+    "kill ruler": [
+      "effect:kill_ruler"
+    ],
+    "kill units": [
+      "effect:kill_units"
+    ],
+    "knows country": [
+      "trigger:knows_country"
+    ],
+    "land attrition": [
+      "modifier:land_attrition"
+    ],
+    "land forcelimit": [
+      "modifier:land_forcelimit",
+      "trigger:land_forcelimit"
+    ],
+    "land forcelimit modifier": [
+      "modifier:land_forcelimit_modifier"
+    ],
+    "land maintenance": [
+      "trigger:land_maintenance"
+    ],
+    "land maintenance modifier": [
+      "modifier:land_maintenance_modifier"
+    ],
+    "land morale": [
+      "modifier:land_morale",
+      "trigger:land_morale"
+    ],
+    "land morale constant": [
+      "modifier:land_morale_constant"
+    ],
+    "landing penalty": [
+      "modifier:landing_penalty"
+    ],
+    "last mission": [
+      "trigger:last_mission"
+    ],
+    "leader cost": [
+      "modifier:leader_cost"
+    ],
+    "leader land fire": [
+      "modifier:leader_land_fire"
+    ],
+    "leader land manuever": [
+      "modifier:leader_land_manuever"
+    ],
+    "leader land shock": [
+      "modifier:leader_land_shock"
+    ],
+    "leader naval fire": [
+      "modifier:leader_naval_fire"
+    ],
+    "leader naval manuever": [
+      "modifier:leader_naval_manuever"
+    ],
+    "leader naval shock": [
+      "modifier:leader_naval_shock"
+    ],
+    "leader siege": [
+      "modifier:leader_siege"
+    ],
+    "leave league": [
+      "effect:leave_league"
+    ],
+    "legitimacy": [
+      "modifier:legitimacy",
+      "trigger:legitimacy"
+    ],
+    "legitimacy equivalent": [
+      "trigger:legitimacy_equivalent"
+    ],
+    "legitimacy or horde unity": [
+      "trigger:legitimacy_or_horde_unity"
+    ],
+    "legitimate subject elector": [
+      "modifier:legitimate_subject_elector"
+    ],
+    "liberty desire": [
+      "modifier:liberty_desire",
+      "trigger:liberty_desire"
+    ],
+    "liberty desire from subject development": [
+      "modifier:liberty_desire_from_subject_development"
+    ],
+    "light ship": [
+      "effect:light_ship"
+    ],
+    "light ship cost": [
+      "modifier:light_ship_cost"
+    ],
+    "light ship fraction": [
+      "trigger:light_ship_fraction"
+    ],
+    "light ship hull size modifier": [
+      "modifier:light_ship_hull_size_modifier"
+    ],
+    "light ship number of cannons modifier": [
+      "modifier:light_ship_number_of_cannons_modifier"
+    ],
+    "light ship power": [
+      "modifier:light_ship_power"
+    ],
+    "light ships in province": [
+      "trigger:light_ships_in_province"
+    ],
+    "likely rebels": [
+      "trigger:likely_rebels"
+    ],
+    "list of effects modifiers scopes triggers and localization strings oh my paradox interactive forums": [
+      "article:List of Effects, Modifiers, Scopes, Triggers, and Localization Strings (Oh My!) _ Paradox Interactive Forums"
+    ],
+    "list of event pictures": [
+      "article:List of event pictures"
+    ],
+    "loan size": [
+      "effect:loan_size"
+    ],
+    "local amount of banners": [
+      "modifier:local_amount_of_banners"
+    ],
+    "local amount of carolean": [
+      "modifier:local_amount_of_carolean"
+    ],
+    "local amount of cawa": [
+      "modifier:local_amount_of_cawa"
+    ],
+    "local amount of hussars": [
+      "modifier:local_amount_of_hussars"
+    ],
+    "local assault fort ability": [
+      "modifier:local_assault_fort_ability"
+    ],
+    "local assault fort cost modifier": [
+      "modifier:local_assault_fort_cost_modifier"
+    ],
+    "local attacker dice roll bonus": [
+      "modifier:local_attacker_dice_roll_bonus"
+    ],
+    "local autonomy": [
+      "modifier:local_autonomy",
+      "trigger:local_autonomy"
+    ],
+    "local autonomy above min": [
+      "trigger:local_autonomy_above_min"
+    ],
+    "local build cost": [
+      "modifier:local_build_cost"
+    ],
+    "local build time": [
+      "modifier:local_build_time"
+    ],
+    "local center of trade upgrade cost": [
+      "modifier:local_center_of_trade_upgrade_cost"
+    ],
+    "local centralize state cost": [
+      "modifier:local_centralize_state_cost"
+    ],
+    "local colonial growth": [
+      "modifier:local_colonial_growth"
+    ],
+    "local colonist placement chance": [
+      "modifier:local_colonist_placement_chance"
+    ],
+    "local colony cost modifier": [
+      "modifier:local_colony_cost_modifier"
+    ],
+    "local core creation": [
+      "modifier:local_core_creation"
+    ],
+    "local culture conversion cost": [
+      "modifier:local_culture_conversion_cost"
+    ],
+    "local culture conversion time": [
+      "modifier:local_culture_conversion_time"
+    ],
+    "local defender dice roll bonus": [
+      "modifier:local_defender_dice_roll_bonus"
+    ],
+    "local defensiveness": [
+      "modifier:local_defensiveness"
+    ],
+    "local development cost": [
+      "modifier:local_development_cost"
+    ],
+    "local development cost modifier": [
+      "modifier:local_development_cost_modifier"
+    ],
+    "local fort maintenance modifier": [
+      "modifier:local_fort_maintenance_modifier"
+    ],
+    "local friendly movement speed": [
+      "modifier:local_friendly_movement_speed"
+    ],
+    "local garrison damage": [
+      "modifier:local_garrison_damage"
+    ],
+    "local garrison size": [
+      "modifier:local_garrison_size"
+    ],
+    "local gold depletion chance modifier": [
+      "modifier:local_gold_depletion_chance_modifier"
+    ],
+    "local governing cost": [
+      "modifier:local_governing_cost"
+    ],
+    "local governing cost increase": [
+      "modifier:local_governing_cost_increase"
+    ],
+    "local great project upgrade cost": [
+      "modifier:local_great_project_upgrade_cost"
+    ],
+    "local great project upgrade time": [
+      "modifier:local_great_project_upgrade_time"
+    ],
+    "local has banners": [
+      "modifier:local_has_banners"
+    ],
+    "local has caravel": [
+      "modifier:local_has_caravel"
+    ],
+    "local has carolean": [
+      "modifier:local_has_carolean"
+    ],
+    "local has galleass": [
+      "modifier:local_has_galleass"
+    ],
+    "local has galleon": [
+      "modifier:local_has_galleon"
+    ],
+    "local has geobukseon": [
+      "modifier:local_has_geobukseon"
+    ],
+    "local has mamluks": [
+      "modifier:local_has_mamluks"
+    ],
+    "local has man of war": [
+      "modifier:local_has_man_of_war"
+    ],
+    "local has musketeers": [
+      "modifier:local_has_musketeers"
+    ],
+    "local has qizilbash": [
+      "modifier:local_has_qizilbash"
+    ],
+    "local has samurai": [
+      "modifier:local_has_samurai"
+    ],
+    "local has streltsy": [
+      "modifier:local_has_streltsy"
+    ],
+    "local has tercio": [
+      "modifier:local_has_tercio"
+    ],
+    "local has voc indiamen": [
+      "modifier:local_has_voc_indiamen"
+    ],
+    "local heir adm": [
+      "modifier:local_heir_adm"
+    ],
+    "local heir dip": [
+      "modifier:local_heir_dip"
+    ],
+    "local heir mil": [
+      "modifier:local_heir_mil"
+    ],
+    "local hostile attrition": [
+      "modifier:local_hostile_attrition"
+    ],
+    "local hostile movement speed": [
+      "modifier:local_hostile_movement_speed"
+    ],
+    "local institution spread": [
+      "modifier:local_institution_spread"
+    ],
+    "local manpower": [
+      "modifier:local_manpower"
+    ],
+    "local manpower modifier": [
+      "modifier:local_manpower_modifier"
+    ],
+    "local missionary maintenance cost": [
+      "modifier:local_missionary_maintenance_cost"
+    ],
+    "local missionary strength": [
+      "modifier:local_missionary_strength"
+    ],
+    "local monthly devastation": [
+      "modifier:local_monthly_devastation"
+    ],
+    "local naval engagement modifier": [
+      "modifier:local_naval_engagement_modifier"
+    ],
+    "local own coast naval combat bonus": [
+      "modifier:local_own_coast_naval_combat_bonus"
+    ],
+    "local production efficiency": [
+      "modifier:local_production_efficiency"
+    ],
+    "local prosperity growth": [
+      "modifier:local_prosperity_growth"
+    ],
+    "local regiment cost": [
+      "modifier:local_regiment_cost"
+    ],
+    "local religious conversion resistance": [
+      "modifier:local_religious_conversion_resistance"
+    ],
+    "local religious unity contribution": [
+      "modifier:local_religious_unity_contribution"
+    ],
+    "local sailors": [
+      "modifier:local_sailors"
+    ],
+    "local sailors modifier": [
+      "modifier:local_sailors_modifier"
+    ],
+    "local ship cost": [
+      "modifier:local_ship_cost"
+    ],
+    "local ship repair": [
+      "modifier:local_ship_repair"
+    ],
+    "local state maintenance modifier": [
+      "modifier:local_state_maintenance_modifier"
+    ],
+    "local tax modifier": [
+      "modifier:local_tax_modifier"
+    ],
+    "local tolerance of heathens": [
+      "modifier:local_tolerance_of_heathens"
+    ],
+    "local tolerance of heretics": [
+      "modifier:local_tolerance_of_heretics"
+    ],
+    "local unrest": [
+      "modifier:local_unrest"
+    ],
+    "local warscore cost modifier": [
+      "modifier:local_warscore_cost_modifier"
+    ],
+    "local years of nationalism": [
+      "modifier:local_years_of_nationalism"
+    ],
+    "localisation": [
+      "article:Localisation"
+    ],
+    "location": [
+      "scope:location"
+    ],
+    "log": [
+      "effect:log"
+    ],
+    "loot amount": [
+      "modifier:loot_amount"
+    ],
+    "lose reforms": [
+      "effect:lose_reforms"
+    ],
+    "loyalty change on revoked": [
+      "modifier:loyalty_change_on_revoked"
+    ],
+    "luck": [
+      "trigger:luck"
+    ],
+    "mamluks cavalry": [
+      "effect:mamluks_cavalry"
+    ],
+    "mamluks infantry": [
+      "effect:mamluks_infantry"
+    ],
+    "man of war heavy": [
+      "effect:man_of_war_heavy"
+    ],
+    "man of war light": [
+      "effect:man_of_war_light"
+    ],
+    "manpower": [
+      "trigger:manpower"
+    ],
+    "manpower against imperial enemies": [
+      "modifier:manpower_against_imperial_enemies"
+    ],
+    "manpower in accepted culture provinces": [
+      "modifier:manpower_in_accepted_culture_provinces"
+    ],
+    "manpower in culture group provinces": [
+      "modifier:manpower_in_culture_group_provinces"
+    ],
+    "manpower in own culture provinces": [
+      "modifier:manpower_in_own_culture_provinces"
+    ],
+    "manpower in true faith provinces": [
+      "modifier:manpower_in_true_faith_provinces"
+    ],
+    "manpower percentage": [
+      "trigger:manpower_percentage"
+    ],
+    "manpower recovery speed": [
+      "modifier:manpower_recovery_speed"
+    ],
+    "map modding": [
+      "article:Map modding"
+    ],
+    "map modding quick reference": [
+      "article:Map Modding Quick Reference"
+    ],
+    "march of": [
+      "trigger:march_of"
+    ],
+    "marine infantry": [
+      "effect:marine_infantry"
+    ],
+    "marriage with": [
+      "trigger:marriage_with"
+    ],
+    "max absolutism": [
+      "modifier:max_absolutism"
+    ],
+    "max absolutism effect": [
+      "modifier:max_absolutism_effect"
+    ],
+    "max admiral fire": [
+      "modifier:max_admiral_fire"
+    ],
+    "max admiral maneuver": [
+      "modifier:max_admiral_maneuver"
+    ],
+    "max admiral shock": [
+      "modifier:max_admiral_shock"
+    ],
+    "max admiral siege": [
+      "modifier:max_admiral_siege"
+    ],
+    "max attrition": [
+      "modifier:max_attrition"
+    ],
+    "max electors": [
+      "modifier:max_electors"
+    ],
+    "max flagships": [
+      "modifier:max_flagships"
+    ],
+    "max free cities": [
+      "modifier:max_free_cities"
+    ],
+    "max general fire": [
+      "modifier:max_general_fire"
+    ],
+    "max general maneuver": [
+      "modifier:max_general_maneuver"
+    ],
+    "max general shock": [
+      "modifier:max_general_shock"
+    ],
+    "max general siege": [
+      "modifier:max_general_siege"
+    ],
+    "max hostile attrition": [
+      "modifier:max_hostile_attrition"
+    ],
+    "max manpower": [
+      "trigger:max_manpower"
+    ],
+    "max possible parliament seats": [
+      "modifier:max_possible_parliament_seats"
+    ],
+    "max revolutionary zeal": [
+      "modifier:max_revolutionary_zeal"
+    ],
+    "max sailors": [
+      "trigger:max_sailors"
+    ],
+    "max terms": [
+      "modifier:max_terms"
+    ],
+    "may build supply depot": [
+      "modifier:may_build_supply_depot"
+    ],
+    "may establish frontier": [
+      "modifier:may_establish_frontier"
+    ],
+    "may explore": [
+      "modifier:may_explore"
+    ],
+    "may not convert territories": [
+      "modifier:may_not_convert_territories"
+    ],
+    "may not reduce inflation": [
+      "modifier:may_not_reduce_inflation"
+    ],
+    "may perform slave raid": [
+      "modifier:may_perform_slave_raid"
+    ],
+    "may perform slave raid on same religion": [
+      "modifier:may_perform_slave_raid_on_same_religion"
+    ],
+    "may recruit female generals": [
+      "modifier:may_recruit_female_generals"
+    ],
+    "may refill garrison": [
+      "modifier:may_refill_garrison"
+    ],
+    "may return manpower on disband": [
+      "modifier:may_return_manpower_on_disband"
+    ],
+    "merc independent from trade range": [
+      "modifier:merc_independent_from_trade_range"
+    ],
+    "merc leader army tradition": [
+      "modifier:merc_leader_army_tradition"
+    ],
+    "merc maintenance modifier": [
+      "modifier:merc_maintenance_modifier"
+    ],
+    "mercantilism": [
+      "trigger:mercantilism"
+    ],
+    "mercantilism cost": [
+      "modifier:mercantilism_cost"
+    ],
+    "mercenaries modding": [
+      "article:Mercenaries modding"
+    ],
+    "mercenary cavalry": [
+      "effect:mercenary_cavalry"
+    ],
+    "mercenary cost": [
+      "modifier:mercenary_cost"
+    ],
+    "mercenary discipline": [
+      "modifier:mercenary_discipline"
+    ],
+    "mercenary infantry": [
+      "effect:mercenary_infantry"
+    ],
+    "mercenary manpower": [
+      "modifier:mercenary_manpower"
+    ],
+    "merchants": [
+      "modifier:merchants"
+    ],
+    "meritocracy": [
+      "modifier:meritocracy",
+      "trigger:meritocracy"
+    ],
+    "migration cost": [
+      "modifier:migration_cost"
+    ],
+    "mil": [
+      "trigger:mil"
+    ],
+    "mil advisor cost": [
+      "modifier:mil_advisor_cost"
+    ],
+    "mil power": [
+      "trigger:mil_power"
+    ],
+    "mil power cost": [
+      "effect:mil_power_cost"
+    ],
+    "mil tech": [
+      "trigger:mil_tech"
+    ],
+    "militarised society": [
+      "trigger:militarised_society"
+    ],
+    "military strength": [
+      "trigger:military_strength"
+    ],
+    "military tactics": [
+      "modifier:military_tactics"
+    ],
+    "min autonomy": [
+      "modifier:min_autonomy"
+    ],
+    "min autonomy in territories": [
+      "modifier:min_autonomy_in_territories"
+    ],
+    "min local autonomy": [
+      "modifier:min_local_autonomy"
+    ],
+    "mission completed": [
+      "trigger:mission_completed"
+    ],
+    "mission modding": [
+      "article:Mission modding"
+    ],
+    "missionaries": [
+      "modifier:missionaries"
+    ],
+    "missionary maintenance cost": [
+      "modifier:missionary_maintenance_cost"
+    ],
+    "mod structure": [
+      "article:Mod structure"
+    ],
+    "mod troubleshooting": [
+      "article:Mod troubleshooting"
+    ],
+    "modding": [
+      "article:Modding"
+    ],
+    "model modding": [
+      "article:Model modding"
+    ],
+    "modifier list": [
+      "article:Modifier list"
+    ],
+    "modifier modding": [
+      "article:Modifier modding"
+    ],
+    "monarch admin power": [
+      "modifier:monarch_admin_power"
+    ],
+    "monarch diplomatic power": [
+      "modifier:monarch_diplomatic_power"
+    ],
+    "monarch lifespan": [
+      "modifier:monarch_lifespan"
+    ],
+    "monarch military power": [
+      "modifier:monarch_military_power"
+    ],
+    "monarch power tribute": [
+      "modifier:monarch_power_tribute"
+    ],
+    "monthly church power": [
+      "modifier:monthly_church_power"
+    ],
+    "monthly dip": [
+      "trigger:monthly_dip"
+    ],
+    "monthly favor modifier": [
+      "modifier:monthly_favor_modifier"
+    ],
+    "monthly federation favor growth": [
+      "modifier:monthly_federation_favor_growth"
+    ],
+    "monthly fervor increase": [
+      "modifier:monthly_fervor_increase"
+    ],
+    "monthly gold inflation modifier": [
+      "modifier:monthly_gold_inflation_modifier"
+    ],
+    "monthly government power type id": [
+      "modifier:monthly_<government_power_type_id>"
+    ],
+    "monthly heir claim increase": [
+      "modifier:monthly_heir_claim_increase"
+    ],
+    "monthly heir claim increase modifier": [
+      "modifier:monthly_heir_claim_increase_modifier"
+    ],
+    "monthly income": [
+      "trigger:monthly_income"
+    ],
+    "monthly karma": [
+      "modifier:monthly_karma"
+    ],
+    "monthly karma accelerator": [
+      "modifier:monthly_karma_accelerator"
+    ],
+    "monthly mil": [
+      "trigger:monthly_mil"
+    ],
+    "monthly piety": [
+      "modifier:monthly_piety"
+    ],
+    "monthly piety accelerator": [
+      "modifier:monthly_piety_accelerator"
+    ],
+    "monthly reform progress": [
+      "modifier:monthly_reform_progress"
+    ],
+    "monthly reform progress modifier": [
+      "modifier:monthly_reform_progress_modifier"
+    ],
+    "monthly splendor": [
+      "modifier:monthly_splendor"
+    ],
+    "monthly support heir gain": [
+      "modifier:monthly_support_heir_gain"
+    ],
+    "monthly trade income": [
+      "trigger:monthly_trade_income"
+    ],
+    "months of ruling": [
+      "trigger:months_of_ruling"
+    ],
+    "months since defection": [
+      "trigger:months_since_defection"
+    ],
+    "morale damage": [
+      "modifier:morale_damage"
+    ],
+    "morale damage received": [
+      "modifier:morale_damage_received"
+    ],
+    "morale in fleet modifier": [
+      "modifier:morale_in_fleet_modifier"
+    ],
+    "most province trade power": [
+      "scope:most_province_trade_power"
+    ],
+    "move capital cost modifier": [
+      "modifier:move_capital_cost_modifier"
+    ],
+    "move great project": [
+      "effect:move_great_project"
+    ],
+    "movement speed": [
+      "modifier:movement_speed"
+    ],
+    "movement speed in fleet modifier": [
+      "modifier:movement_speed_in_fleet_modifier"
+    ],
+    "movement speed onto off boat modifier": [
+      "modifier:movement_speed_onto_off_boat_modifier"
+    ],
+    "multiply colonysize": [
+      "effect:multiply_colonysize"
+    ],
+    "music modding": [
+      "article:Music modding"
+    ],
+    "musketeer infantry": [
+      "effect:musketeer_infantry"
+    ],
+    "nation designer points": [
+      "trigger:nation_designer_points"
+    ],
+    "national focus": [
+      "trigger:national_focus"
+    ],
+    "national focus years": [
+      "modifier:national_focus_years"
+    ],
+    "nationalism": [
+      "trigger:nationalism"
+    ],
+    "nationalism debug": [
+      "trigger:nationalism_debug"
+    ],
+    "native advancement cost": [
+      "modifier:native_advancement_cost"
+    ],
+    "native assimilation": [
+      "modifier:native_assimilation"
+    ],
+    "native ferocity": [
+      "trigger:native_ferocity"
+    ],
+    "native hostileness": [
+      "trigger:native_hostileness"
+    ],
+    "native policy": [
+      "effect:native_policy",
+      "trigger:native_policy"
+    ],
+    "native size": [
+      "trigger:native_size"
+    ],
+    "native uprising chance": [
+      "modifier:native_uprising_chance"
+    ],
+    "naval attrition": [
+      "modifier:naval_attrition"
+    ],
+    "naval attrition in fleet modifier": [
+      "modifier:naval_attrition_in_fleet_modifier"
+    ],
+    "naval forcelimit": [
+      "modifier:naval_forcelimit",
+      "trigger:naval_forcelimit"
+    ],
+    "naval forcelimit modifier": [
+      "modifier:naval_forcelimit_modifier"
+    ],
+    "naval maintenance": [
+      "trigger:naval_maintenance"
+    ],
+    "naval maintenance flagship modifier": [
+      "modifier:naval_maintenance_flagship_modifier"
+    ],
+    "naval maintenance modifier": [
+      "modifier:naval_maintenance_modifier"
+    ],
+    "naval morale": [
+      "modifier:naval_morale",
+      "trigger:naval_morale"
+    ],
+    "naval morale constant": [
+      "modifier:naval_morale_constant"
+    ],
+    "naval morale damage": [
+      "modifier:naval_morale_damage"
+    ],
+    "naval morale damage received": [
+      "modifier:naval_morale_damage_received"
+    ],
+    "naval strength": [
+      "trigger:naval_strength"
+    ],
+    "naval tradition from battle": [
+      "modifier:naval_tradition_from_battle"
+    ],
+    "naval tradition from trade": [
+      "modifier:naval_tradition_from_trade"
+    ],
+    "naval tradition in fleet modifier": [
+      "modifier:naval_tradition_in_fleet_modifier"
+    ],
+    "navy size": [
+      "trigger:navy_size"
+    ],
+    "navy size percentage": [
+      "trigger:navy_size_percentage"
+    ],
+    "navy tradition": [
+      "modifier:navy_tradition",
+      "trigger:navy_tradition"
+    ],
+    "navy tradition decay": [
+      "modifier:navy_tradition_decay"
+    ],
+    "no claim cost increasement": [
+      "modifier:no_claim_cost_increasement"
+    ],
+    "no cost for reinforcing": [
+      "modifier:no_cost_for_reinforcing"
+    ],
+    "no religion penalty": [
+      "modifier:no_religion_penalty"
+    ],
+    "no stability loss on monarch death": [
+      "modifier:no_stability_loss_on_monarch_death"
+    ],
+    "normal or historical nations": [
+      "trigger:normal_or_historical_nations"
+    ],
+    "normal province values": [
+      "trigger:normal_province_values"
+    ],
+    "num accepted cultures": [
+      "modifier:num_accepted_cultures",
+      "trigger:num_accepted_cultures"
+    ],
+    "num federation advancements": [
+      "trigger:num_federation_advancements"
+    ],
+    "num free building slots": [
+      "trigger:num_free_building_slots"
+    ],
+    "num investments in trade company region": [
+      "trigger:num_investments_in_trade_company_region"
+    ],
+    "num mothballed forts": [
+      "trigger:num_mothballed_forts"
+    ],
+    "num of active blessings": [
+      "trigger:num_of_active_blessings"
+    ],
+    "num of admirals": [
+      "trigger:num_of_admirals"
+    ],
+    "num of admirals with traits": [
+      "trigger:num_of_admirals_with_traits"
+    ],
+    "num of allies": [
+      "trigger:num_of_allies"
+    ],
+    "num of artillery": [
+      "trigger:num_of_artillery"
+    ],
+    "num of aspects": [
+      "trigger:num_of_aspects"
+    ],
+    "num of banners": [
+      "trigger:num_of_banners"
+    ],
+    "num of buildings in province": [
+      "trigger:num_of_buildings_in_province"
+    ],
+    "num of captured ships with boarding doctrine": [
+      "trigger:num_of_captured_ships_with_boarding_doctrine"
+    ],
+    "num of caravel": [
+      "trigger:num_of_caravel"
+    ],
+    "num of cardinals": [
+      "trigger:num_of_cardinals"
+    ],
+    "num of carolean": [
+      "trigger:num_of_carolean"
+    ],
+    "num of cavalry": [
+      "trigger:num_of_cavalry"
+    ],
+    "num of cawa": [
+      "trigger:num_of_cawa"
+    ],
+    "num of centers of trade": [
+      "trigger:num_of_centers_of_trade"
+    ],
+    "num of cities": [
+      "trigger:num_of_cities"
+    ],
+    "num of coalition members": [
+      "trigger:num_of_coalition_members"
+    ],
+    "num of colonies": [
+      "trigger:num_of_colonies"
+    ],
+    "num of colonists": [
+      "trigger:num_of_colonists"
+    ],
+    "num of conquistadors": [
+      "trigger:num_of_conquistadors"
+    ],
+    "num of consorts": [
+      "trigger:num_of_consorts"
+    ],
+    "num of continents": [
+      "trigger:num_of_continents"
+    ],
+    "num of cossacks": [
+      "trigger:num_of_cossacks"
+    ],
+    "num of custom nations": [
+      "trigger:num_of_custom_nations"
+    ],
+    "num of different cultures in court": [
+      "trigger:num_of_different_cultures_in_court"
+    ],
+    "num of different religions in court": [
+      "trigger:num_of_different_religions_in_court"
+    ],
+    "num of diplomatic relations": [
+      "trigger:num_of_diplomatic_relations"
+    ],
+    "num of diplomats": [
+      "trigger:num_of_diplomats"
+    ],
+    "num of electors": [
+      "trigger:num_of_electors"
+    ],
+    "num of estate agendas completed": [
+      "trigger:num_of_estate_agendas_completed"
+    ],
+    "num of estate privileges": [
+      "trigger:num_of_estate_privileges"
+    ],
+    "num of explorers": [
+      "trigger:num_of_explorers"
+    ],
+    "num of foreign hre provinces": [
+      "trigger:num_of_foreign_hre_provinces"
+    ],
+    "num of free diplomatic relations": [
+      "trigger:num_of_free_diplomatic_relations"
+    ],
+    "num of galleass": [
+      "trigger:num_of_galleass"
+    ],
+    "num of galleon": [
+      "trigger:num_of_galleon"
+    ],
+    "num of galley": [
+      "trigger:num_of_galley"
+    ],
+    "num of generals": [
+      "trigger:num_of_generals"
+    ],
+    "num of generals with traits": [
+      "trigger:num_of_generals_with_traits"
+    ],
+    "num of geobukseon": [
+      "trigger:num_of_geobukseon"
+    ],
+    "num of harmonized": [
+      "trigger:num_of_harmonized"
+    ],
+    "num of heavy ship": [
+      "trigger:num_of_heavy_ship"
+    ],
+    "num of hussars": [
+      "trigger:num_of_hussars"
+    ],
+    "num of infantry": [
+      "trigger:num_of_infantry"
+    ],
+    "num of janissaries": [
+      "trigger:num_of_janissaries"
+    ],
+    "num of light ship": [
+      "trigger:num_of_light_ship"
+    ],
+    "num of loans": [
+      "trigger:num_of_loans"
+    ],
+    "num of mamluks": [
+      "trigger:num_of_mamluks"
+    ],
+    "num of man of war": [
+      "trigger:num_of_man_of_war"
+    ],
+    "num of marches": [
+      "trigger:num_of_marches"
+    ],
+    "num of marines": [
+      "trigger:num_of_marines"
+    ],
+    "num of mercenaries": [
+      "trigger:num_of_mercenaries"
+    ],
+    "num of merchants": [
+      "trigger:num_of_merchants"
+    ],
+    "num of missionaries": [
+      "trigger:num_of_missionaries"
+    ],
+    "num of musketeers": [
+      "trigger:num_of_musketeers"
+    ],
+    "num of owned and controlled institutions": [
+      "trigger:num_of_owned_and_controlled_institutions"
+    ],
+    "num of owned provinces with": [
+      "trigger:num_of_owned_provinces_with"
+    ],
+    "num of parliament issues": [
+      "modifier:num_of_parliament_issues"
+    ],
+    "num of pashas": [
+      "trigger:num_of_pashas"
+    ],
+    "num of ports": [
+      "trigger:num_of_ports"
+    ],
+    "num of ports blockading": [
+      "trigger:num_of_ports_blockading"
+    ],
+    "num of powerful estates": [
+      "trigger:num_of_powerful_estates"
+    ],
+    "num of protectorates": [
+      "trigger:num_of_protectorates"
+    ],
+    "num of provinces in states": [
+      "trigger:num_of_provinces_in_states"
+    ],
+    "num of provinces in territories": [
+      "trigger:num_of_provinces_in_territories"
+    ],
+    "num of provinces owned or owned by non sovereign subjects with": [
+      "trigger:num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with"
+    ],
+    "num of provinces owned or owned by subjects with": [
+      "trigger:num_of_provinces_owned_or_owned_by_subjects_with"
+    ],
+    "num of qizilbash": [
+      "trigger:num_of_qizilbash"
+    ],
+    "num of rajput": [
+      "trigger:num_of_rajput"
+    ],
+    "num of rebel armies": [
+      "trigger:num_of_rebel_armies"
+    ],
+    "num of rebel controlled provinces": [
+      "trigger:num_of_rebel_controlled_provinces"
+    ],
+    "num of regiments at full drill": [
+      "trigger:num_of_regiments_at_full_drill"
+    ],
+    "num of religion": [
+      "trigger:num_of_religion"
+    ],
+    "num of revolts": [
+      "trigger:num_of_revolts"
+    ],
+    "num of revolutionary guard": [
+      "trigger:num_of_revolutionary_guard"
+    ],
+    "num of royal marriages": [
+      "trigger:num_of_royal_marriages"
+    ],
+    "num of samurai": [
+      "trigger:num_of_samurai"
+    ],
+    "num of special units": [
+      "trigger:num_of_special_units"
+    ],
+    "num of states": [
+      "trigger:num_of_states"
+    ],
+    "num of streltsy": [
+      "trigger:num_of_streltsy"
+    ],
+    "num of strong trade companies": [
+      "trigger:num_of_strong_trade_companies"
+    ],
+    "num of subjects": [
+      "trigger:num_of_subjects"
+    ],
+    "num of tercio": [
+      "trigger:num_of_tercio"
+    ],
+    "num of territories": [
+      "trigger:num_of_territories"
+    ],
+    "num of times expanded infrastructure": [
+      "trigger:num_of_times_expanded_infrastructure"
+    ],
+    "num of times improved": [
+      "trigger:num_of_times_improved"
+    ],
+    "num of times improved by owner": [
+      "trigger:num_of_times_improved_by_owner"
+    ],
+    "num of times used pillage capital": [
+      "trigger:num_of_times_used_pillage_capital"
+    ],
+    "num of times used transfer development": [
+      "trigger:num_of_times_used_transfer_development"
+    ],
+    "num of total ports": [
+      "trigger:num_of_total_ports"
+    ],
+    "num of trade companies": [
+      "trigger:num_of_trade_companies"
+    ],
+    "num of trade embargos": [
+      "trigger:num_of_trade_embargos"
+    ],
+    "num of trading bonuses": [
+      "trigger:num_of_trading_bonuses"
+    ],
+    "num of transport": [
+      "trigger:num_of_transport"
+    ],
+    "num of trusted allies": [
+      "trigger:num_of_trusted_allies"
+    ],
+    "num of units in province": [
+      "trigger:num_of_units_in_province"
+    ],
+    "num of unlocked cults": [
+      "trigger:num_of_unlocked_cults"
+    ],
+    "num of voc indiamen": [
+      "trigger:num_of_voc_indiamen"
+    ],
+    "num of war reparations": [
+      "trigger:num_of_war_reparations"
+    ],
+    "num ships privateering": [
+      "trigger:num_ships_privateering"
+    ],
+    "num ships protecting trade": [
+      "trigger:num_ships_protecting_trade"
+    ],
+    "number of cannons": [
+      "modifier:number_of_cannons"
+    ],
+    "number of cannons flagship": [
+      "modifier:number_of_cannons_flagship"
+    ],
+    "number of cannons flagship modifier": [
+      "modifier:number_of_cannons_flagship_modifier"
+    ],
+    "number of cannons modifier": [
+      "modifier:number_of_cannons_modifier"
+    ],
+    "offensive war with": [
+      "trigger:offensive_war_with"
+    ],
+    "on actions": [
+      "article:On Actions"
+    ],
+    "overextension impact modifier": [
+      "modifier:overextension_impact_modifier"
+    ],
+    "overextension percentage": [
+      "trigger:overextension_percentage"
+    ],
+    "overlord": [
+      "scope:overlord",
+      "trigger:overlord"
+    ],
+    "overlord naval forcelimit": [
+      "modifier:overlord_naval_forcelimit"
+    ],
+    "overlord naval forcelimit modifier": [
+      "modifier:overlord_naval_forcelimit_modifier"
+    ],
+    "overlord of": [
+      "trigger:overlord_of"
+    ],
+    "override country name": [
+      "effect:override_country_name"
+    ],
+    "overseas provinces percentage": [
+      "trigger:overseas_provinces_percentage"
+    ],
+    "owes favors": [
+      "trigger:owes_favors"
+    ],
+    "own coast naval combat bonus": [
+      "modifier:own_coast_naval_combat_bonus"
+    ],
+    "own territory dice roll bonus": [
+      "modifier:own_territory_dice_roll_bonus"
+    ],
+    "owned by": [
+      "trigger:owned_by"
+    ],
+    "owned by subject of": [
+      "trigger:owned_by_subject_of"
+    ],
+    "owner": [
+      "scope:owner",
+      "trigger:owner"
+    ],
+    "owns": [
+      "trigger:owns"
+    ],
+    "owns all provinces": [
+      "trigger:owns_all_provinces"
+    ],
+    "owns core province": [
+      "trigger:owns_core_province"
+    ],
+    "owns or non sovereign subject of": [
+      "trigger:owns_or_non_sovereign_subject_of"
+    ],
+    "owns or subject of": [
+      "trigger:owns_or_subject_of"
+    ],
+    "papacy active": [
+      "trigger:papacy_active"
+    ],
+    "papal controller": [
+      "scope:papal_controller"
+    ],
+    "papal influence": [
+      "modifier:papal_influence",
+      "trigger:papal_influence"
+    ],
+    "papal influence from cardinals": [
+      "modifier:papal_influence_from_cardinals"
+    ],
+    "parliament backing chance": [
+      "modifier:parliament_backing_chance"
+    ],
+    "parliament chance of decision": [
+      "modifier:parliament_chance_of_decision"
+    ],
+    "parliament debate duration": [
+      "modifier:parliament_debate_duration"
+    ],
+    "parliament effect duration": [
+      "modifier:parliament_effect_duration"
+    ],
+    "parliament modding": [
+      "article:Parliament modding"
+    ],
+    "patriarch authority": [
+      "trigger:patriarch_authority"
+    ],
+    "peace treaty modding": [
+      "article:Peace treaty modding"
+    ],
+    "percentage backing issue": [
+      "trigger:percentage_backing_issue"
+    ],
+    "personal union": [
+      "trigger:personal_union"
+    ],
+    "personality": [
+      "trigger:personality"
+    ],
+    "piety": [
+      "trigger:piety"
+    ],
+    "placed merchant power": [
+      "modifier:placed_merchant_power"
+    ],
+    "placed merchant power modifier": [
+      "modifier:placed_merchant_power_modifier"
+    ],
+    "play sound": [
+      "effect:play_sound"
+    ],
+    "policy modding": [
+      "article:Policy modding"
+    ],
+    "possible adm policy": [
+      "modifier:possible_adm_policy"
+    ],
+    "possible buildings": [
+      "trigger:possible_buildings"
+    ],
+    "possible condottieri": [
+      "modifier:possible_condottieri"
+    ],
+    "possible dip policy": [
+      "modifier:possible_dip_policy"
+    ],
+    "possible mil policy": [
+      "modifier:possible_mil_policy"
+    ],
+    "possible policy": [
+      "modifier:possible_policy"
+    ],
+    "power projection": [
+      "trigger:power_projection"
+    ],
+    "power projection from insults": [
+      "modifier:power_projection_from_insults"
+    ],
+    "preferred emperor": [
+      "trigger:preferred_emperor"
+    ],
+    "prestige": [
+      "modifier:prestige",
+      "trigger:prestige"
+    ],
+    "prestige decay": [
+      "modifier:prestige_decay"
+    ],
+    "prestige from battles in fleet modifier": [
+      "modifier:prestige_from_battles_in_fleet_modifier"
+    ],
+    "prestige from land": [
+      "modifier:prestige_from_land"
+    ],
+    "prestige from naval": [
+      "modifier:prestige_from_naval"
+    ],
+    "prestige per development from conversion": [
+      "modifier:prestige_per_development_from_conversion"
+    ],
+    "prev": [
+      "trigger:PREV"
+    ],
+    "previous owner": [
+      "trigger:previous_owner"
+    ],
+    "primary culture": [
+      "trigger:primary_culture"
+    ],
+    "primitives": [
+      "trigger:primitives"
+    ],
+    "privateer efficiency": [
+      "modifier:privateer_efficiency"
+    ],
+    "privateer power": [
+      "trigger:privateer_power"
+    ],
+    "privateering efficiency in fleet modifier": [
+      "modifier:privateering_efficiency_in_fleet_modifier"
+    ],
+    "production efficiency": [
+      "modifier:production_efficiency",
+      "trigger:production_efficiency"
+    ],
+    "production income percentage": [
+      "trigger:production_income_percentage"
+    ],
+    "production leader": [
+      "trigger:production_leader"
+    ],
+    "promote culture cost": [
+      "modifier:promote_culture_cost"
+    ],
+    "province distance": [
+      "trigger:province_distance"
+    ],
+    "province event": [
+      "effect:province_event"
+    ],
+    "province getting expelled minority": [
+      "trigger:province_getting_expelled_minority"
+    ],
+    "province group": [
+      "trigger:province_group"
+    ],
+    "province has center of trade of level": [
+      "trigger:province_has_center_of_trade_of_level"
+    ],
+    "province id": [
+      "trigger:province_id"
+    ],
+    "province is on an island": [
+      "trigger:province_is_on_an_island"
+    ],
+    "province modding": [
+      "article:Province modding"
+    ],
+    "province size": [
+      "trigger:province_size"
+    ],
+    "province trade power": [
+      "trigger:province_trade_power"
+    ],
+    "province trade power modifier": [
+      "modifier:province_trade_power_modifier"
+    ],
+    "province trade power value": [
+      "modifier:province_trade_power_value"
+    ],
+    "province warscore cost": [
+      "modifier:province_warscore_cost"
+    ],
+    "provinces on capital continent of": [
+      "trigger:provinces_on_capital_continent_of"
+    ],
+    "provinces on continent": [
+      "trigger:provinces_on_continent"
+    ],
+    "pure unrest": [
+      "trigger:pure_unrest"
+    ],
+    "qizilbash cavalry": [
+      "effect:qizilbash_cavalry"
+    ],
+    "qizilbash infantry": [
+      "effect:qizilbash_infantry"
+    ],
+    "raise war taxes": [
+      "effect:raise_war_taxes"
+    ],
+    "rajput infantry": [
+      "effect:rajput_infantry"
+    ],
+    "random active trade node": [
+      "scope:random_active_trade_node"
+    ],
+    "random ally": [
+      "scope:random_ally"
+    ],
+    "random area province": [
+      "scope:random_area_province"
+    ],
+    "random capital province": [
+      "scope:random_capital_province"
+    ],
+    "random claimed province": [
+      "scope:random_claimed_province"
+    ],
+    "random coalition member": [
+      "scope:random_coalition_member"
+    ],
+    "random core country": [
+      "scope:random_core_country"
+    ],
+    "random core province": [
+      "scope:random_core_province"
+    ],
+    "random country": [
+      "scope:random_country"
+    ],
+    "random elector": [
+      "scope:random_elector"
+    ],
+    "random empty neighbor province": [
+      "scope:random_empty_neighbor_province"
+    ],
+    "random enemy country": [
+      "scope:random_enemy_country"
+    ],
+    "random heretic province": [
+      "scope:random_heretic_province"
+    ],
+    "random hired mercenary company": [
+      "scope:random_hired_mercenary_company"
+    ],
+    "random known country": [
+      "scope:random_known_country"
+    ],
+    "random local enemy": [
+      "scope:random_local_enemy"
+    ],
+    "random neighbor country": [
+      "scope:random_neighbor_country"
+    ],
+    "random neighbor province": [
+      "scope:random_neighbor_province"
+    ],
+    "random new world modding": [
+      "article:Random New World modding"
+    ],
+    "random owned area": [
+      "scope:random_owned_area"
+    ],
+    "random owned or non tributary subject province": [
+      "scope:random_owned_or_non_tributary_subject_province"
+    ],
+    "random owned or subject province": [
+      "scope:random_owned_or_subject_province"
+    ],
+    "random owned province": [
+      "scope:random_owned_province"
+    ],
+    "random privateering country": [
+      "scope:random_privateering_country"
+    ],
+    "random province": [
+      "scope:random_province"
+    ],
+    "random province in state": [
+      "scope:random_province_in_state"
+    ],
+    "random rival country": [
+      "scope:random_rival_country"
+    ],
+    "random subject country": [
+      "scope:random_subject_country"
+    ],
+    "random target province": [
+      "scope:random_target_province"
+    ],
+    "random trade node": [
+      "scope:random_trade_node"
+    ],
+    "random trade node member country": [
+      "scope:random_trade_node_member_country"
+    ],
+    "random trade node member province": [
+      "scope:random_trade_node_member_province"
+    ],
+    "random war enemy country": [
+      "scope:random_war_enemy_country"
+    ],
+    "range": [
+      "modifier:range",
+      "trigger:range"
+    ],
+    "raze power gain": [
+      "modifier:raze_power_gain"
+    ],
+    "real day of year": [
+      "trigger:real_day_of_year"
+    ],
+    "real month of year": [
+      "trigger:real_month_of_year"
+    ],
+    "reasons to elect": [
+      "modifier:reasons_to_elect"
+    ],
+    "rebel modding": [
+      "article:Rebel modding"
+    ],
+    "rebel progress at least": [
+      "trigger:rebel_progress_at_least"
+    ],
+    "rebel support efficiency": [
+      "modifier:rebel_support_efficiency"
+    ],
+    "recall merchant": [
+      "effect:recall_merchant"
+    ],
+    "receives fleet basing rights from": [
+      "trigger:receives_fleet_basing_rights_from"
+    ],
+    "receives military access from": [
+      "trigger:receives_military_access_from"
+    ],
+    "recent treasure ship passage": [
+      "trigger:recent_treasure_ship_passage"
+    ],
+    "recover army morale speed": [
+      "modifier:recover_army_morale_speed"
+    ],
+    "recover navy morale speed": [
+      "modifier:recover_navy_morale_speed"
+    ],
+    "reduced liberty desire": [
+      "modifier:reduced_liberty_desire"
+    ],
+    "reduced liberty desire on other continent": [
+      "modifier:reduced_liberty_desire_on_other_continent"
+    ],
+    "reduced liberty desire on same continent": [
+      "modifier:reduced_liberty_desire_on_same_continent"
+    ],
+    "reduced stab impacts": [
+      "modifier:reduced_stab_impacts"
+    ],
+    "reduced trade penalty on non main tradenode": [
+      "modifier:reduced_trade_penalty_on_non_main_tradenode"
+    ],
+    "reelection cost": [
+      "modifier:reelection_cost"
+    ],
+    "reform desire": [
+      "trigger:reform_desire"
+    ],
+    "reform level": [
+      "trigger:reform_level"
+    ],
+    "reform progress growth": [
+      "modifier:reform_progress_growth"
+    ],
+    "regency": [
+      "effect:regency"
+    ],
+    "regenerate government mechanics": [
+      "effect:regenerate_government_mechanics"
+    ],
+    "regiment disembark speed": [
+      "modifier:regiment_disembark_speed"
+    ],
+    "regiment manpower usage": [
+      "modifier:regiment_manpower_usage"
+    ],
+    "regiment recruit speed": [
+      "modifier:regiment_recruit_speed"
+    ],
+    "region": [
+      "scope:region",
+      "trigger:region"
+    ],
+    "region for scope province": [
+      "scope:region_for_scope_province"
+    ],
+    "reinforce cost modifier": [
+      "modifier:reinforce_cost_modifier"
+    ],
+    "reinforce speed": [
+      "modifier:reinforce_speed"
+    ],
+    "reinstate parliament": [
+      "effect:reinstate_parliament"
+    ],
+    "relation with accepted culture": [
+      "modifier:relation_with_accepted_culture"
+    ],
+    "relation with heathens": [
+      "modifier:relation_with_heathens"
+    ],
+    "relation with heretics": [
+      "modifier:relation_with_heretics"
+    ],
+    "relation with other culture": [
+      "modifier:relation_with_other_culture"
+    ],
+    "relation with same culture": [
+      "modifier:relation_with_same_culture"
+    ],
+    "relation with same culture group": [
+      "modifier:relation_with_same_culture_group"
+    ],
+    "relation with same religion": [
+      "modifier:relation_with_same_religion"
+    ],
+    "release": [
+      "effect:release"
+    ],
+    "release all possible countries": [
+      "effect:release_all_possible_countries"
+    ],
+    "release all subjects": [
+      "effect:release_all_subjects"
+    ],
+    "religion": [
+      "trigger:religion"
+    ],
+    "religion group": [
+      "trigger:religion_group"
+    ],
+    "religion modding": [
+      "article:Religion modding"
+    ],
+    "religion years": [
+      "trigger:religion_years"
+    ],
+    "religious school": [
+      "trigger:religious_school"
+    ],
+    "religious unity": [
+      "modifier:religious_unity",
+      "trigger:religious_unity"
+    ],
+    "remove accepted culture": [
+      "effect:remove_accepted_culture"
+    ],
+    "remove advisor": [
+      "effect:remove_advisor"
+    ],
+    "remove advisor by category": [
+      "effect:remove_advisor_by_category"
+    ],
+    "remove alliance": [
+      "effect:remove_alliance"
+    ],
+    "remove building": [
+      "effect:remove_building"
+    ],
+    "remove cardinal": [
+      "effect:remove_cardinal"
+    ],
+    "remove casus belli": [
+      "effect:remove_casus_belli"
+    ],
+    "remove church aspect": [
+      "effect:remove_church_aspect"
+    ],
+    "remove claim": [
+      "effect:remove_claim"
+    ],
+    "remove consort": [
+      "effect:remove_consort"
+    ],
+    "remove core": [
+      "effect:remove_core"
+    ],
+    "remove country": [
+      "effect:remove_country"
+    ],
+    "remove country modifier": [
+      "effect:remove_country_modifier"
+    ],
+    "remove defender of the faith": [
+      "effect:remove_defender_of_the_faith"
+    ],
+    "remove enacted issue": [
+      "effect:remove_enacted_issue"
+    ],
+    "remove estate privilege": [
+      "effect:remove_estate_privilege"
+    ],
+    "remove faction": [
+      "effect:remove_faction"
+    ],
+    "remove fow": [
+      "effect:remove_fow"
+    ],
+    "remove government reform": [
+      "effect:remove_government_reform"
+    ],
+    "remove guarantee": [
+      "effect:remove_guarantee"
+    ],
+    "remove hegemon": [
+      "effect:remove_hegemon"
+    ],
+    "remove heir": [
+      "effect:remove_heir"
+    ],
+    "remove heir personality": [
+      "effect:remove_heir_personality"
+    ],
+    "remove historical friend": [
+      "effect:remove_historical_friend"
+    ],
+    "remove historical rival": [
+      "effect:remove_historical_rival"
+    ],
+    "remove idea": [
+      "effect:remove_idea"
+    ],
+    "remove idea group": [
+      "effect:remove_idea_group"
+    ],
+    "remove latent trade goods": [
+      "effect:remove_latent_trade_goods"
+    ],
+    "remove loot": [
+      "effect:remove_loot"
+    ],
+    "remove opinion": [
+      "effect:remove_opinion"
+    ],
+    "remove power projection": [
+      "effect:remove_power_projection"
+    ],
+    "remove province modifier": [
+      "effect:remove_province_modifier"
+    ],
+    "remove province triggered modifier": [
+      "effect:remove_province_triggered_modifier"
+    ],
+    "remove queen personality": [
+      "effect:remove_queen_personality"
+    ],
+    "remove reform center": [
+      "effect:remove_reform_center"
+    ],
+    "remove religious reforms": [
+      "effect:remove_religious_reforms"
+    ],
+    "remove revolution from province effect": [
+      "effect:remove_revolution_from_province_effect"
+    ],
+    "remove rival": [
+      "effect:remove_rival"
+    ],
+    "remove ruler personality": [
+      "effect:remove_ruler_personality"
+    ],
+    "remove territorial core": [
+      "effect:remove_territorial_core"
+    ],
+    "remove trade modifier": [
+      "effect:remove_trade_modifier"
+    ],
+    "rename capital": [
+      "effect:rename_capital"
+    ],
+    "republican tradition": [
+      "modifier:republican_tradition",
+      "trigger:republican_tradition"
+    ],
+    "reserves organisation": [
+      "modifier:reserves_organisation"
+    ],
+    "reset golden age": [
+      "effect:reset_golden_age"
+    ],
+    "restore country color": [
+      "effect:restore_country_color"
+    ],
+    "restore country name": [
+      "effect:restore_country_name"
+    ],
+    "revanchism": [
+      "trigger:revanchism"
+    ],
+    "reverse add aggressive expansion": [
+      "effect:reverse_add_aggressive_expansion"
+    ],
+    "reverse add casus belli": [
+      "effect:reverse_add_casus_belli"
+    ],
+    "reverse add opinion": [
+      "effect:reverse_add_opinion"
+    ],
+    "reverse has opinion": [
+      "trigger:reverse_has_opinion"
+    ],
+    "reverse has opinion modifier": [
+      "trigger:reverse_has_opinion_modifier"
+    ],
+    "reverse relation with heathen religion": [
+      "modifier:reverse_relation_with_heathen_religion"
+    ],
+    "reverse relation with heretic religion": [
+      "modifier:reverse_relation_with_heretic_religion"
+    ],
+    "reverse relation with same religion": [
+      "modifier:reverse_relation_with_same_religion"
+    ],
+    "reverse remove casus belli": [
+      "effect:reverse_remove_casus_belli"
+    ],
+    "reverse remove opinion": [
+      "effect:reverse_remove_opinion"
+    ],
+    "revoke reform": [
+      "effect:revoke_reform"
+    ],
+    "revolt percentage": [
+      "trigger:revolt_percentage"
+    ],
+    "revolution spread": [
+      "trigger:revolution_spread"
+    ],
+    "revolution target": [
+      "scope:revolution_target"
+    ],
+    "revolution target exists": [
+      "trigger:revolution_target_exists"
+    ],
+    "revolutionary guard artillery": [
+      "effect:revolutionary_guard_artillery"
+    ],
+    "revolutionary guard cavalry": [
+      "effect:revolutionary_guard_cavalry"
+    ],
+    "revolutionary guard infantry": [
+      "effect:revolutionary_guard_infantry"
+    ],
+    "rival border fort maintenance": [
+      "modifier:rival_border_fort_maintenance"
+    ],
+    "rival change cost": [
+      "modifier:rival_change_cost"
+    ],
+    "root": [
+      "trigger:ROOT"
+    ],
+    "ruler age": [
+      "trigger:ruler_age"
+    ],
+    "ruler consort marriage length": [
+      "trigger:ruler_consort_marriage_length"
+    ],
+    "ruler culture": [
+      "trigger:ruler_culture"
+    ],
+    "ruler has personality": [
+      "trigger:ruler_has_personality"
+    ],
+    "ruler is foreigner": [
+      "trigger:ruler_is_foreigner"
+    ],
+    "ruler personality modding": [
+      "article:Ruler Personality modding"
+    ],
+    "ruler religion": [
+      "trigger:ruler_religion"
+    ],
+    "run files": [
+      "article:Run files"
+    ],
+    "sailor maintenance modifer": [
+      "modifier:sailor_maintenance_modifer"
+    ],
+    "sailors": [
+      "trigger:sailors"
+    ],
+    "sailors percentage": [
+      "trigger:sailors_percentage"
+    ],
+    "sailors recovery speed": [
+      "modifier:sailors_recovery_speed"
+    ],
+    "same continent": [
+      "trigger:same_continent"
+    ],
+    "same culture advisor cost": [
+      "modifier:same_culture_advisor_cost"
+    ],
+    "same home trade node as": [
+      "trigger:same_home_trade_node_as"
+    ],
+    "same religion advisor cost": [
+      "modifier:same_religion_advisor_cost"
+    ],
+    "same trade node as": [
+      "trigger:same_trade_node_as"
+    ],
+    "samurai infantry": [
+      "effect:samurai_infantry"
+    ],
+    "save event target as": [
+      "effect:save_event_target_as"
+    ],
+    "save game editing": [
+      "article:Save-game editing"
+    ],
+    "save global event target as": [
+      "effect:save_global_event_target_as"
+    ],
+    "scenario modding": [
+      "article:Scenario modding"
+    ],
+    "scopes": [
+      "article:Scopes"
+    ],
+    "scripted function modding": [
+      "article:Scripted function modding"
+    ],
+    "scripting tutorial": [
+      "article:Scripting Tutorial"
+    ],
+    "sea repair": [
+      "modifier:sea_repair"
+    ],
+    "sea zone": [
+      "scope:sea_zone"
+    ],
+    "secondary religion": [
+      "trigger:secondary_religion"
+    ],
+    "secondary religion group": [
+      "trigger:secondary_religion_group"
+    ],
+    "send missionary": [
+      "effect:send_missionary"
+    ],
+    "senior union with": [
+      "trigger:senior_union_with"
+    ],
+    "set ai attitude": [
+      "effect:set_ai_attitude"
+    ],
+    "set ai personality": [
+      "effect:set_ai_personality"
+    ],
+    "set allow female emperor": [
+      "effect:set_allow_female_emperor"
+    ],
+    "set army professionalism": [
+      "effect:set_army_professionalism"
+    ],
+    "set bankruptcy": [
+      "effect:set_bankruptcy"
+    ],
+    "set base manpower": [
+      "effect:set_base_manpower"
+    ],
+    "set base production": [
+      "effect:set_base_production"
+    ],
+    "set base tax": [
+      "effect:set_base_tax"
+    ],
+    "set capital": [
+      "effect:set_capital"
+    ],
+    "set consort": [
+      "effect:set_consort"
+    ],
+    "set consort culture": [
+      "effect:set_consort_culture"
+    ],
+    "set consort flag": [
+      "effect:set_consort_flag"
+    ],
+    "set consort religion": [
+      "effect:set_consort_religion"
+    ],
+    "set country flag": [
+      "effect:set_country_flag"
+    ],
+    "set defender of the faith": [
+      "effect:set_defender_of_the_faith"
+    ],
+    "set dynasty": [
+      "effect:set_dynasty"
+    ],
+    "set emperor": [
+      "effect:set_emperor"
+    ],
+    "set emperor of china": [
+      "effect:set_emperor_of_china"
+    ],
+    "set estate led regency privilege": [
+      "effect:set_estate_led_regency_privilege"
+    ],
+    "set estate privilege": [
+      "effect:set_estate_privilege"
+    ],
+    "set global flag": [
+      "effect:set_global_flag"
+    ],
+    "set government and rank": [
+      "effect:set_government_and_rank"
+    ],
+    "set government power": [
+      "effect:set_government_power"
+    ],
+    "set government rank": [
+      "effect:set_government_rank"
+    ],
+    "set heir": [
+      "effect:set_heir"
+    ],
+    "set heir culture": [
+      "effect:set_heir_culture"
+    ],
+    "set heir flag": [
+      "effect:set_heir_flag"
+    ],
+    "set heir religion": [
+      "effect:set_heir_religion"
+    ],
+    "set hre heretic religion": [
+      "effect:set_hre_heretic_religion"
+    ],
+    "set hre religion": [
+      "effect:set_hre_religion"
+    ],
+    "set hre religion locked": [
+      "effect:set_hre_religion_locked"
+    ],
+    "set hre religion treaty": [
+      "effect:set_hre_religion_treaty"
+    ],
+    "set in empire": [
+      "effect:set_in_empire"
+    ],
+    "set incident variable value": [
+      "effect:set_incident_variable_value"
+    ],
+    "set isolationism": [
+      "effect:set_isolationism"
+    ],
+    "set karma": [
+      "effect:set_karma"
+    ],
+    "set legacy government": [
+      "effect:set_legacy_government"
+    ],
+    "set local autonomy": [
+      "effect:set_local_autonomy"
+    ],
+    "set mandate": [
+      "effect:set_mandate"
+    ],
+    "set meritocracy": [
+      "effect:set_meritocracy"
+    ],
+    "set naval doctrine": [
+      "effect:set_naval_doctrine"
+    ],
+    "set papacy active": [
+      "effect:set_papacy_active"
+    ],
+    "set papal controller": [
+      "effect:set_papal_controller"
+    ],
+    "set primitive": [
+      "effect:set_primitive"
+    ],
+    "set province flag": [
+      "effect:set_province_flag"
+    ],
+    "set religious school": [
+      "effect:set_religious_school"
+    ],
+    "set revolution in province": [
+      "effect:set_revolution_in_province"
+    ],
+    "set revolution target": [
+      "effect:set_revolution_target"
+    ],
+    "set ruler": [
+      "effect:set_ruler"
+    ],
+    "set ruler culture": [
+      "effect:set_ruler_culture"
+    ],
+    "set ruler flag": [
+      "effect:set_ruler_flag"
+    ],
+    "set ruler religion": [
+      "effect:set_ruler_religion"
+    ],
+    "set saved name": [
+      "effect:set_saved_name"
+    ],
+    "set school opinion": [
+      "effect:set_school_opinion"
+    ],
+    "set seat in parliament": [
+      "effect:set_seat_in_parliament"
+    ],
+    "set state edict": [
+      "effect:set_state_edict"
+    ],
+    "settle cost": [
+      "modifier:settle_cost"
+    ],
+    "ship durability": [
+      "modifier:ship_durability"
+    ],
+    "ship power propagation": [
+      "modifier:ship_power_propagation"
+    ],
+    "ship recruit speed": [
+      "modifier:ship_recruit_speed"
+    ],
+    "ship trade power": [
+      "modifier:ship_trade_power"
+    ],
+    "ship trade power modifier": [
+      "modifier:ship_trade_power_modifier"
+    ],
+    "shock damage": [
+      "modifier:shock_damage"
+    ],
+    "shock damage received": [
+      "modifier:shock_damage_received"
+    ],
+    "show ambient object": [
+      "effect:show_ambient_object"
+    ],
+    "siege ability": [
+      "modifier:siege_ability"
+    ],
+    "siege blockade progress": [
+      "modifier:siege_blockade_progress"
+    ],
+    "sieged by": [
+      "trigger:sieged_by"
+    ],
+    "sound modding": [
+      "article:Sound modding"
+    ],
+    "spawn rebels": [
+      "effect:spawn_rebels"
+    ],
+    "special unit cost modifier": [
+      "modifier:special_unit_cost_modifier"
+    ],
+    "special unit forcelimit": [
+      "modifier:special_unit_forcelimit"
+    ],
+    "special unit manpower cost modifier": [
+      "modifier:special_unit_manpower_cost_modifier"
+    ],
+    "splendor": [
+      "trigger:splendor"
+    ],
+    "spy action cost modifier": [
+      "modifier:spy_action_cost_modifier"
+    ],
+    "spy offence": [
+      "modifier:spy_offence"
+    ],
+    "stability": [
+      "trigger:stability"
+    ],
+    "stability cost modifier": [
+      "modifier:stability_cost_modifier"
+    ],
+    "stability cost to declare war": [
+      "modifier:stability_cost_to_declare_war"
+    ],
+    "start date": [
+      "trigger:start_date"
+    ],
+    "start debate": [
+      "effect:start_debate"
+    ],
+    "start estate agenda": [
+      "effect:start_estate_agenda"
+    ],
+    "started in": [
+      "trigger:started_in"
+    ],
+    "state governing cost": [
+      "modifier:state_governing_cost"
+    ],
+    "state governing cost increase": [
+      "modifier:state_governing_cost_increase"
+    ],
+    "state maintenance modifier": [
+      "modifier:state_maintenance_modifier"
+    ],
+    "statewide governing cost": [
+      "modifier:statewide_governing_cost"
+    ],
+    "statists vs orangists": [
+      "trigger:statists_vs_orangists"
+    ],
+    "steer trade": [
+      "effect:steer_trade"
+    ],
+    "streltsy infantry": [
+      "effect:streltsy_infantry"
+    ],
+    "strongest trade power": [
+      "scope:strongest_trade_power"
+    ],
+    "subject owns": [
+      "trigger:subject_owns"
+    ],
+    "subject type modding": [
+      "article:Subject type modding"
+    ],
+    "subsidised percent amount": [
+      "trigger:subsidised_percent_amount"
+    ],
+    "succession claim": [
+      "trigger:succession_claim"
+    ],
+    "sunk ship morale hit recieved": [
+      "modifier:sunk_ship_morale_hit_recieved"
+    ],
+    "superregion": [
+      "trigger:superregion"
+    ],
+    "supply limit": [
+      "modifier:supply_limit",
+      "trigger:supply_limit"
+    ],
+    "supply limit modifier": [
+      "modifier:supply_limit_modifier"
+    ],
+    "swap free idea group": [
+      "effect:swap_free_idea_group"
+    ],
+    "swap non generic missions": [
+      "effect:swap_non_generic_missions"
+    ],
+    "switch tag": [
+      "effect:switch_tag"
+    ],
+    "tag": [
+      "trigger:tag"
+    ],
+    "tariff value": [
+      "trigger:tariff_value"
+    ],
+    "tax income": [
+      "modifier:tax_income"
+    ],
+    "tax income percentage": [
+      "trigger:tax_income_percentage"
+    ],
+    "tech difference": [
+      "trigger:tech_difference"
+    ],
+    "technology cost": [
+      "modifier:technology_cost"
+    ],
+    "technology group": [
+      "trigger:technology_group"
+    ],
+    "technology modding": [
+      "article:Technology modding"
+    ],
+    "tercio infantry": [
+      "effect:tercio_infantry"
+    ],
+    "territories governing cost": [
+      "modifier:territories_governing_cost"
+    ],
+    "this": [
+      "trigger:THIS"
+    ],
+    "tolerance heathen": [
+      "modifier:tolerance_heathen"
+    ],
+    "tolerance heretic": [
+      "modifier:tolerance_heretic"
+    ],
+    "tolerance of heathens capacity": [
+      "modifier:tolerance_of_heathens_capacity"
+    ],
+    "tolerance of heretics capacity": [
+      "modifier:tolerance_of_heretics_capacity"
+    ],
+    "tolerance own": [
+      "modifier:tolerance_own"
+    ],
+    "tolerance to this": [
+      "trigger:tolerance_to_this"
+    ],
+    "total base tax": [
+      "trigger:total_base_tax"
+    ],
+    "total development": [
+      "trigger:total_development"
+    ],
+    "total losses in won wars": [
+      "trigger:total_losses_in_won_wars"
+    ],
+    "total number of cardinals": [
+      "trigger:total_number_of_cardinals"
+    ],
+    "total own and non tributary subject development": [
+      "trigger:total_own_and_non_tributary_subject_development"
+    ],
+    "trade company governing cost": [
+      "modifier:trade_company_governing_cost"
+    ],
+    "trade company investment cost": [
+      "modifier:trade_company_investment_cost"
+    ],
+    "trade company modding": [
+      "article:Trade company modding"
+    ],
+    "trade company region": [
+      "trigger:trade_company_region"
+    ],
+    "trade company size": [
+      "trigger:trade_company_size"
+    ],
+    "trade efficiency": [
+      "modifier:trade_efficiency",
+      "trigger:trade_efficiency"
+    ],
+    "trade embargo by": [
+      "trigger:trade_embargo_by"
+    ],
+    "trade embargoing": [
+      "trigger:trade_embargoing"
+    ],
+    "trade goods": [
+      "trigger:trade_goods"
+    ],
+    "trade goods modding": [
+      "article:Trade goods modding"
+    ],
+    "trade goods produced amount": [
+      "trigger:trade_goods_produced_amount"
+    ],
+    "trade goods size": [
+      "modifier:trade_goods_size"
+    ],
+    "trade goods size modifier": [
+      "modifier:trade_goods_size_modifier"
+    ],
+    "trade income percentage": [
+      "trigger:trade_income_percentage"
+    ],
+    "trade league embargoed by": [
+      "trigger:trade_league_embargoed_by"
+    ],
+    "trade node modding": [
+      "article:Trade node modding"
+    ],
+    "trade node value": [
+      "trigger:trade_node_value"
+    ],
+    "trade power in fleet modifier": [
+      "modifier:trade_power_in_fleet_modifier"
+    ],
+    "trade range": [
+      "trigger:trade_range"
+    ],
+    "trade range modifier": [
+      "modifier:trade_range_modifier"
+    ],
+    "trade share": [
+      "trigger:trade_share"
+    ],
+    "trade steering": [
+      "modifier:trade_steering"
+    ],
+    "trade value": [
+      "modifier:trade_value"
+    ],
+    "trade value modifier": [
+      "modifier:trade_value_modifier"
+    ],
+    "trading bonus": [
+      "trigger:trading_bonus"
+    ],
+    "trading part": [
+      "trigger:trading_part"
+    ],
+    "trading policy in node": [
+      "trigger:trading_policy_in_node"
+    ],
+    "transfer papal controller": [
+      "effect:transfer_papal_controller"
+    ],
+    "transfer trade power reasons": [
+      "modifier:transfer_trade_power_reasons"
+    ],
+    "transfers trade power to": [
+      "trigger:transfers_trade_power_to"
+    ],
+    "transport": [
+      "effect:transport"
+    ],
+    "transport attrition": [
+      "modifier:transport_attrition"
+    ],
+    "transport cost": [
+      "modifier:transport_cost"
+    ],
+    "transport fraction": [
+      "trigger:transport_fraction"
+    ],
+    "transport hull size modifier": [
+      "modifier:transport_hull_size_modifier"
+    ],
+    "transport number of cannons modifier": [
+      "modifier:transport_number_of_cannons_modifier"
+    ],
+    "transport power": [
+      "modifier:transport_power"
+    ],
+    "transports in province": [
+      "trigger:transports_in_province"
+    ],
+    "treasure fleet income": [
+      "modifier:treasure_fleet_income"
+    ],
+    "treasury": [
+      "trigger:treasury"
+    ],
+    "tribal allegiance": [
+      "trigger:tribal_allegiance"
+    ],
+    "tribal development": [
+      "trigger:tribal_development"
+    ],
+    "tribal development growth": [
+      "modifier:tribal_development_growth"
+    ],
+    "tribal land of": [
+      "trigger:tribal_land_of"
+    ],
+    "tribal owner": [
+      "scope:tribal_owner"
+    ],
+    "tributary conversion cost modifier": [
+      "modifier:tributary_conversion_cost_modifier"
+    ],
+    "triggers": [
+      "article:Triggers"
+    ],
+    "truce with": [
+      "trigger:truce_with"
+    ],
+    "trust": [
+      "trigger:trust"
+    ],
+    "undiscover country": [
+      "effect:undiscover_country"
+    ],
+    "unfreeze government power": [
+      "effect:unfreeze_government_power"
+    ],
+    "unit has leader": [
+      "trigger:unit_has_leader"
+    ],
+    "unit in battle": [
+      "trigger:unit_in_battle"
+    ],
+    "unit in siege": [
+      "trigger:unit_in_siege"
+    ],
+    "unit modding": [
+      "article:Unit modding"
+    ],
+    "unit models": [
+      "article:Unit models"
+    ],
+    "unit owner": [
+      "scope:unit_owner"
+    ],
+    "unit type": [
+      "trigger:unit_type"
+    ],
+    "units in province": [
+      "trigger:units_in_province"
+    ],
+    "unjustified demands": [
+      "modifier:unjustified_demands"
+    ],
+    "unlock cult": [
+      "effect:unlock_cult"
+    ],
+    "unrest": [
+      "trigger:unrest"
+    ],
+    "unrest catholic provinces": [
+      "modifier:unrest_catholic_provinces"
+    ],
+    "uses authority": [
+      "trigger:uses_authority"
+    ],
+    "uses blessings": [
+      "trigger:uses_blessings"
+    ],
+    "uses church aspects": [
+      "trigger:uses_church_aspects"
+    ],
+    "uses cults": [
+      "trigger:uses_cults"
+    ],
+    "uses devotion": [
+      "trigger:uses_devotion"
+    ],
+    "uses doom": [
+      "trigger:uses_doom"
+    ],
+    "uses fervor": [
+      "trigger:uses_fervor"
+    ],
+    "uses isolationism": [
+      "trigger:uses_isolationism"
+    ],
+    "uses karma": [
+      "trigger:uses_karma"
+    ],
+    "uses papacy": [
+      "trigger:uses_papacy"
+    ],
+    "uses patriarch authority": [
+      "trigger:uses_patriarch_authority"
+    ],
+    "uses personal deities": [
+      "trigger:uses_personal_deities"
+    ],
+    "uses piety": [
+      "trigger:uses_piety"
+    ],
+    "uses religious icons": [
+      "trigger:uses_religious_icons"
+    ],
+    "uses syncretic faiths": [
+      "trigger:uses_syncretic_faiths"
+    ],
+    "variable arithmetic trigger": [
+      "trigger:variable_arithmetic_trigger"
+    ],
+    "variables": [
+      "article:Variables"
+    ],
+    "vassal forcelimit bonus": [
+      "modifier:vassal_forcelimit_bonus"
+    ],
+    "vassal income": [
+      "modifier:vassal_income"
+    ],
+    "vassal manpower bonus": [
+      "modifier:vassal_manpower_bonus"
+    ],
+    "vassal naval forcelimit bonus": [
+      "modifier:vassal_naval_forcelimit_bonus"
+    ],
+    "vassal of": [
+      "trigger:vassal_of"
+    ],
+    "vassal sailors bonus": [
+      "modifier:vassal_sailors_bonus"
+    ],
+    "vassalize": [
+      "effect:vassalize"
+    ],
+    "voc indiamen light": [
+      "effect:voc_indiamen_light"
+    ],
+    "war exhaustion": [
+      "modifier:war_exhaustion",
+      "trigger:war_exhaustion"
+    ],
+    "war exhaustion cost": [
+      "modifier:war_exhaustion_cost"
+    ],
+    "war score": [
+      "trigger:war_score"
+    ],
+    "war score against": [
+      "trigger:war_score_against"
+    ],
+    "war taxes cost modifier": [
+      "modifier:war_taxes_cost_modifier"
+    ],
+    "war with": [
+      "trigger:war_with"
+    ],
+    "warscore cost vs other religion": [
+      "modifier:warscore_cost_vs_other_religion"
+    ],
+    "warscore from battles modifier": [
+      "modifier:warscore_from_battles_modifier"
+    ],
+    "was player": [
+      "trigger:was_player"
+    ],
+    "was tag": [
+      "trigger:was_tag"
+    ],
+    "white peace": [
+      "effect:white_peace"
+    ],
+    "will back next reform": [
+      "trigger:will_back_next_reform"
+    ],
+    "yearly absolutism": [
+      "modifier:yearly_absolutism"
+    ],
+    "yearly army professionalism": [
+      "modifier:yearly_army_professionalism"
+    ],
+    "yearly authority": [
+      "modifier:yearly_authority"
+    ],
+    "yearly corruption": [
+      "modifier:yearly_corruption"
+    ],
+    "yearly corruption increase": [
+      "trigger:yearly_corruption_increase"
+    ],
+    "yearly doom reduction": [
+      "modifier:yearly_doom_reduction"
+    ],
+    "yearly government power": [
+      "modifier:yearly_government_power"
+    ],
+    "yearly harmony": [
+      "modifier:yearly_harmony"
+    ],
+    "yearly innovativeness": [
+      "modifier:yearly_innovativeness"
+    ],
+    "yearly karma decay": [
+      "modifier:yearly_karma_decay"
+    ],
+    "yearly patriarch authority": [
+      "modifier:yearly_patriarch_authority"
+    ],
+    "yearly revolutionary zeal": [
+      "modifier:yearly_revolutionary_zeal"
+    ],
+    "years in union under": [
+      "trigger:years_in_union_under"
+    ],
+    "years in vassalage under": [
+      "trigger:years_in_vassalage_under"
+    ],
+    "years of income": [
+      "trigger:years_of_income"
+    ],
+    "years of manpower": [
+      "trigger:years_of_manpower"
+    ],
+    "years of nationalism": [
+      "modifier:years_of_nationalism"
+    ],
+    "years of sailors": [
+      "trigger:years_of_sailors"
+    ],
+    "years to integrate personal union": [
+      "modifier:years_to_integrate_personal_union"
+    ]
+  },
+  "schema_version": 1
+}

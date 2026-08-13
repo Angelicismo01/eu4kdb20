@@ -47,6 +47,9 @@ def lead_sentence(path):
     return ""
 
 def main():
+    if not os.path.isdir(RAW):
+        print("error: raw/ source corpus is unavailable; manifest was left unchanged", file=sys.stderr)
+        return 2
     manifest = {}
     for fn in sorted(os.listdir(RAW)):
         if not fn.endswith(".html"):
