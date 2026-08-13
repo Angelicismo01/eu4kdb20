@@ -9,6 +9,7 @@ from typing import Any
 from .diagnostics import diagnose_mod, explain_scope as explain_scope_at
 from .indexer import index_project
 from .knowledge import KnowledgeBase
+from .missions import analyze_mission_topology, select_connected_missions
 from .script import parse_file
 
 
@@ -22,7 +23,7 @@ def create_server(root: str | Path | None = None) -> Any:
     server = MCPServer(
         "eu4-kb",
         description="Offline, provenance-backed EU4 modding knowledge and diagnostics",
-        instructions="Search or retrieve documented EU4 facts before generating script. Treat UNCERTAIN findings as review prompts, not engine errors.",
+        instructions="Search or retrieve documented EU4 facts before generating script. Plan mission trees as narrative graphs before scripting and analyze their topology afterward. Treat UNCERTAIN findings as review prompts, not engine errors.",
     )
 
     @server.tool()
@@ -52,6 +53,20 @@ def create_server(root: str | Path | None = None) -> Any:
     def diagnose_eu4_mod(path: str) -> dict[str, object]:
         """Index and diagnose a local EU4 mod across files."""
         return diagnose_mod(Path(path), kb).to_dict()
+
+    @server.tool()
+    def analyze_eu4_mission_tree(path: str, mission: str | None = None, series: str | None = None) -> dict[str, object]:
+        """Return machine-readable mission topology and visual-design findings."""
+        index = index_project(Path(path), kind="mod", include_occurrences=False, diagnostics_enabled=False)
+        symbols = tuple(item for item in index.symbols if item.kind == "mission")
+        seeds: set[str] = set()
+        if mission:
+            seeds.add(mission)
+        if series:
+            seeds.update(item.name for item in symbols if item.parent == series or item.metadata.get("series") == series)
+        if seeds:
+            symbols = select_connected_missions(symbols, seeds)
+        return analyze_mission_topology(symbols, source=Path(path).resolve().as_posix(), review_disconnected=bool(seeds)).to_dict()
 
     @server.tool()
     def explain_scope(path: str, line: int) -> dict[str, object]:

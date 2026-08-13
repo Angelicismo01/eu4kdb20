@@ -24,6 +24,7 @@ from .indexer import (
 from .knowledge import KnowledgeBase
 from .localization import scan_localization
 from .models import Diagnostic, Entity, SearchResult
+from .missions import analyze_mission_topology, select_connected_missions
 from .script import parse_file
 
 
@@ -188,6 +189,16 @@ def create_parser() -> argparse.ArgumentParser:
     diagnose.add_argument("--compact", action="store_true")
     diagnose.add_argument("--severity", choices=("info", "uncertain", "warning", "error"))
 
+    mission_analysis = sub.add_parser("analyze-missions", help="build and evaluate mission-tree graph topology and visual layout")
+    mission_analysis.add_argument("path", type=Path, help="EU4 mod directory or one missions/*.txt file")
+    mission_analysis.add_argument("--mission", help="analyze the connected tree containing this mission")
+    mission_analysis.add_argument("--series", help="analyze components connected to this mission series")
+    mission_analysis.add_argument("--max-width", type=int, default=5)
+    mission_analysis.add_argument("--max-height", type=int, default=25)
+    mission_analysis.add_argument("--max-gap", type=int, default=4)
+    mission_analysis.add_argument("--severity", choices=("info", "uncertain", "warning", "error"))
+    mission_analysis.add_argument("--json", action="store_true")
+
     loc = sub.add_parser("localization-check", aliases=["localisation-check"], help="validate EU4 localisation files")
     loc.add_argument("path", type=Path)
     loc.add_argument("--json", action="store_true")
@@ -333,6 +344,57 @@ def main(argv: list[str] | None = None) -> int:
         else:
             print(_report_markdown(report) if args.markdown else _report_markdown(report))
         return 1 if report.counts["ERROR"] else 0
+    if args.command == "analyze-missions":
+        target = args.path.resolve()
+        if target.is_dir():
+            project_root = target
+            target_file = None
+        elif target.is_file():
+            project_root = _infer_project_root(target)
+            if project_root is None:
+                print("mission file must be under a standard EU4 missions/ directory", file=sys.stderr)
+                return 2
+            target_file = target.relative_to(project_root).as_posix()
+        else:
+            print(f"path does not exist: {target}", file=sys.stderr)
+            return 2
+        project_index = index_project(project_root, kind="mod", include_occurrences=False, diagnostics_enabled=False)
+        mission_symbols = [item for item in project_index.symbols if item.kind == "mission"]
+        seeds: set[str] = set()
+        if target_file:
+            seeds.update(item.name for item in mission_symbols if item.file == target_file)
+        if args.mission:
+            if args.mission not in {item.name for item in mission_symbols}:
+                print(f"mission not found: {args.mission}", file=sys.stderr)
+                return 2
+            seeds.add(args.mission)
+        if args.series:
+            series_seeds = {item.name for item in mission_symbols if item.parent == args.series or item.metadata.get("series") == args.series}
+            if not series_seeds:
+                print(f"mission series not found: {args.series}", file=sys.stderr)
+                return 2
+            seeds.update(series_seeds)
+        if seeds:
+            mission_symbols = list(select_connected_missions(mission_symbols, seeds))
+        topology = analyze_mission_topology(
+            mission_symbols,
+            source=target.as_posix(),
+            max_width=args.max_width,
+            max_height=args.max_height,
+            max_gap=args.max_gap,
+            review_disconnected=bool(target_file or args.mission or args.series),
+        )
+        diagnostics = tuple(_filter_severity(topology.diagnostics, args.severity))
+        if diagnostics != topology.diagnostics:
+            topology = type(topology)(topology.source, topology.missions, topology.edges, topology.components, topology.metrics, diagnostics)
+        if args.json:
+            print(_json(topology.to_dict()))
+        else:
+            print(f"Missions: {topology.metrics['mission_count']} | Edges: {topology.metrics['edge_count']} | Components: {topology.metrics['component_count']}")
+            for item in topology.diagnostics:
+                location = f" {item.file}:{item.line}" if item.file and item.line else ""
+                print(f"{item.severity} {item.code}{location} {item.message}")
+        return 1 if any(item.severity == "ERROR" for item in topology.diagnostics) else 0
     if args.command in {"localization-check", "localisation-check"}:
         result = scan_localization(args.path.resolve())
         payload = {"entries": len(result.entries), "diagnostics": [item.to_dict() for item in result.diagnostics]}

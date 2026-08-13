@@ -5,10 +5,10 @@ from __future__ import annotations
 from collections import Counter, defaultdict
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Iterable
 
 from .indexer import ProjectIndex, index_project
 from .knowledge import KnowledgeBase
+from .missions import analyze_mission_topology
 from .models import Diagnostic, Entity, SourceRef
 from .script import Assignment, Block, Scalar, parse_file, walk
 
@@ -140,15 +140,6 @@ def _mode_for_file(relative: str) -> str | None:
     return None
 
 
-def _required_missions(block: Block) -> Iterable[tuple[str, int]]:
-    for item, _ in walk(block):
-        if item.key.casefold() != "required_missions" or not isinstance(item.value, Block):
-            continue
-        for value in item.value.items:
-            if isinstance(value, Scalar):
-                yield value.value, value.line
-
-
 def _missing_localization(index: ProjectIndex) -> list[Diagnostic]:
     keys = set(index.localization_keys)
     diagnostics: list[Diagnostic] = []
@@ -188,44 +179,14 @@ def diagnose_mod(root: Path, kb: KnowledgeBase, *, project_index: ProjectIndex |
         definitions[symbol.kind].add(symbol.name)
     namespaces = definitions["event_namespace"]
     event_ids = definitions["event"]
-    missions = definitions["mission"]
     for symbol in (item for item in index.symbols if item.kind == "event" and "." in item.name):
         namespace = symbol.name.split(".", 1)[0]
         if namespace not in namespaces:
             diagnostics.append(Diagnostic("ERROR", "EVT001", f"event {symbol.name!r} uses undeclared namespace {namespace!r}", symbol.file, symbol.line))
     script_paths = [path for path in root.rglob("*.txt") if ".eu4kb" not in path.parts]
     location_keys = set(index.localization_keys)
-    # Mission layout checks use explicit positions only; implicit positions are
-    # intentionally not guessed because load/override order can affect them.
-    occupied: dict[tuple[str, str], object] = {}
-    mission_graph: dict[str, list[str]] = {}
-    for symbol in (item for item in index.symbols if item.kind == "mission"):
-        slot = symbol.metadata.get("slot")
-        position = symbol.metadata.get("position")
-        if slot is not None and position is not None:
-            key = (str(slot), str(position))
-            previous = occupied.get(key)
-            if previous is not None:
-                diagnostics.append(Diagnostic("WARNING", "MIS002", f"mission slot {slot}, position {position} is also occupied by {previous.name!r}", symbol.file, symbol.line))
-            else:
-                occupied[key] = symbol
-        mission_graph[symbol.name] = [str(value) for value in symbol.metadata.get("required_missions", [])]
-    visiting: set[str] = set()
-    visited: set[str] = set()
-    def visit_mission(name: str, chain: tuple[str, ...]) -> None:
-        if name in visiting:
-            diagnostics.append(Diagnostic("ERROR", "MIS003", f"cyclic mission dependency: {' -> '.join(chain + (name,))}"))
-            return
-        if name in visited:
-            return
-        visiting.add(name)
-        for dependency in mission_graph.get(name, []):
-            if dependency in mission_graph:
-                visit_mission(dependency, chain + (name,))
-        visiting.remove(name)
-        visited.add(name)
-    for mission in sorted(mission_graph):
-        visit_mission(mission, ())
+    mission_topology = analyze_mission_topology(index.symbols, source=root.as_posix(), review_disconnected=False)
+    diagnostics.extend(mission_topology.diagnostics)
     for path in sorted(script_paths):
         relative = path.relative_to(root).as_posix()
         parsed = parse_file(path)
@@ -264,9 +225,6 @@ def diagnose_mod(root: Path, kb: KnowledgeBase, *, project_index: ProjectIndex |
                 is_option_text = item.key.casefold() == "name" and "option" in ancestor_names
                 if (is_event_text or is_option_text) and item.value.value not in location_keys:
                     diagnostics.append(Diagnostic("ERROR", "LOC101", f"event localisation key {item.value.value!r} is missing", relative, item.line))
-        for required, line in _required_missions(parsed.root):
-            if required not in missions:
-                diagnostics.append(Diagnostic("WARNING", "MIS001", f"required mission {required!r} is not defined in the indexed mod; it may come from vanilla or a dependency", relative, line))
     diagnostics.extend(_missing_localization(index))
     unique: dict[tuple[object, ...], Diagnostic] = {}
     for item in diagnostics:

@@ -44,6 +44,7 @@ One file per wiki page, converted from the official wiki. Full tables preserved.
 - [Map modding](mechanics/map-modding.md) — Explains the image and text files, such as provinces.bmp, used to define the game map.
 - [Mercenaries modding](mechanics/mercenaries-modding.md) — Explains how mercenary companies are defined in common/mercenary_companies.
 - [Mission modding](mechanics/mission-modding.md) — Explains how mission series and individual missions are structured in the missions files.
+- [Mission tree design intelligence](mechanics/mission-tree-design.md) — Designs mission trees as intentional narrative graphs with readable geometry, meaningful progression, strong milestones, and topology validation.
 - [Modifier modding](mechanics/modifier-modding.md) — Explains the different types of modifiers and how static modifiers are scripted.
 - [Parliament modding](mechanics/parliament-modding.md) — Explains how Parliament Bribes and Issues are scripted in common/parliament_bribes and common/parliament_issues.
 - [Peace treaty modding](mechanics/peace-treaty-modding.md) — Explains how peace treaties are scripted in common/peace_treaties.

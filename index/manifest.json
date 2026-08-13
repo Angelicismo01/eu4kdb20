@@ -274,6 +274,14 @@
     },
     {
       "category": "mechanics",
+      "checksum": "5234756e825ad388e609e75fd6df8606938fc04b41cd91b7ef73aad056d578ed",
+      "description": "Designs EU4 mission trees as intentional narrative graphs with readable geometry, meaningful progression, strong milestones, and topology validation.",
+      "file": "mechanics/mission-tree-design.md",
+      "source_url": "https://eu4.paradoxwikis.com/Mission_modding",
+      "title": "Mission tree design intelligence"
+    },
+    {
+      "category": "mechanics",
       "checksum": "a4040c9a7debb6216ac8f252ed4cd8993bbf90fc7617fbedc44046f0a6fa71f8",
       "description": "Explains the different types of modifiers and how static modifiers are scripted.",
       "file": "mechanics/modifier-modding.md",
@@ -554,7 +562,7 @@
     }
   ],
   "counts": {
-    "article": 69,
+    "article": 70,
     "effect": 468,
     "modifier": 668,
     "scope": 154,

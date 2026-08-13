@@ -14,7 +14,7 @@ from .localization import scan_localization
 from .models import Diagnostic, Symbol
 from .script import Assignment, Block, Scalar, decode_script_bytes, parse_file, walk
 
-INDEX_SCHEMA_VERSION = 1
+INDEX_SCHEMA_VERSION = 2
 MAX_MOD_OCCURRENCES_PER_TERM = 20
 MAX_VANILLA_OCCURRENCES_PER_TERM = 5
 INDEX_ROOTS = {"common", "events", "missions", "decisions", "interface", "gfx", "localisation", "map", "history"}
@@ -66,7 +66,7 @@ class ProjectIndex:
     metadata: dict[str, object]
 
     def to_dict(self) -> dict[str, object]:
-        return {
+        result = {
             "schema_version": INDEX_SCHEMA_VERSION,
             "kind": self.kind,
             "source_root": self.source_root,
@@ -78,6 +78,12 @@ class ProjectIndex:
             "localization_keys": list(self.localization_keys),
             "diagnostics": [item.to_dict() for item in self.diagnostics],
         }
+        mission_symbols = tuple(symbol for symbol in self.symbols if symbol.kind == "mission")
+        if mission_symbols:
+            from .missions import analyze_mission_topology
+
+            result["mission_topology"] = analyze_mission_topology(mission_symbols, source=self.source_root, review_disconnected=False).to_dict()
+        return result
 
 
 def _relative(path: Path, root: Path) -> str:
@@ -143,24 +149,66 @@ MISSION_SERIES_FIELDS = {"slot", "generic", "ai", "has_country_shield", "potenti
 MISSION_FIELDS = {"icon", "position", "completed_by", "required_missions", "provinces_to_highlight", "trigger", "effect", "ai_weight"}
 
 
+def _script_shape(value: Scalar | Block) -> str:
+    if isinstance(value, Scalar):
+        return f"scalar:{value.value}"
+    parts: list[str] = []
+    for item in value.items:
+        if isinstance(item, Scalar):
+            parts.append(f"value:{item.value}")
+        elif isinstance(item, Assignment):
+            parts.append(f"{item.key.casefold()}{item.operator}{_script_shape(item.value)}")
+        else:
+            # The tolerant parser retains an anonymous nested block after an
+            # unexpected opening brace so indexing can continue.
+            parts.append(_script_shape(item))
+    return "{" + ";".join(parts) + "}"
+
+
+def _block_signature(block: Block, key: str) -> str | None:
+    assignment = next(block.assignments(key), None)
+    if not assignment or not isinstance(assignment.value, Block):
+        return None
+    return hashlib.sha256(_script_shape(assignment.value).encode("utf-8")).hexdigest()
+
+
 def _extract_missions(root_block: Block, path: Path, root: Path) -> list[Symbol]:
     symbols: list[Symbol] = []
     for series in root_block.assignments():
         if not isinstance(series.value, Block):
             continue
-        symbols.append(_symbol(series.key, "mission_series", path, root, series))
         slot = series.value.first_scalar("slot")
+        series_metadata = {
+            key: value
+            for key in ("slot", "generic", "ai", "has_country_shield")
+            if (value := series.value.first_scalar(key)) is not None
+        }
+        series_metadata["has_potential"] = next(series.value.assignments("potential"), None) is not None
+        series_metadata["has_potential_on_load"] = next(series.value.assignments("potential_on_load"), None) is not None
+        symbols.append(_symbol(series.key, "mission_series", path, root, series, metadata=series_metadata))
+        mission_order = 0
         for item in series.value.assignments():
             if isinstance(item.value, Block) and item.key.casefold() not in MISSION_SERIES_FIELDS:
-                metadata: dict[str, object] = {"series": series.key}
+                mission_order += 1
+                metadata: dict[str, object] = {
+                    "series": series.key,
+                    "series_order": mission_order,
+                    "has_trigger": next(item.value.assignments("trigger"), None) is not None,
+                    "has_effect": next(item.value.assignments("effect"), None) is not None,
+                }
                 if slot is not None:
                     metadata["slot"] = slot
-                position = item.value.first_scalar("position")
-                if position is not None:
-                    metadata["position"] = position
+                for field in ("position", "icon", "completed_by"):
+                    value = item.value.first_scalar(field)
+                    if value is not None:
+                        metadata[field] = value
                 required = next(item.value.assignments("required_missions"), None)
                 if required and isinstance(required.value, Block):
                     metadata["required_missions"] = [value.value for value in required.value.items if isinstance(value, Scalar)]
+                for field in ("trigger", "effect"):
+                    signature = _block_signature(item.value, field)
+                    if signature:
+                        metadata[f"{field}_signature"] = signature
                 symbols.append(_symbol(item.key, "mission", path, root, item, series.key, metadata))
     return symbols
 

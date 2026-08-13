@@ -371,6 +371,16 @@
       "related": "overriding missions missions slot generic or specific position provinces to highlight interface localisation index of missions"
     },
     {
+      "aliases": "mission tree design",
+      "category": "mechanics",
+      "description": "designs eu4 mission trees as intentional narrative graphs with readable geometry meaningful progression strong milestones and topology validation",
+      "examples": "",
+      "id": "article:Mission tree design intelligence",
+      "kind": "article",
+      "name": "mission tree design intelligence",
+      "related": "technical model from coordinates to the visible tree narrative first workflow 1 national narrative 2 major campaign arcs 3 branches and milestones 4 convergence and divergence 5 visual topology geometry principles symmetry and intentional asymmetry expansion convergence split and reconnection spacing sections and visual language visual anchors and capstones progression and gameplay quality early middle and late game requirements rewards filler test alternative and mutually exclusive paths learning from reference trees machine readable topology final review checklist"
+    },
+    {
       "aliases": "mod structure",
       "category": "meta",
       "description": "explains how to set up a mod s directory structure and mod file",

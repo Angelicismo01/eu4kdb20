@@ -52,6 +52,24 @@ class CliAcceptanceTest(unittest.TestCase):
             self.assertEqual(code, 0)
             self.assertIn("REF100", {item["code"] for item in json.loads(output)})
 
+    def test_analyze_missions_json(self):
+        with tempfile.TemporaryDirectory() as folder:
+            mod = Path(folder) / "mod"
+            mission_file = mod / "missions/test.txt"
+            mission_file.parent.mkdir(parents=True)
+            mission_file.write_text("""test_series = {
+ slot = 1
+ start = { icon = start position = 1 trigger = { always = yes } effect = { add_prestige = 1 } }
+ finish = { icon = finish position = 3 required_missions = { start } trigger = { always = yes } effect = { add_prestige = 2 } }
+}
+""", encoding="utf-8")
+            code, output, error = self.invoke("analyze-missions", str(mission_file), "--mission", "finish", "--json")
+            self.assertEqual((code, error), (0, ""))
+            payload = json.loads(output)
+            self.assertEqual(payload["metrics"]["mission_count"], 2)
+            missions = {item["mission"]: item for item in payload["missions"]}
+            self.assertEqual(missions["finish"]["prerequisites"], ["start"])
+
 
 if __name__ == "__main__":
     unittest.main()

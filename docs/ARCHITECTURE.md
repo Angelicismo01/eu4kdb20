@@ -70,6 +70,7 @@ local mod or game installation
 - `localization.py`: EU4 YAML-like localisation and encoding rules.
 - `indexer.py`: project symbols, occurrences, snippets, fingerprints.
 - `diagnostics.py`: syntax/reference/localisation/mission/scope findings.
+- `missions.py`: mission graph extraction, topology serialization, and conservative visual-design analysis.
 - `cli.py` and `mcp_server.py`: thin adapters.
 
 ## Information preserved and lost
@@ -79,6 +80,8 @@ The historical converter preserves headings, paragraphs, inline emphasis/code, p
 ## Failure model
 
 Malformed documentation pages fail independently during legacy conversion. Generated catalogs only replace changed files. `verify` computes expected artifacts without mutating them. Mod parsing is tolerant: syntax issues are retained alongside symbols recovered from the rest of the file. Dependency-sensitive reference findings remain non-definitive.
+
+Mission topology is derived from indexed mission symbols. Layout analysis is component-scoped so unrelated conditional trees that reuse coordinates are not automatically treated as one canvas. Direct-segment connector checks are approximations and are reported as review findings; the engine's final routed rendering still requires an in-game check.
 
 ## Performance
 

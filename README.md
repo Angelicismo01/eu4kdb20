@@ -52,9 +52,12 @@ eu4kb localization-check C:\mods\my_mod --json
 eu4kb explain-scope C:\mods\my_mod\missions\example.txt:120 --json
 eu4kb diagnose-mod C:\mods\my_mod --markdown
 eu4kb diagnose-mod C:\mods\my_mod --json --severity warning
+eu4kb analyze-missions C:\mods\my_mod --mission my_capstone --json
 ```
 
 Implemented checks include malformed tokens, quotes and braces; duplicate symbols/event IDs; undeclared event namespaces; unresolved local scripted calls; localisation encoding, headers, entries and duplicates; documented mission/decision/reform/religion localisation; mission dependency cycles, missing indexed dependencies and explicit position collisions; event text keys; and documented effect/trigger/scope incompatibilities.
+
+Mission-tree analysis additionally emits a machine-readable designed graph with slots, positions, prerequisites, children, depth, root-derived branches, convergence/divergence, components, and visual neighbors. It reviews direct-model connector crossings, dimensions, whitespace, isolated components, redundant edges, excessive linearity, branch imbalance, weak convergence, and repeated requirements/rewards. See [Mission tree design intelligence](kb/mechanics/mission-tree-design.md) and [AI usage](docs/AI_USAGE.md).
 
 Severity is intentional:
 

@@ -1971,6 +1971,84 @@
     },
     {
       "aliases": [
+        "mission tree design"
+      ],
+      "category": "mechanics",
+      "confidence": "documented",
+      "deprecated_version": null,
+      "description": "Designs EU4 mission trees as intentional narrative graphs with readable geometry, meaningful progression, strong milestones, and topology validation.",
+      "examples": [],
+      "id": "article:Mission tree design intelligence",
+      "introduced_version": null,
+      "kind": "article",
+      "metadata": {
+        "headings": [
+          "Technical model",
+          "From coordinates to the visible tree",
+          "Narrative-first workflow",
+          "1. National narrative",
+          "2. Major campaign arcs",
+          "3. Branches and milestones",
+          "4. Convergence and divergence",
+          "5. Visual topology",
+          "Geometry principles",
+          "Symmetry and intentional asymmetry",
+          "Expansion, convergence, split, and reconnection",
+          "Spacing",
+          "Sections and visual language",
+          "Visual anchors and capstones",
+          "Progression and gameplay quality",
+          "Early, middle, and late game",
+          "Requirements",
+          "Rewards",
+          "Filler test",
+          "Alternative and mutually exclusive paths",
+          "Learning from reference trees",
+          "Machine-readable topology",
+          "Final review checklist"
+        ],
+        "path": "mechanics/mission-tree-design.md"
+      },
+      "name": "Mission tree design intelligence",
+      "parameters": null,
+      "related": [
+        "Technical model",
+        "From coordinates to the visible tree",
+        "Narrative-first workflow",
+        "1. National narrative",
+        "2. Major campaign arcs",
+        "3. Branches and milestones",
+        "4. Convergence and divergence",
+        "5. Visual topology",
+        "Geometry principles",
+        "Symmetry and intentional asymmetry",
+        "Expansion, convergence, split, and reconnection",
+        "Spacing",
+        "Sections and visual language",
+        "Visual anchors and capstones",
+        "Progression and gameplay quality",
+        "Early, middle, and late game",
+        "Requirements",
+        "Rewards",
+        "Filler test",
+        "Alternative and mutually exclusive paths",
+        "Learning from reference trees",
+        "Machine-readable topology",
+        "Final review checklist"
+      ],
+      "sources": [
+        {
+          "checksum": "5234756e825ad388e609e75fd6df8606938fc04b41cd91b7ef73aad056d578ed",
+          "line": 1,
+          "path": "kb/mechanics/mission-tree-design.md",
+          "title": "Mission tree design intelligence",
+          "url": "https://eu4.paradoxwikis.com/Mission_modding"
+        }
+      ],
+      "valid_scopes": []
+    },
+    {
+      "aliases": [
         "mod structure"
       ],
       "category": "meta",

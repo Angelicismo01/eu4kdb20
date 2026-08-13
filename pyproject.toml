@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "eu4-kb"
-version = "2.0.0a1"
+version = "2.0.0a2"
 description = "Offline EU4 modding knowledge, retrieval, indexing, and diagnostics"
 readme = "README.md"
 requires-python = ">=3.10"

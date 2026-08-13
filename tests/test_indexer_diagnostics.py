@@ -50,7 +50,10 @@ class IndexerDiagnosticTest(unittest.TestCase):
             self.assertTrue(any(item.term == "add_stability" for item in index.occurrences))
             output = root / "result.json"
             write_project_index(index, output)
-            self.assertEqual(json.loads(output.read_text(encoding="utf-8"))["kind"], "mod")
+            payload = json.loads(output.read_text(encoding="utf-8"))
+            self.assertEqual(payload["kind"], "mod")
+            self.assertEqual(payload["schema_version"], 2)
+            self.assertEqual(payload["mission_topology"]["metrics"]["mission_count"], 2)
 
     def test_diagnoses_scope_layout_references_and_localization(self):
         with tempfile.TemporaryDirectory() as folder:
@@ -75,6 +78,14 @@ class IndexerDiagnosticTest(unittest.TestCase):
             self.assertEqual(index.kind, "vanilla")
             self.assertTrue(any(item.name == "vanilla_effect" for item in index.symbols))
             self.assertTrue(all(not Path(item.file).is_absolute() for item in index.symbols))
+
+    def test_mission_signature_tolerates_recovered_anonymous_block(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            write(root / "missions/test.txt", "test_series = { slot = 1 test_mission = { position = 1 trigger = { { always = yes } } effect = { add_prestige = 1 } } }")
+            index = index_project(root, diagnostics_enabled=False)
+            mission = next(item for item in index.symbols if item.kind == "mission")
+            self.assertIn("trigger_signature", mission.metadata)
 
     def test_user_local_reference_registry(self):
         with tempfile.TemporaryDirectory() as folder, patch.dict(os.environ, {"LOCALAPPDATA": folder}):
