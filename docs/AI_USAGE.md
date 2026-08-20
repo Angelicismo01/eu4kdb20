@@ -4,7 +4,7 @@ Use EU4-KB before guessing EU4 syntax or engine behavior.
 
 ## Evidence-first retrieval
 
-Use `eu4kb get <name>` for a unique structured entity, or the explicit kind/name form. Inspect `sources`, `source-info`, `wiki-diff`, and `external-coverage` before treating external material as current. A CWTools schema is a validation rule, a vanilla occurrence is an observed implementation, and a public mod is a pattern example; none automatically substitutes for an engine rule.
+Use `eu4kb get <name>` for a unique structured entity, or the explicit kind/name form. Start searches with `--context short --max-results 5`; retrieve only the winning exact entity at `normal`, and request `full` only when a specific omitted nested schema is necessary. Inspect `sources`, `source-info`, `wiki-diff`, and `external-coverage` before treating external material as current. A CWTools schema is a validation rule, a vanilla occurrence is an observed implementation, and a public mod is a pattern example; none automatically substitutes for an engine rule.
 
 For custom GUI and other cross-file systems, plan the dependency graph before generation. Search local vanilla for exact usage, preserve uncertainty and version metadata, then validate and check the game logs.
 
@@ -22,7 +22,7 @@ For custom GUI and other cross-file systems, plan the dependency graph before ge
 Example:
 
 ```powershell
-eu4kb search "custom religion interface localisation" --json --max-results 8
+eu4kb search "custom religion interface localisation" --json --context short --max-results 5
 eu4kb get article "Religion modding" --json
 eu4kb get effect change_religion --json
 eu4kb index-mod .

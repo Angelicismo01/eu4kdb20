@@ -28,6 +28,26 @@ class CliAcceptanceTest(unittest.TestCase):
         self.assertEqual(code, 0)
         self.assertEqual(json.loads(output)["entities"][0]["metadata"]["changes_scope_to"], "province")
 
+    def test_search_budget_is_valid_and_deduplicates_provenance(self):
+        code, output, _ = self.invoke(
+            "search", "government reform gui", "--json", "--max-results", "20", "--max-chars", "2000"
+        )
+        self.assertEqual(code, 0)
+        payload = json.loads(output)
+        self.assertLessEqual(len(output.rstrip()), 2000)
+        self.assertTrue(payload["truncated"])
+        self.assertGreaterEqual(payload["returned_results"], 1)
+        self.assertNotIn("sources", payload["answer_context"][0])
+        self.assertTrue(payload["answer_context"][0]["citations"])
+        self.assertEqual(len({item["id"] for item in payload["citations"]}), len(payload["citations"]))
+
+    def test_related_json_uses_bounded_agent_contract(self):
+        code, output, _ = self.invoke("related", "imperial_authority", "--json", "--max-results", "2")
+        self.assertEqual(code, 0)
+        payload = json.loads(output)
+        self.assertLessEqual(payload["returned_results"], 2)
+        self.assertEqual(payload["context"], "short")
+
     def test_index_find_examples_and_diagnose(self):
         with tempfile.TemporaryDirectory() as folder:
             mod = Path(folder) / "mod"

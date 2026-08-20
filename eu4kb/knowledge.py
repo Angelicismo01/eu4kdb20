@@ -13,11 +13,12 @@ from .search import SearchEngine
 
 
 class KnowledgeBase:
-    def __init__(self, root: Path, entities: Iterable[Entity]):
+    def __init__(self, root: Path, entities: Iterable[Entity], search_documents: dict[str, dict[str, str]] | None = None):
         self.root = root.resolve()
         self.entities = tuple(entities)
         self._by_id = {entity.entity_id.casefold(): entity for entity in self.entities}
-        self._search = SearchEngine(self.entities)
+        self._search_documents = search_documents
+        self._search = SearchEngine(self.entities, search_documents)
 
     @classmethod
     def open(cls, root: str | Path | None = None) -> "KnowledgeBase":
@@ -28,7 +29,12 @@ class KnowledgeBase:
             entities = [Entity.from_dict(value) for value in payload["entities"]]
         else:
             entities = build_catalog(project / "kb")
-        return cls(project, entities)
+        search_documents = None
+        search_index = project / "index" / "search_index.json"
+        if search_index.exists():
+            search_payload = json.loads(search_index.read_text(encoding="utf-8"))
+            search_documents = {str(value["id"]): {str(key): str(field) for key, field in value.items() if key != "id"} for value in search_payload["documents"]}
+        return cls(project, entities, search_documents)
 
     def search(self, query: str, *, kind: str | None = None, limit: int = 10) -> list[SearchResult]:
         return self._search.search(query, kind=kind, limit=limit)
@@ -86,4 +92,7 @@ class KnowledgeBase:
             if removed and removed <= target:
                 continue
             kept.append(entity)
-        return KnowledgeBase(self.root, kept)
+        documents = None
+        if self._search_documents is not None:
+            documents = {entity.entity_id: self._search_documents[entity.entity_id] for entity in kept}
+        return KnowledgeBase(self.root, kept, documents)

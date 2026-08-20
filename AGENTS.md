@@ -1,75 +1,35 @@
-# EU4-KB agent instructions
+# EU4-KB agent contract
 
-- Search this local KB before proposing EU4 syntax.
-- Prefer exact structured entities and source-backed scope data over memory.
-- Use local vanilla indexes for examples; never commit vanilla game files or indexes.
-- Run `eu4kb references` and consult registered benchmark mods when vanilla alone does not demonstrate a large interconnected system.
-- Preserve unknowns. `UNCERTAIN` means inspect vanilla/dependencies, not “engine error.”
-- After modifying this repository, run both unittest suites and `python -m eu4kb verify`.
-- After modifying an EU4 mod, run `validate`, `localization-check`, and `diagnose-mod`, then give exact in-game test steps.
-- Keep the standard-library core functional; optional MCP features must remain isolated.
+Use this repository as the first source for EU4 syntax. Prefer exact structured records and source-backed scope data over memory; preserve `UNCERTAIN`, `CONFLICTING`, and `VERSION_DEPENDENT` rather than converting unknowns into errors.
 
-## External evidence intelligence
+## Efficient evidence workflow
 
-Before relying on remembered EU4 syntax:
+1. Start with one bounded query: `eu4kb get <kind> <name> --context normal --json` for a known symbol, otherwise `eu4kb search "<question>" --context short --max-results 5 --json`.
+2. Expand to `full` context only for a specific record whose omitted nested data is necessary.
+3. Use `sources` / `source-info` to distinguish engine documentation, CWTools validator rules, vanilla occurrences, public-mod patterns, workflow guidance, and inference.
+4. Run `eu4kb references`; inspect version-matched vanilla examples when implementation evidence is needed. Use benchmark mods for architecture, never as universal engine proof or silently copied content.
+5. If evidence disagrees, report the conflict and pin conclusions to the demonstrated version/context.
+6. Stop retrieving once an exact record plus relevant project/vanilla precedent establishes the answer. Do not repeat the same lookup through CLI, MCP, Markdown, and web without a specific unresolved risk.
 
-1. Search EU4-KB and retrieve the exact entity and source metadata.
-2. Use `eu4kb sources` / `source-info` to distinguish engine documentation, CWTools validation rules, local vanilla occurrences, public-mod patterns, tool workflows, and inference.
-3. Inspect `EU4 Vanilla 1.37.5` for a version-matched occurrence. It proves that context, not a universal rule.
-4. Use benchmark mods for architecture and composition, never to silently copy creative content.
-5. If sources disagree, report `CONFLICTING` or `VERSION_DEPENDENT`, pin the patch, and verify in vanilla and game logs.
+Never commit vanilla files, local indexes, external source trees, bulk mod content, or artwork. Before `update-external`, review revision/license plus `source-diff`, `wiki-diff`, and `external-coverage`.
 
-For custom GUI, maps, governments, religions, missions, and other cross-file systems, write the dependency graph before editing. Validate references across script, localisation, GUI/GFX, textures, history/map data, event targets, variables, and overrides. Read the external-evidence, custom-GUI, and large-mod architecture guides when relevant.
+For custom GUI, maps, governments, religions, missions, and other cross-file systems, map dependencies before editing and validate references across script, localisation, GUI/GFX, textures, history/map data, variables, event targets, and overrides.
 
-Review revision and license before `update-external`; inspect `source-diff`, `wiki-diff`, and `external-coverage`; rebuild and test. Commit only normalized facts and provenance, never external source trees, vanilla files, bulk mod content, or artwork.
+For change requests, move from sufficient evidence to the smallest high-confidence patch and validation. Reserve broad cross-checking for conflicting, uncertain, version-sensitive, or cross-file behavior.
 
-## Mission-tree design intelligence
+## Required validation
 
-When asked to create or substantially revise an EU4 mission tree, do not begin by writing mission script. Treat the tree as a designed narrative graph and complete this workflow first:
+- Repository changes: run `python -m unittest discover -s tools -p "test_*.py"`, `python -m unittest discover -s tests -p "test_*.py"`, and `python -m eu4kb verify`.
+- EU4 mod changes: run `validate`, `localization-check`, and `diagnose-mod`; then give exact in-game tests.
+- Keep the standard-library core working and optional MCP support isolated.
 
-```text
-National narrative
-↓
-Major campaign arcs
-↓
-Mission branches
-↓
-Major milestones
-↓
-Branch convergence/divergence
-↓
-Visual topology
-↓
-Mission requirements/rewards
-↓
-EU4 implementation
-↓
-Topology validation
-↓
-Visual/layout refinement
-```
+## Mission trees
 
-Before implementation:
+Before substantial mission-tree scripting, read `kb/mechanics/mission-modding.md` and `kb/mechanics/mission-tree-design.md`. Identify the target patch, inspect compatible vanilla/registered references, then design the national narrative, arcs, milestones, branch convergence/divergence, and visual topology. Produce a compact node/edge or ASCII plan with IDs, prerequisites, slots, and positions before implementation.
 
-1. Read `kb/mechanics/mission-modding.md` and `kb/mechanics/mission-tree-design.md`.
-2. Identify the target EU4 patch and inspect `eu4kb references`.
-3. Inspect compatible vanilla trees for exact syntax and structural precedent. For ambitious interconnected systems, also inspect `Enter the Desolate Ground - Original` and `Lotharingian - Enter the Desolate Ground (English)`; learn from topology, pacing, and integration without copying content blindly.
-4. Write a short national narrative and list the major political, military, economic, religious, diplomatic, colonial, cultural, and alternative-history arcs that genuinely belong.
-5. Draft a node/edge plan or ASCII sketch with mission IDs, narrative roles, branches, major milestones, convergence/divergence, slots, and positions.
-6. Explain intentional symmetry/asymmetry, whitespace, section boundaries, and capstone placement. Geometry must reflect the nation's story; do not force one universal shape.
-7. Define meaningful requirements and rewards only after the graph works. Reject filler, repeated objectives/rewards, and missions without a distinct purpose.
+Geometry must express progression. Avoid filler, upward/crossing connectors, collisions, unexplained gaps, redundant edges, isolated missions, and forced symmetry. Do not invent a mutual-exclusion field. Every visible mission needs localisation, an icon, a readable trigger, and a useful reward.
 
-Implementation rules:
-
-- Know how each series `slot`, mission `position`, and `required_missions` edge will render before committing coordinates.
-- Prefer explicit positions for deliberately designed layouts. Account for generic/specific overrides and potential-gated series.
-- Avoid crossing or upward connectors, line/node collisions, unexplained gaps, isolated missions, excessive scrolling, monotonous columns, chaotic width, and transitively redundant edges.
-- Use expansion, convergence, splitting, and reconnection only when they express campaign progression. Make major milestones visual anchors and earn capstones through substantial convergence where appropriate.
-- Make early missions address the starting situation, middle missions develop the state, and late missions deliver earned transformations.
-- Do not invent a mutual-exclusion mission field. Verify target-version mechanics and enforce alternative paths with documented script patterns; visual separation alone is not mechanical exclusivity.
-- Give every visible mission its `_title` and `_desc`, a suitable icon, a readable trigger, a worthwhile effect, and useful province highlighting where appropriate.
-
-After implementation, run:
+After implementation run:
 
 ```text
 eu4kb validate <mod-or-mission-file>
@@ -78,4 +38,4 @@ eu4kb diagnose-mod <mod>
 eu4kb analyze-missions <mod> --mission <representative-root-or-capstone> --json
 ```
 
-Review topology fields (`mission`, `position`, `slot`, `prerequisites`, `children`, `depth`, `branch`, `convergence`, `divergence`, and `visual_neighbors`) and every `MIS` finding. `INFO` and `UNCERTAIN` design findings require judgment; they are not automatic engine failures. Finally open the tree in game and refine it at the target resolution/UI scale. Static coordinates cannot prove the rendered tree is beautiful.
+Review every `MIS` finding with judgment, then inspect the rendered tree in game at the target UI scale.

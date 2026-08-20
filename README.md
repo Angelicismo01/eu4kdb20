@@ -32,7 +32,7 @@ eu4kb related imperial_authority --json
 eu4kb --eu4-version 1.35 get effect add_stability --json
 ```
 
-Search weights exact names, aliases, kinds, categories, descriptions, examples, headings, and source metadata. JSON responses retain page, heading, line, URL, and content checksum provenance. `--context short|normal|full`, `--max-results`, and `--max-chars` keep agent context bounded.
+Search weights exact names, aliases, kinds, categories, descriptions, examples, headings, and source metadata. Agent JSON defaults to five short results, deduplicates citations, and always remains valid when `--max-chars` truncates the ranked result set. `short` is for discovery, `normal` includes implementation detail while summarizing unusually large nested schemas, and `full` is lossless. Exact `get --context full` remains available when the complete record is genuinely needed.
 
 ## Index a mod or local game installation
 
@@ -90,7 +90,7 @@ python -m pip install -e ".[mcp]"
 eu4kb-mcp
 ```
 
-This starts a stdio MCP server exposing search, exact retrieval, related mechanics, script validation, mod diagnostics, local symbol lookup, examples, and scope explanation. It targets the current official MCP Python SDK v2 API; MCP is not required for normal use.
+This starts a stdio MCP server exposing search, exact retrieval, related mechanics, script validation, mod diagnostics, local symbol lookup, examples, and scope explanation. Retrieval tools default to bounded short/normal payloads and accept `context` plus `max_chars` when more detail is necessary. It targets the current official MCP Python SDK v2 API; MCP is not required for normal use.
 
 ## Repository layout
 

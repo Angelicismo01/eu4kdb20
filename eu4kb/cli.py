@@ -11,6 +11,7 @@ from typing import Any, Iterable
 
 from .builder import build as build_indexes
 from .builder import verify as verify_indexes
+from .context import entity_context, search_payload
 from .external import external_coverage, load_source_registry, source_by_id, source_diff, wiki_delta, write_cwtools_snapshot
 from .diagnostics import DiagnosticReport, diagnose_mod, explain_scope
 from .indexer import (
@@ -38,12 +39,7 @@ def _json(value: object, *, compact: bool = False) -> str:
 
 
 def _entity_context(entity: Entity, context: str) -> dict[str, object]:
-    value = entity.to_dict()
-    if context == "short":
-        return {key: value[key] for key in ("id", "name", "kind", "description", "valid_scopes", "sources") if key in value}
-    if context == "normal":
-        value.pop("metadata", None)
-    return value
+    return entity_context(entity, context)
 
 
 def _print_entity(entity: Entity, *, context: str = "normal") -> None:
@@ -132,8 +128,8 @@ def create_parser() -> argparse.ArgumentParser:
     search = sub.add_parser("search", help="field-weighted offline search")
     search.add_argument("query")
     search.add_argument("--kind")
-    search.add_argument("--max-results", type=int, default=10)
-    search.add_argument("--max-chars", type=int, default=12000)
+    search.add_argument("--max-results", type=int, default=5)
+    search.add_argument("--max-chars", type=int, default=8000)
     search.add_argument("--context", choices=("short", "normal", "full"), default="short")
     search.add_argument("--json", action="store_true")
 
@@ -149,7 +145,9 @@ def create_parser() -> argparse.ArgumentParser:
 
     related = sub.add_parser("related", help="find related documented entities")
     related.add_argument("name")
-    related.add_argument("--max-results", type=int, default=10)
+    related.add_argument("--max-results", type=int, default=5)
+    related.add_argument("--context", choices=("short", "normal", "full"), default="short")
+    related.add_argument("--max-chars", type=int, default=8000)
     related.add_argument("--json", action="store_true")
 
     for name, kind in (("index-mod", "mod"), ("index-vanilla", "vanilla")):
@@ -290,10 +288,10 @@ def main(argv: list[str] | None = None) -> int:
             print(str(exc), file=sys.stderr)
             return 2
     if args.command == "search":
-        results = kb.search(args.query, kind=args.kind, limit=args.max_results)
+        result_limit = max(1, min(args.max_results, 50))
+        results = kb.search(args.query, kind=args.kind, limit=result_limit)
         if args.json:
-            output = _json({"query": args.query, "answer_context": [_entity_context(item.entity, args.context) | {"score": round(item.score, 6)} for item in results], "citations": [source.to_dict() for item in results for source in item.entity.sources], "related": []})
-            print(output[: args.max_chars])
+            print(_json(search_payload(args.query, results, context=args.context, max_chars=args.max_chars)))
         else:
             _print_results(results, args.context)
         return 0 if results else 1
@@ -317,7 +315,7 @@ def main(argv: list[str] | None = None) -> int:
         entities = [kb.get(kind, args.name) for kind in ("scope", "effect", "trigger")]
         entities = [item for item in entities if item]
         if args.json:
-            print(_json({"query": args.name, "entities": [item.to_dict() for item in entities]}))
+            print(_json({"query": args.name, "entities": [_entity_context(item, "normal") for item in entities]}))
         else:
             for index, entity in enumerate(entities):
                 if index:
@@ -325,8 +323,9 @@ def main(argv: list[str] | None = None) -> int:
                 _print_entity(entity)
         return 0 if entities else 1
     if args.command == "related":
-        results = kb.related(args.name, limit=args.max_results)
-        print(_json([item.to_dict() for item in results]) if args.json else "", end="" if args.json else "")
+        result_limit = max(1, min(args.max_results, 50))
+        results = kb.related(args.name, limit=result_limit)
+        print(_json(search_payload(args.name, results, context=args.context, max_chars=args.max_chars)) if args.json else "", end="" if args.json else "")
         if args.json:
             print()
         else:

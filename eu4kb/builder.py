@@ -35,11 +35,12 @@ def generated_payloads(root: Path) -> dict[Path, object]:
             "id": entity.entity_id,
             "name": normalize(entity.name),
             "aliases": normalize(" ".join(entity.aliases)),
-            "kind": entity.kind,
+            "kind": normalize(entity.kind),
             "category": normalize(entity.category),
             "description": normalize(entity.description),
             "examples": normalize(" ".join(entity.examples)),
             "related": normalize(" ".join(entity.related)),
+            "source": normalize(" ".join(source.title + " " + (source.heading or "") for source in entity.sources)),
         })
     for entity in entities:
         documented_in = sorted({f"article:{source.title}" for source in entity.sources if entity.kind != "article"})

@@ -37,6 +37,10 @@ class CatalogTest(unittest.TestCase):
         result = self.kb.search("add_stability", limit=1)[0]
         self.assertEqual(result.entity.entity_id, "effect:add_stability")
 
+    def test_search_typo_falls_back_to_fuzzy_names(self):
+        result = self.kb.search("add_stabilty", limit=1)[0]
+        self.assertEqual(result.entity.entity_id, "effect:add_stability")
+
     def test_generated_payloads_are_deterministic(self):
         first = json.dumps({str(key): value for key, value in generated_payloads(ROOT).items()}, sort_keys=True)
         second = json.dumps({str(key): value for key, value in generated_payloads(ROOT).items()}, sort_keys=True)
